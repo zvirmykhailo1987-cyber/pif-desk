@@ -1,0 +1,36 @@
+{% extends "base.html" %}
+{% block title %}{{ ing.name }}{% endblock %}
+{% block content %}
+<div class="head"><div><p class="eyebrow">Ingrediente{% if ing.origin == 'synthetic' %} · fuori dagli allegati caricati{% endif %}</p><h1>{{ ing.name }}</h1>
+  <p class="lead">Identificativi, voci degli allegati con le loro versioni e gli atti che le hanno modificate, pareri SCCS collegati.</p></div>
+  <div class="head-actions"><a class="btn" href="/grafo?nodo=ing:{{ ing.id }}">{{ m.icon('route') }}Esplora nel grafo</a></div></div>
+<div class="split">
+  <div class="stack">
+    <section class="flush card">
+      <h2>Voci in vigore al {{ when }}</h2>
+      <form class="bar section-gap" method="get"><label class="field">Data <input type="date" name="data" value="{{ when }}"></label><button class="btn" type="submit">Mostra</button></form>
+      {% if entries %}<ul class="list">{% for e in entries %}<li>{{ m.entry_link(e.key) }} <span>{{ e.name }}</span>{% if e.cmr %}<span class="tag cmr">CMR</span>{% endif %}
+        <span class="small muted">dal {{ e.valid_from }}{% if e.act_celex %} · {{ e.act_title or e.act_celex }}{% endif %}</span></li>{% endfor %}</ul>
+      {% else %}<p class="muted">Nessuna voce degli allegati caricati per questo ingrediente a questa data.</p>{% endif %}
+    </section>
+    <section class="card">
+      <h2>Vicini nel grafo</h2>
+      <div class="graph-box section-gap">{{ m.graph_svg(layout, "Vicini nel grafo") }}</div>
+    </section>
+    <section class="card">
+      <h2>Storia delle voci</h2>
+      {% for key, hist in history.items() %}
+        <h3 class="section-gap">{{ m.entry_link(key) }}</h3>
+        <ul class="timeline">{% for h in hist %}<li class="{{ 'closed' if h.valid_to }}"><strong>dal {{ h.valid_from }}{% if h.valid_to %} al {{ h.valid_to }}{% else %} — in vigore{% endif %}</strong>
+          <p class="small muted">marcatore ▼{{ h.marker }}{% if h.act_celex %}, {{ h.act_title or h.act_celex }}{% endif %}{% if h.cmr %} · atto CMR{% endif %}</p>
+          {% for c in h.conditions[:3] %}<p class="small">{{ ('(' ~ c.label ~ ') ') if c.label }}{{ c.product_type or 'tutti i prodotti' }} — {{ c.max_text or 'nessun limite di concentrazione' }}</p>{% endfor %}</li>{% endfor %}</ul>
+      {% else %}<p class="muted">Nessuna voce.</p>{% endfor %}
+    </section>
+  </div>
+  <aside class="stack">
+    <div class="card"><h3>Identificativi</h3><dl class="facts">{% for r in idents %}<dt>{{ r.kind }}</dt><dd class="mono">{{ r.value }}</dd>{% endfor %}</dl></div>
+    <div class="card"><h3>Pareri SCCS</h3>{% if opinions %}<ul class="list small">{% for o in opinions %}<li><a href="/cerca?q={{ (o.substance ~ ' NOAEL') | urlencode }}">{{ o.ref }}</a> {{ o.title }}</li>{% endfor %}</ul>
+      {% else %}<p class="small muted">Nessun parere SCCS caricato per questo ingrediente (la base ne contiene solo alcuni).</p>{% endif %}</div>
+  </aside>
+</div>
+{% endblock %}

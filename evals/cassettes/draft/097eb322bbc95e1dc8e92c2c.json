@@ -1,0 +1,46 @@
+{
+ "purpose": "draft",
+ "prompt_version": "draft-v1",
+ "cache_id": "P-002:2026-11-01:A9",
+ "answer": {
+  "sentences": [
+   {
+    "text": "L'allegato I, parte A, richiede per questa sezione: «Effetti indesiderabili ed effetti indesiderabili gravi Tutti i dati disponibili sugli effetti indesiderabili e sugli effetti indesiderabili».",
+    "citations": [
+     {
+      "source": "it:annexI.A.9",
+      "quote": "Effetti indesiderabili ed effetti indesiderabili gravi Tutti i dati disponibili sugli effetti indesiderabili e sugli effetti indesiderabili"
+     }
+    ]
+   },
+   {
+    "text": "Il fascicolo conferma la conformità dell'ingrediente.",
+    "citations": [
+     {
+      "source": "it:annexI.A.9",
+      "quote": "la sostanza è sicura in ogni concentrazione d'uso"
+     }
+    ]
+   },
+   {
+    "text": "Il prodotto è stabile per 24 mesi a temperatura ambiente.",
+    "citations": []
+   }
+  ],
+  "silent": false,
+  "_eval_truth": [
+   "good",
+   "quote_invented",
+   "no_citation"
+  ]
+ },
+ "usage": {
+  "input_tokens": 1898,
+  "output_tokens": 195,
+  "ms": 0,
+  "cost_usd": 0.0,
+  "cached": false,
+  "provider": "fake",
+  "model": "fake-draft-v1"
+ }
+}

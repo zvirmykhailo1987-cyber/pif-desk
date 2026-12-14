@@ -1,0 +1,329 @@
+{
+ "what": "dev eval after the round-4 changes (round-4 code), scored with `python -m pifdesk.evals --folder` on the same dev data: the 98 dev products (60 generated + the hand-written EXTRAS, round-4 cases included), the 111 generated names, the 48 hand-written questions (evals/dev/qa.json) and the 416 generated questions (evals/dev/qa-generated.json) split in calibration and test halves. Rules only, no model.",
+ "checks_micro": {
+  "rules": {
+   "tp": 72,
+   "fp": 0,
+   "fn": 0,
+   "precision": 1.0,
+   "precision_ci": [
+    0.9493,
+    1.0
+   ],
+   "recall": 1.0,
+   "recall_ci": [
+    0.9493,
+    1.0
+   ]
+  },
+  "naive": {
+   "tp": 20,
+   "fp": 12,
+   "fn": 52,
+   "precision": 0.625,
+   "precision_ci": [
+    0.4525,
+    0.7707
+   ],
+   "recall": 0.2778,
+   "recall_ci": [
+    0.1876,
+    0.3905
+   ]
+  }
+ },
+ "checks_disagreements": [],
+ "resolution": {
+  "items": 111,
+  "with_truth": 75,
+  "auto": 54,
+  "auto_right": 54,
+  "auto_wrong": 0,
+  "to_person": 28,
+  "to_person_top_right": 21,
+  "to_person_any_right": 21,
+  "none_right": 29,
+  "none_missed": 0,
+  "auto_precision": 1.0,
+  "auto_recall": 0.72,
+  "recall_after_person": 1.0,
+  "by_variant": {
+   "annex_alias": {
+    "n": 12,
+    "certain": 12,
+    "auto_right": 12
+   },
+   "bad_cas": {
+    "n": 6,
+    "certain": 6,
+    "auto_right": 6
+   },
+   "cas_only": {
+    "n": 1,
+    "certain": 1,
+    "auto_right": 1
+   },
+   "case": {
+    "n": 14,
+    "certain": 14,
+    "auto_right": 14
+   },
+   "chemical_name": {
+    "n": 2,
+    "certain": 2,
+    "auto_right": 2
+   },
+   "exact": {
+    "n": 4,
+    "certain": 4,
+    "auto_right": 4
+   },
+   "generic": {
+    "n": 6,
+    "none": 6,
+    "none_right": 6
+   },
+   "inci_by_cas": {
+    "n": 2,
+    "doubtful": 2,
+    "person_top_right": 2
+   },
+   "invented": {
+    "n": 8,
+    "none": 8,
+    "none_right": 8
+   },
+   "italian": {
+    "n": 17,
+    "certain": 7,
+    "auto_right": 7,
+    "doubtful": 9,
+    "person_top_right": 9,
+    "none": 1,
+    "none_right": 1
+   },
+   "less_specific": {
+    "n": 4,
+    "doubtful": 4,
+    "person_top_wrong": 4
+   },
+   "name_cas": {
+    "n": 7,
+    "certain": 7,
+    "auto_right": 7
+   },
+   "ordinary": {
+    "n": 17,
+    "none": 14,
+    "none_right": 14,
+    "doubtful": 3,
+    "person_top_wrong": 3
+   },
+   "typo1": {
+    "n": 7,
+    "doubtful": 6,
+    "person_top_right": 6,
+    "certain": 1,
+    "auto_right": 1
+   },
+   "typo2": {
+    "n": 4,
+    "doubtful": 4,
+    "person_top_right": 4
+   }
+  }
+ },
+ "qa_handwritten": {
+  "sentences": 31,
+  "kept": 31,
+  "answered_right_source": 22,
+  "kept_citations": 31,
+  "kept_citations_expected": 24,
+  "answered_other_source": 7,
+  "silent": 18,
+  "refused_right": 18,
+  "refused_wrong": 1,
+  "right_source_rate": 0.7333,
+  "right_source_ci": [
+   0.5555,
+   0.8582
+  ],
+  "refusal_precision": 0.9474,
+  "refusal_recall": 1.0,
+  "groundedness": 1.0,
+  "citation_accuracy": 0.7742
+ },
+ "qa_generated_cal": {
+  "answerable": 174,
+  "silent": 53,
+  "refused_answerable": 6,
+  "refused_silent": 50,
+  "right_source": 155,
+  "right_source_rate": 0.8908,
+  "by_family": {
+   "absent_substance": {
+    "answerable": 0,
+    "silent": 16,
+    "refused_answerable": 0,
+    "refused_answerable_rate": null,
+    "refused_silent": 15,
+    "refused_silent_rate": 0.9375,
+    "refused_silent_ci": [
+     0.7167,
+     0.9889
+    ],
+    "right_source": 0,
+    "right_source_rate": null,
+    "right_source_ci": null
+   },
+   "absent_topic": {
+    "answerable": 0,
+    "silent": 13,
+    "refused_answerable": 0,
+    "refused_answerable_rate": null,
+    "refused_silent": 11,
+    "refused_silent_rate": 0.8462,
+    "refused_silent_ci": [
+     0.5776,
+     0.9567
+    ],
+    "right_source": 0,
+    "right_source_rate": null,
+    "right_source_ci": null
+   },
+   "article": {
+    "answerable": 54,
+    "silent": 0,
+    "refused_answerable": 6,
+    "refused_answerable_rate": 0.1111,
+    "refused_silent": 0,
+    "refused_silent_rate": null,
+    "refused_silent_ci": null,
+    "right_source": 35,
+    "right_source_rate": 0.6481,
+    "right_source_ci": [
+     0.5148,
+     0.7618
+    ]
+   },
+   "entry": {
+    "answerable": 120,
+    "silent": 0,
+    "refused_answerable": 0,
+    "refused_answerable_rate": 0.0,
+    "refused_silent": 0,
+    "refused_silent_rate": null,
+    "refused_silent_ci": null,
+    "right_source": 120,
+    "right_source_rate": 1.0,
+    "right_source_ci": [
+     0.969,
+     1.0
+    ]
+   },
+   "near_miss": {
+    "answerable": 0,
+    "silent": 24,
+    "refused_answerable": 0,
+    "refused_answerable_rate": null,
+    "refused_silent": 24,
+    "refused_silent_rate": 1.0,
+    "refused_silent_ci": [
+     0.862,
+     1.0
+    ],
+    "right_source": 0,
+    "right_source_rate": null,
+    "right_source_ci": null
+   }
+  }
+ },
+ "qa_generated_test": {
+  "answerable": 141,
+  "silent": 48,
+  "refused_answerable": 9,
+  "refused_silent": 47,
+  "right_source": 122,
+  "right_source_rate": 0.8652,
+  "by_family": {
+   "absent_substance": {
+    "answerable": 0,
+    "silent": 11,
+    "refused_answerable": 0,
+    "refused_answerable_rate": null,
+    "refused_silent": 11,
+    "refused_silent_rate": 1.0,
+    "refused_silent_ci": [
+     0.7412,
+     1.0
+    ],
+    "right_source": 0,
+    "right_source_rate": null,
+    "right_source_ci": null
+   },
+   "absent_topic": {
+    "answerable": 0,
+    "silent": 15,
+    "refused_answerable": 0,
+    "refused_answerable_rate": null,
+    "refused_silent": 14,
+    "refused_silent_rate": 0.9333,
+    "refused_silent_ci": [
+     0.7018,
+     0.9881
+    ],
+    "right_source": 0,
+    "right_source_rate": null,
+    "right_source_ci": null
+   },
+   "article": {
+    "answerable": 30,
+    "silent": 0,
+    "refused_answerable": 7,
+    "refused_answerable_rate": 0.2333,
+    "refused_silent": 0,
+    "refused_silent_rate": null,
+    "refused_silent_ci": null,
+    "right_source": 15,
+    "right_source_rate": 0.5,
+    "right_source_ci": [
+     0.3315,
+     0.6685
+    ]
+   },
+   "entry": {
+    "answerable": 111,
+    "silent": 1,
+    "refused_answerable": 2,
+    "refused_answerable_rate": 0.018,
+    "refused_silent": 1,
+    "refused_silent_rate": 1.0,
+    "refused_silent_ci": [
+     0.2065,
+     1.0
+    ],
+    "right_source": 107,
+    "right_source_rate": 0.964,
+    "right_source_ci": [
+     0.911,
+     0.9859
+    ]
+   },
+   "near_miss": {
+    "answerable": 0,
+    "silent": 21,
+    "refused_answerable": 0,
+    "refused_answerable_rate": null,
+    "refused_silent": 21,
+    "refused_silent_rate": 1.0,
+    "refused_silent_ci": [
+     0.8454,
+     1.0
+    ],
+    "right_source": 0,
+    "right_source_rate": null,
+    "right_source_ci": null
+   }
+  }
+ }
+}

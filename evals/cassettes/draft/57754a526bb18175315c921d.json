@@ -1,0 +1,65 @@
+{
+ "purpose": "draft",
+ "prompt_version": "draft-v1",
+ "cache_id": "P-010:2026-11-01:A5",
+ "answer": {
+  "sentences": [
+   {
+    "text": "L'allegato I, parte A, richiede per questa sezione: «Uso normale e ragionevolmente prevedibile L'uso normale e ragionevolmente prevedibile del prodotto.».",
+    "citations": [
+     {
+      "source": "it:annexI.A.5",
+      "quote": "Uso normale e ragionevolmente prevedibile L'uso normale e ragionevolmente prevedibile del prodotto."
+     }
+    ]
+   },
+   {
+    "text": "Tipo di prodotto: Rossetto, senza risciacquo.",
+    "citations": [
+     {
+      "source": "dossier:product",
+      "quote": "Tipo: Rossetto"
+     },
+     {
+      "source": "it:pre.b",
+      "quote": "b) «prodotto da non sciacquare» significa un prodotto cosmetico destinato a restare a contatto prolungato con la cute, le zone pilifere o"
+     }
+    ]
+   },
+   {
+    "text": "L'allegato I, parte A, richiede per questa sezione: «Uso normale e ragionevolmente prevedibile L'uso normale e ragionevolmente prevedibile del prodotto.». Il valore è 12,5 %.",
+    "citations": [
+     {
+      "source": "it:annexI.A.5",
+      "quote": "Uso normale e ragionevolmente prevedibile L'uso normale e ragionevolmente prevedibile del prodotto."
+     }
+    ]
+   },
+   {
+    "text": "Il fascicolo conferma la conformità dell'ingrediente.",
+    "citations": [
+     {
+      "source": "it:annexI.A.5",
+      "quote": "la sostanza è sicura in ogni concentrazione d'uso"
+     }
+    ]
+   }
+  ],
+  "silent": false,
+  "_eval_truth": [
+   "good",
+   "good",
+   "number_changed",
+   "quote_invented"
+  ]
+ },
+ "usage": {
+  "input_tokens": 404,
+  "output_tokens": 323,
+  "ms": 0,
+  "cost_usd": 0.0,
+  "cached": false,
+  "provider": "fake",
+  "model": "fake-draft-v1"
+ }
+}

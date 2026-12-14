@@ -1,0 +1,65 @@
+{
+ "purpose": "draft",
+ "prompt_version": "draft-v1",
+ "cache_id": "P-006:2026-11-01:A5",
+ "answer": {
+  "sentences": [
+   {
+    "text": "L'allegato I, parte A, richiede per questa sezione: «Uso normale e ragionevolmente prevedibile L'uso normale e ragionevolmente prevedibile del prodotto.».",
+    "citations": [
+     {
+      "source": "it:annexI.A.5",
+      "quote": "Uso normale e ragionevolmente prevedibile L'uso normale e ragionevolmente prevedibile del prodotto."
+     }
+    ]
+   },
+   {
+    "text": "Tipo di prodotto: Shampoo, da risciacquare.",
+    "citations": [
+     {
+      "source": "dossier:product",
+      "quote": "Tipo: Shampoo"
+     },
+     {
+      "source": "it:pre.a",
+      "quote": "a) «prodotto da sciacquare» significa un prodotto cosmetico destinato a essere rimosso dopo l'applicazione sulla cute, le zone pilifere o"
+     }
+    ]
+   },
+   {
+    "text": "Il fascicolo conferma la conformità dell'ingrediente.",
+    "citations": [
+     {
+      "source": "it:annexI.A.5",
+      "quote": "la sostanza è sicura in ogni concentrazione d'uso"
+     }
+    ]
+   },
+   {
+    "text": "La voce dell'allegato non pone limiti.",
+    "citations": [
+     {
+      "source": "IV/999",
+      "quote": "nessun limite di concentrazione previsto"
+     }
+    ]
+   }
+  ],
+  "silent": false,
+  "_eval_truth": [
+   "good",
+   "good",
+   "quote_invented",
+   "source_not_retrieved"
+  ]
+ },
+ "usage": {
+  "input_tokens": 433,
+  "output_tokens": 269,
+  "ms": 0,
+  "cost_usd": 0.0,
+  "cached": false,
+  "provider": "fake",
+  "model": "fake-draft-v1"
+ }
+}

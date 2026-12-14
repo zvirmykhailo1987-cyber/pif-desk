@@ -1,0 +1,32 @@
+{% extends "base.html" %}
+{% block title %}Versioni della normativa{% endblock %}
+{% block content %}
+<div class="head"><div><p class="eyebrow">Versioni consolidate caricate · caricamento incrementale</p><h1>La normativa a una data</h1>
+  <p class="lead">Ogni caricamento confronta ogni voce con quella aperta: una voce cambiata chiude la versione precedente e ne apre una nuova, mai la sovrascrive.</p></div></div>
+<form class="bar" method="get" action="/legge">
+  <label class="field">Data <input type="date" name="data" value="{{ when }}"></label>
+  <button class="btn primary" type="submit">{{ m.icon('calendar') }}Mostra</button>
+</form>
+<div class="grid g2">
+  <div class="card"><h3>In vigore al {{ when }}</h3>
+    {% if info.in_force %}<p><strong class="mono">{{ info.in_force.celex }}</strong></p><p class="small muted">{{ info.in_force.title }}</p>
+    {% else %}<p class="note warn">{{ info.note }}</p>{% endif %}
+    <p class="small faint section-gap">{{ info.note if info.in_force }}</p></div>
+  <div class="card"><h3>Versioni caricate</h3><ul class="list small">{% for v in info.loaded %}<li class="mono">{{ v.celex }}</li>{% endfor %}</ul></div>
+</div>
+{% if info.in_force %}
+<section>
+  <h2>Voci che cambiano dopo il {{ when }}</h2>
+  {% if info.changes_after %}<div class="table-wrap"><table><thead><tr><th>Voce</th><th>Versione dal</th><th>al</th><th>Atto</th></tr></thead><tbody>
+  {% for c in info.changes_after[:120] %}<tr><td>{{ m.entry_link(c.annex ~ '/' ~ c.ref) }}</td><td class="num">{{ c.valid_from }}</td><td class="num">{{ c.valid_to or '—' }}</td><td><a class="mono" href="/grafo?nodo=act:{{ c.act_celex }}">{{ c.act_celex }}</a></td></tr>{% endfor %}
+  </tbody></table></div>
+  {% else %}{{ m.empty("Nessuna voce caricata cambia dopo questa data.", 'calendar', '/legge?data=2025-01-15', 'Prova il 2025-01-15') }}{% endif %}
+</section>
+{% endif %}
+<section>
+  <h2>Ultimi atti modificativi</h2>
+  <div class="table-wrap"><table><thead><tr><th>Marcatore</th><th>Atto</th><th>GU</th><th></th></tr></thead><tbody>
+  {% for a in acts %}<tr><td class="mono">▼{{ a.marker }}</td><td><a href="/grafo?nodo=act:{{ a.celex }}">{{ a.title }}</a></td><td class="num">{{ a.oj_date }}</td><td>{% if a.cmr %}<span class="tag cmr">CMR</span>{% endif %}</td></tr>{% endfor %}
+  </tbody></table></div>
+</section>
+{% endblock %}

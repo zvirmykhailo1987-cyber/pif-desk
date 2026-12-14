@@ -1,0 +1,28 @@
+{
+ "purpose": "qa",
+ "prompt_version": "qa-v1",
+ "cache_id": "cosa va notificato in caso di effetti indesiderabili gravi?",
+ "answer": {
+  "refused": false,
+  "sentences": [
+   {
+    "text": "Secondo la fonte: «Effetti indesiderabili ed effetti indesiderabili gravi Tutti i dati disponibili sugli effetti indesiderabili e sugli effetti indesiderabili».",
+    "citations": [
+     {
+      "source": "it:annexI.A.9",
+      "quote": "Effetti indesiderabili ed effetti indesiderabili gravi Tutti i dati disponibili sugli effetti indesiderabili e sugli effetti indesiderabili"
+     }
+    ]
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 823,
+  "output_tokens": 103,
+  "ms": 0,
+  "cost_usd": 0.0,
+  "cached": false,
+  "provider": "fake",
+  "model": "fake-qa-v1"
+ }
+}

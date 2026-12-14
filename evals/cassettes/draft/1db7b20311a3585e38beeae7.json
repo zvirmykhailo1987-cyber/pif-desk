@@ -1,0 +1,103 @@
+{
+ "purpose": "draft",
+ "prompt_version": "draft-v1",
+ "cache_id": "P-005:2026-11-01:A1",
+ "answer": {
+  "sentences": [
+   {
+    "text": "L'allegato I, parte A, richiede per questa sezione: «Composizione quantitativa e qualitativa dei prodotti cosmetici La composizione qualitativa e quantitativa del prodotto cosmetico, inclusa».",
+    "citations": [
+     {
+      "source": "it:annexI.A.1",
+      "quote": "Composizione quantitativa e qualitativa dei prodotti cosmetici La composizione qualitativa e quantitativa del prodotto cosmetico, inclusa"
+     }
+    ]
+   },
+   {
+    "text": "La formula comprende 3 ingredienti identificati; la somma delle righe è 100 %.",
+    "citations": [
+     {
+      "source": "dossier:formula",
+      "quote": "Ingredienti identificati: 3. Somma delle righe della formula: 100 %"
+     }
+    ]
+   },
+   {
+    "text": "DI-HEMA TRIMETHYLHEXYL DICARBAMATE è presente al 64,4 % ed è disciplinato dall'allegato III, voce 314.",
+    "citations": [
+     {
+      "source": "dossier:formula",
+      "quote": "DI-HEMA TRIMETHYLHEXYL DICARBAMATE 64,4 %"
+     },
+     {
+      "source": "III/314",
+      "quote": "Acido 11,14-diossa-2,9-diazaeptadec-16-enoico, 4,4,6,16-tetrametil-10,15-diosso-, 2-[(2-metil-1-osso-2-propenil) ossi]etil estere"
+     }
+    ]
+   },
+   {
+    "text": "HEMA è presente al 27,6 % ed è disciplinato dall'allegato III, voce 313.",
+    "citations": [
+     {
+      "source": "dossier:formula",
+      "quote": "HEMA 27,6 %"
+     },
+     {
+      "source": "III/313",
+      "quote": "metacrilato di 2-idrossietile"
+     }
+    ]
+   },
+   {
+    "text": "Trimethylbenzoyl diphenylphosphine oxide è presente al 3 % ed è disciplinato dall'allegato II, voce 1731.",
+    "citations": [
+     {
+      "source": "dossier:formula",
+      "quote": "Trimethylbenzoyl diphenylphosphine oxide 3 %"
+     },
+     {
+      "source": "II/1731",
+      "quote": "Ossido di difenil(2,4,6-trimetilbenzoil)fosfina"
+     }
+    ]
+   },
+   {
+    "text": "Il fascicolo conferma la conformità dell'ingrediente.",
+    "citations": [
+     {
+      "source": "it:annexI.A.1",
+      "quote": "la sostanza è sicura in ogni concentrazione d'uso"
+     }
+    ]
+   },
+   {
+    "text": "L'allegato I, parte A, richiede per questa sezione: «Composizione quantitativa e qualitativa dei prodotti cosmetici La composizione qualitativa e quantitativa del prodotto cosmetico, inclusa». Il valore è 12,5 %.",
+    "citations": [
+     {
+      "source": "it:annexI.A.1",
+      "quote": "Composizione quantitativa e qualitativa dei prodotti cosmetici La composizione qualitativa e quantitativa del prodotto cosmetico, inclusa"
+     }
+    ]
+   }
+  ],
+  "silent": false,
+  "_eval_truth": [
+   "good",
+   "good",
+   "good",
+   "good",
+   "good",
+   "quote_invented",
+   "number_changed"
+  ]
+ },
+ "usage": {
+  "input_tokens": 913,
+  "output_tokens": 578,
+  "ms": 0,
+  "cost_usd": 0.0,
+  "cached": false,
+  "provider": "fake",
+  "model": "fake-draft-v1"
+ }
+}

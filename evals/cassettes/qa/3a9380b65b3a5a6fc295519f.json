@@ -1,0 +1,28 @@
+{
+ "purpose": "qa",
+ "prompt_version": "qa-v1",
+ "cache_id": "quanto guadagna in media un valutatore della sicurezza?",
+ "answer": {
+  "refused": false,
+  "sentences": [
+   {
+    "text": "Secondo la fonte: «Informazioni sul valutatore e approvazione della parte B Nome e indirizzo del valutatore della sicurezza.».",
+    "citations": [
+     {
+      "source": "it:annexI.B.4",
+      "quote": "Informazioni sul valutatore e approvazione della parte B Nome e indirizzo del valutatore della sicurezza."
+     }
+    ]
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 967,
+  "output_tokens": 86,
+  "ms": 0,
+  "cost_usd": 0.0,
+  "cached": false,
+  "provider": "fake",
+  "model": "fake-qa-v1"
+ }
+}

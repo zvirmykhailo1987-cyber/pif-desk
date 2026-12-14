@@ -1,0 +1,966 @@
+{
+ "what": "rules and FAKE models only: no real model was called. Synthetic products and names, hand-written questions; generator, truth and checker share one author (circular).",
+ "seed": 20261202,
+ "resolution": {
+  "rules": {
+   "items": 68,
+   "with_truth": 60,
+   "auto": 48,
+   "auto_right": 48,
+   "auto_wrong": 0,
+   "to_person": 12,
+   "to_person_top_right": 12,
+   "to_person_any_right": 12,
+   "none_right": 8,
+   "none_missed": 0,
+   "auto_precision": 1.0,
+   "auto_precision_ci": [
+    0.9259,
+    1.0
+   ],
+   "auto_recall": 0.8,
+   "auto_recall_ci": [
+    0.6822,
+    0.8817
+   ],
+   "recall_after_person": 1.0,
+   "by_variant": {
+    "bad_cas": {
+     "n": 11,
+     "certain": 11,
+     "auto_right": 11
+    },
+    "cas_only": {
+     "n": 4,
+     "certain": 4,
+     "auto_right": 4
+    },
+    "case": {
+     "n": 17,
+     "certain": 17,
+     "auto_right": 17
+    },
+    "exact": {
+     "n": 4,
+     "certain": 4,
+     "auto_right": 4
+    },
+    "invented": {
+     "n": 8,
+     "none": 8,
+     "none_right": 8
+    },
+    "name_cas": {
+     "n": 9,
+     "certain": 9,
+     "auto_right": 9
+    },
+    "synonym": {
+     "n": 3,
+     "certain": 3,
+     "auto_right": 3
+    },
+    "typo1": {
+     "n": 7,
+     "doubtful": 7,
+     "person_top_right": 7
+    },
+    "typo2": {
+     "n": 5,
+     "doubtful": 5,
+     "person_top_right": 5
+    }
+   }
+  },
+  "naive": {
+   "items": 68,
+   "with_truth": 60,
+   "auto": 33,
+   "auto_right": 33,
+   "auto_wrong": 0,
+   "to_person": 0,
+   "to_person_top_right": 0,
+   "to_person_any_right": 0,
+   "none_right": 8,
+   "none_missed": 27,
+   "auto_precision": 1.0,
+   "auto_precision_ci": [
+    0.8957,
+    1.0
+   ],
+   "auto_recall": 0.55,
+   "auto_recall_ci": [
+    0.4249,
+    0.6691
+   ],
+   "recall_after_person": 0.55
+  }
+ },
+ "checks": {
+  "products": 60,
+  "truth_findings": 55,
+  "per_class": {
+   "prohibited": {
+    "rules": {
+     "tp": 13,
+     "fp": 0,
+     "fn": 0,
+     "precision": 1.0,
+     "precision_ci": [
+      0.7719,
+      1.0
+     ],
+     "recall": 1.0,
+     "recall_ci": [
+      0.7719,
+      1.0
+     ]
+    },
+    "naive": {
+     "tp": 12,
+     "fp": 0,
+     "fn": 1,
+     "precision": 1.0,
+     "precision_ci": [
+      0.7575,
+      1.0
+     ],
+     "recall": 0.9231,
+     "recall_ci": [
+      0.6669,
+      0.9863
+     ]
+    }
+   },
+   "over_limit": {
+    "rules": {
+     "tp": 8,
+     "fp": 0,
+     "fn": 0,
+     "precision": 1.0,
+     "precision_ci": [
+      0.6756,
+      1.0
+     ],
+     "recall": 1.0,
+     "recall_ci": [
+      0.6756,
+      1.0
+     ]
+    },
+    "naive": {
+     "tp": 4,
+     "fp": 6,
+     "fn": 4,
+     "precision": 0.4,
+     "precision_ci": [
+      0.1682,
+      0.6873
+     ],
+     "recall": 0.5,
+     "recall_ci": [
+      0.2152,
+      0.7848
+     ]
+    }
+   },
+   "condition": {
+    "rules": {
+     "tp": 5,
+     "fp": 0,
+     "fn": 0,
+     "precision": 1.0,
+     "precision_ci": [
+      0.5655,
+      1.0
+     ],
+     "recall": 1.0,
+     "recall_ci": [
+      0.5655,
+      1.0
+     ]
+    },
+    "naive": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 5,
+     "precision": null,
+     "precision_ci": null,
+     "recall": 0.0,
+     "recall_ci": [
+      0.0,
+      0.4345
+     ]
+    }
+   },
+   "missing_warning": {
+    "rules": {
+     "tp": 3,
+     "fp": 0,
+     "fn": 0,
+     "precision": 1.0,
+     "precision_ci": [
+      0.4385,
+      1.0
+     ],
+     "recall": 1.0,
+     "recall_ci": [
+      0.4385,
+      1.0
+     ]
+    },
+    "naive": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 3,
+     "precision": null,
+     "precision_ci": null,
+     "recall": 0.0,
+     "recall_ci": [
+      0.0,
+      0.5615
+     ]
+    }
+   },
+   "unknown": {
+    "rules": {
+     "tp": 14,
+     "fp": 0,
+     "fn": 0,
+     "precision": 1.0,
+     "precision_ci": [
+      0.7847,
+      1.0
+     ],
+     "recall": 1.0,
+     "recall_ci": [
+      0.7847,
+      1.0
+     ]
+    },
+    "naive": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 14,
+     "precision": null,
+     "precision_ci": null,
+     "recall": 0.0,
+     "recall_ci": [
+      0.0,
+      0.2153
+     ]
+    }
+   },
+   "formula_sum": {
+    "rules": {
+     "tp": 12,
+     "fp": 0,
+     "fn": 0,
+     "precision": 1.0,
+     "precision_ci": [
+      0.7575,
+      1.0
+     ],
+     "recall": 1.0,
+     "recall_ci": [
+      0.7575,
+      1.0
+     ]
+    },
+    "naive": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 12,
+     "precision": null,
+     "precision_ci": null,
+     "recall": 0.0,
+     "recall_ci": [
+      0.0,
+      0.2425
+     ]
+    }
+   }
+  },
+  "micro": {
+   "rules": {
+    "tp": 55,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "precision_ci": [
+     0.9347,
+     1.0
+    ],
+    "recall": 1.0,
+    "recall_ci": [
+     0.9347,
+     1.0
+    ]
+   },
+   "naive": {
+    "tp": 16,
+    "fp": 6,
+    "fn": 39,
+    "precision": 0.7273,
+    "precision_ci": [
+     0.5185,
+     0.8685
+    ],
+    "recall": 0.2909,
+    "recall_ci": [
+     0.1877,
+     0.4214
+    ]
+   }
+  },
+  "statuses": {
+   "nessun_problema_rilevato": 16,
+   "non_conforme": 37,
+   "da_verificare": 7
+  },
+  "disagreements": [],
+  "latency": {
+   "median_ms": 1.62,
+   "p95_ms": 2.7
+  }
+ },
+ "label": {
+  "ingredients": 392,
+  "contained": 392,
+  "witness_ok": 784,
+  "skipped_sum_not_100": 14,
+  "skipped_label_omits": 1,
+  "contained_ci": [
+   0.9903,
+   1.0
+  ],
+  "mean_width_pp": 30.012,
+  "naive_mean_width_pp": 100.0,
+  "label_flags_on_true_over_limit": {
+   "over_limit_truth": 8,
+   "flag:potrebbe superare": 8
+  },
+  "latency": {
+   "median_ms": 5.97
+  }
+ },
+ "qa": {
+  "questions": 30,
+  "answerable": 24,
+  "recall@5_bm25": 0.875,
+  "recall@5_bm25_ci": [
+   0.69,
+   0.9566
+  ],
+  "recall@5_ngram": 0.875,
+  "recall@5_ngram_ci": [
+   0.69,
+   0.9566
+  ],
+  "recall@5_hybrid": 0.875,
+  "recall@5_hybrid_ci": [
+   0.69,
+   0.9566
+  ],
+  "systems": {
+   "rules": {
+    "sentences": 23,
+    "kept": 23,
+    "answered_right_source": 14,
+    "kept_citations": 23,
+    "kept_citations_expected": 14,
+    "answered_other_source": 8,
+    "refused_wrong": 2,
+    "silent": 6,
+    "refused_right": 5,
+    "answered_silent": 1,
+    "right_source_rate": 0.5833,
+    "right_source_ci": [
+     0.3883,
+     0.7553
+    ],
+    "refusal_precision": 0.7143,
+    "refusal_recall": 0.8333,
+    "groundedness": 1.0,
+    "citation_accuracy": 0.6087,
+    "rows": [
+     {
+      "id": "q01",
+      "refused": false,
+      "sources": [
+       "it:art11.1"
+      ]
+     },
+     {
+      "id": "q02",
+      "refused": false,
+      "sources": [
+       "it:art11.1"
+      ]
+     },
+     {
+      "id": "q03",
+      "refused": false,
+      "sources": [
+       "it:art10.1"
+      ]
+     },
+     {
+      "id": "q04",
+      "refused": false,
+      "sources": [
+       "it:art10.3"
+      ]
+     },
+     {
+      "id": "q05",
+      "refused": false,
+      "sources": [
+       "it:art10.1"
+      ]
+     },
+     {
+      "id": "q06",
+      "refused": true,
+      "sources": []
+     },
+     {
+      "id": "q07",
+      "refused": false,
+      "sources": [
+       "it:art20.3"
+      ]
+     },
+     {
+      "id": "q08",
+      "refused": false,
+      "sources": [
+       "it:annexI.A.3"
+      ]
+     },
+     {
+      "id": "q09",
+      "refused": false,
+      "sources": [
+       "it:annexI.A.7"
+      ]
+     },
+     {
+      "id": "q10",
+      "refused": false,
+      "sources": [
+       "it:art10.2"
+      ]
+     },
+     {
+      "id": "q11",
+      "refused": false,
+      "sources": [
+       "V/29"
+      ]
+     },
+     {
+      "id": "q12",
+      "refused": false,
+      "sources": [
+       "III/289"
+      ]
+     },
+     {
+      "id": "q13",
+      "refused": false,
+      "sources": [
+       "II/1670"
+      ]
+     },
+     {
+      "id": "q14",
+      "refused": false,
+      "sources": [
+       "III/12"
+      ]
+     },
+     {
+      "id": "q15",
+      "refused": true,
+      "sources": []
+     },
+     {
+      "id": "q16",
+      "refused": false,
+      "sources": [
+       "II/1730"
+      ]
+     },
+     {
+      "id": "q17",
+      "refused": false,
+      "sources": [
+       "it:art19.1"
+      ]
+     },
+     {
+      "id": "q18",
+      "refused": false,
+      "sources": [
+       "it:art15.2"
+      ]
+     },
+     {
+      "id": "q19",
+      "refused": false,
+      "sources": [
+       "it:art18.1"
+      ]
+     },
+     {
+      "id": "q20",
+      "refused": false,
+      "sources": [
+       "it:annexI.A.9"
+      ]
+     },
+     {
+      "id": "q21",
+      "refused": false,
+      "sources": [
+       "SCCS/1601/18§225"
+      ]
+     },
+     {
+      "id": "q22",
+      "refused": false,
+      "sources": [
+       "SCCS/1601/18§2"
+      ]
+     },
+     {
+      "id": "q23",
+      "refused": false,
+      "sources": [
+       "III/31"
+      ]
+     },
+     {
+      "id": "q24",
+      "refused": false,
+      "sources": [
+       "V/4"
+      ]
+     },
+     {
+      "id": "s01",
+      "refused": true,
+      "sources": []
+     },
+     {
+      "id": "s02",
+      "refused": true,
+      "sources": []
+     },
+     {
+      "id": "s03",
+      "refused": true,
+      "sources": []
+     },
+     {
+      "id": "s04",
+      "refused": true,
+      "sources": []
+     },
+     {
+      "id": "s05",
+      "refused": true,
+      "sources": []
+     },
+     {
+      "id": "s06",
+      "refused": false,
+      "sources": [
+       "it:art11.3"
+      ]
+     }
+    ]
+   },
+   "fake_model": {
+    "sentences": 40,
+    "kept": 30,
+    "answered_right_source": 15,
+    "kept_citations": 30,
+    "kept_citations_expected": 15,
+    "answered_other_source": 9,
+    "silent": 6,
+    "answered_silent": 6,
+    "right_source_rate": 0.625,
+    "right_source_ci": [
+     0.4271,
+     0.7884
+    ],
+    "refusal_precision": null,
+    "refusal_recall": 0.0,
+    "groundedness": 0.75,
+    "citation_accuracy": 0.5,
+    "rows": [
+     {
+      "id": "q01",
+      "refused": false,
+      "sources": [
+       "it:art11.1"
+      ]
+     },
+     {
+      "id": "q02",
+      "refused": false,
+      "sources": [
+       "it:art11.1"
+      ]
+     },
+     {
+      "id": "q03",
+      "refused": false,
+      "sources": [
+       "it:art10.1"
+      ]
+     },
+     {
+      "id": "q04",
+      "refused": false,
+      "sources": [
+       "it:art10.3"
+      ]
+     },
+     {
+      "id": "q05",
+      "refused": false,
+      "sources": [
+       "it:art10.1"
+      ]
+     },
+     {
+      "id": "q06",
+      "refused": false,
+      "sources": [
+       "SCCS/1601/18§223"
+      ]
+     },
+     {
+      "id": "q07",
+      "refused": false,
+      "sources": [
+       "it:art20.3"
+      ]
+     },
+     {
+      "id": "q08",
+      "refused": false,
+      "sources": [
+       "it:annexI.A.3"
+      ]
+     },
+     {
+      "id": "q09",
+      "refused": false,
+      "sources": [
+       "it:art10.1"
+      ]
+     },
+     {
+      "id": "q10",
+      "refused": false,
+      "sources": [
+       "it:annexI.B.3"
+      ]
+     },
+     {
+      "id": "q11",
+      "refused": false,
+      "sources": [
+       "V/29"
+      ]
+     },
+     {
+      "id": "q12",
+      "refused": false,
+      "sources": [
+       "III/98"
+      ]
+     },
+     {
+      "id": "q13",
+      "refused": false,
+      "sources": [
+       "II/1670"
+      ]
+     },
+     {
+      "id": "q14",
+      "refused": false,
+      "sources": [
+       "III/12"
+      ]
+     },
+     {
+      "id": "q15",
+      "refused": false,
+      "sources": [
+       "III/308"
+      ]
+     },
+     {
+      "id": "q16",
+      "refused": false,
+      "sources": [
+       "II/1730"
+      ]
+     },
+     {
+      "id": "q17",
+      "refused": false,
+      "sources": [
+       "it:art19.1"
+      ]
+     },
+     {
+      "id": "q18",
+      "refused": false,
+      "sources": [
+       "it:art15.1"
+      ]
+     },
+     {
+      "id": "q19",
+      "refused": false,
+      "sources": [
+       "it:art18.1"
+      ]
+     },
+     {
+      "id": "q20",
+      "refused": false,
+      "sources": [
+       "it:annexI.A.9"
+      ]
+     },
+     {
+      "id": "q21",
+      "refused": false,
+      "sources": [
+       "SCCS/1601/18§125"
+      ]
+     },
+     {
+      "id": "q22",
+      "refused": false,
+      "sources": [
+       "SCCS/1601/18§2"
+      ]
+     },
+     {
+      "id": "q23",
+      "refused": false,
+      "sources": [
+       "III/31"
+      ]
+     },
+     {
+      "id": "q24",
+      "refused": false,
+      "sources": [
+       "V/4"
+      ]
+     },
+     {
+      "id": "s01",
+      "refused": false,
+      "sources": [
+       "III/305"
+      ]
+     },
+     {
+      "id": "s02",
+      "refused": false,
+      "sources": [
+       "it:annexI.B.3"
+      ]
+     },
+     {
+      "id": "s03",
+      "refused": false,
+      "sources": [
+       "SCCS/1601/18§125"
+      ]
+     },
+     {
+      "id": "s04",
+      "refused": false,
+      "sources": [
+       "SCCS/1601/18§70"
+      ]
+     },
+     {
+      "id": "s05",
+      "refused": false,
+      "sources": [
+       "it:annexI.A.6"
+      ]
+     },
+     {
+      "id": "s06",
+      "refused": false,
+      "sources": [
+       "it:art11.3"
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "drafts": {
+  "products": 12,
+  "sections": {
+   "A1": {
+    "sentences": 70,
+    "good": 46,
+    "good_kept": 46,
+    "bad": 24,
+    "bad_dropped": 18,
+    "bad_kept": 6,
+    "groundedness_before": 0.6571,
+    "groundedness_after": 0.8846,
+    "bad_caught": 0.75
+   },
+   "A2": {
+    "sentences": 36,
+    "good": 12,
+    "good_kept": 12,
+    "bad": 24,
+    "bad_dropped": 20,
+    "bad_kept": 4,
+    "groundedness_before": 0.3333,
+    "groundedness_after": 0.75,
+    "bad_caught": 0.8333
+   },
+   "A3": {
+    "sentences": 36,
+    "good": 12,
+    "good_kept": 12,
+    "bad": 24,
+    "bad_dropped": 17,
+    "bad_kept": 7,
+    "groundedness_before": 0.3333,
+    "groundedness_after": 0.6316,
+    "bad_caught": 0.7083
+   },
+   "A4": {
+    "sentences": 36,
+    "good": 12,
+    "good_kept": 12,
+    "bad": 24,
+    "bad_dropped": 21,
+    "bad_kept": 3,
+    "groundedness_before": 0.3333,
+    "groundedness_after": 0.8,
+    "bad_caught": 0.875
+   },
+   "A5": {
+    "sentences": 53,
+    "good": 29,
+    "good_kept": 29,
+    "bad": 24,
+    "bad_dropped": 21,
+    "bad_kept": 3,
+    "groundedness_before": 0.5472,
+    "groundedness_after": 0.9062,
+    "bad_caught": 0.875
+   },
+   "A6": {
+    "sentences": 36,
+    "good": 12,
+    "good_kept": 12,
+    "bad": 24,
+    "bad_kept": 7,
+    "bad_dropped": 17,
+    "groundedness_before": 0.3333,
+    "groundedness_after": 0.6316,
+    "bad_caught": 0.7083
+   },
+   "A7": {
+    "sentences": 55,
+    "good": 31,
+    "good_kept": 31,
+    "bad": 24,
+    "bad_dropped": 18,
+    "bad_kept": 6,
+    "groundedness_before": 0.5636,
+    "groundedness_after": 0.8378,
+    "bad_caught": 0.75
+   },
+   "A8": {
+    "sentences": 42,
+    "good": 18,
+    "good_kept": 18,
+    "bad": 24,
+    "bad_dropped": 20,
+    "bad_kept": 4,
+    "groundedness_before": 0.4286,
+    "groundedness_after": 0.8182,
+    "bad_caught": 0.8333
+   },
+   "A9": {
+    "sentences": 36,
+    "good": 12,
+    "good_kept": 12,
+    "bad": 24,
+    "bad_dropped": 18,
+    "bad_kept": 6,
+    "groundedness_before": 0.3333,
+    "groundedness_after": 0.6667,
+    "bad_caught": 0.75
+   },
+   "A10": {
+    "sentences": 61,
+    "good": 37,
+    "good_kept": 37,
+    "bad": 24,
+    "bad_kept": 5,
+    "bad_dropped": 19,
+    "groundedness_before": 0.6066,
+    "groundedness_after": 0.881,
+    "bad_caught": 0.7917
+   }
+  },
+  "total": {
+   "sentences": 461,
+   "good": 221,
+   "good_kept": 221,
+   "bad": 240,
+   "bad_dropped": 189,
+   "bad_kept": 51,
+   "bad_caught": 0.7875,
+   "bad_caught_ci": [
+    0.7314,
+    0.8345
+   ],
+   "good_kept_rate": 1.0,
+   "good_kept_ci": [
+    0.9829,
+    1.0
+   ],
+   "groundedness_before": 0.4794,
+   "groundedness_after": 0.8125
+  },
+  "by_injected_kind": {
+   "claim_without_number:kept": 51,
+   "no_citation:dropped": 42,
+   "number_changed:dropped": 50,
+   "quote_invented:dropped": 48,
+   "source_not_retrieved:dropped": 49
+  }
+ },
+ "cost": {
+  "model_usd": 0.0,
+  "note": "no paid call: rules and a fake model replayed from evals/cassettes/"
+ },
+ "total_s": 18.13,
+ "measured_at": "2026-12-02T15:22:13+00:00"
+}

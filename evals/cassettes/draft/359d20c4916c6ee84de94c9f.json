@@ -1,0 +1,51 @@
+{
+ "purpose": "draft",
+ "prompt_version": "draft-v1",
+ "cache_id": "P-007:2026-11-01:A9",
+ "answer": {
+  "sentences": [
+   {
+    "text": "L'allegato I, parte A, richiede per questa sezione: «Effetti indesiderabili ed effetti indesiderabili gravi Tutti i dati disponibili sugli effetti indesiderabili e sugli effetti indesiderabili».",
+    "citations": [
+     {
+      "source": "it:annexI.A.9",
+      "quote": "Effetti indesiderabili ed effetti indesiderabili gravi Tutti i dati disponibili sugli effetti indesiderabili e sugli effetti indesiderabili"
+     }
+    ]
+   },
+   {
+    "text": "L'allegato I, parte A, richiede per questa sezione: «Effetti indesiderabili ed effetti indesiderabili gravi Tutti i dati disponibili sugli effetti indesiderabili e sugli effetti indesiderabili». Il valore è 12,5 %.",
+    "citations": [
+     {
+      "source": "it:annexI.A.9",
+      "quote": "Effetti indesiderabili ed effetti indesiderabili gravi Tutti i dati disponibili sugli effetti indesiderabili e sugli effetti indesiderabili"
+     }
+    ]
+   },
+   {
+    "text": "La voce dell'allegato non pone limiti.",
+    "citations": [
+     {
+      "source": "IV/999",
+      "quote": "nessun limite di concentrazione previsto"
+     }
+    ]
+   }
+  ],
+  "silent": false,
+  "_eval_truth": [
+   "good",
+   "number_changed",
+   "source_not_retrieved"
+  ]
+ },
+ "usage": {
+  "input_tokens": 793,
+  "output_tokens": 273,
+  "ms": 0,
+  "cost_usd": 0.0,
+  "cached": false,
+  "provider": "fake",
+  "model": "fake-draft-v1"
+ }
+}

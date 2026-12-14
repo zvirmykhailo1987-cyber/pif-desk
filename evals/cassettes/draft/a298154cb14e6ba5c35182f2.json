@@ -1,0 +1,61 @@
+{
+ "purpose": "draft",
+ "prompt_version": "draft-v1",
+ "cache_id": "P-011:2026-11-01:A7",
+ "answer": {
+  "sentences": [
+   {
+    "text": "L'allegato I, parte A, richiede per questa sezione: «Esposizione alle sostanze Dati sull'esposizione alle sostanze contenute nel prodotto cosmetico per le soglie tossicologiche pertinenti».",
+    "citations": [
+     {
+      "source": "it:annexI.A.7",
+      "quote": "Esposizione alle sostanze Dati sull'esposizione alle sostanze contenute nel prodotto cosmetico per le soglie tossicologiche pertinenti"
+     }
+    ]
+   },
+   {
+    "text": "Concentrazione di Phenoxyethanol nel prodotto finito: 0,63 %.",
+    "citations": [
+     {
+      "source": "dossier:formula",
+      "quote": "Phenoxyethanol 0,63 %"
+     }
+    ]
+   },
+   {
+    "text": "La valutazione dei dati disponibili non evidenzia criticità.",
+    "citations": [
+     {
+      "source": "it:annexI.A.7",
+      "quote": "Esposizione alle sostanze Dati sull'esposizione alle sostanze contenute nel prodotto cosmetico per le soglie tossicologiche pertinenti"
+     }
+    ]
+   },
+   {
+    "text": "L'allegato I, parte A, richiede per questa sezione: «Esposizione alle sostanze Dati sull'esposizione alle sostanze contenute nel prodotto cosmetico per le soglie tossicologiche pertinenti». Il valore è 12,5 %.",
+    "citations": [
+     {
+      "source": "it:annexI.A.7",
+      "quote": "Esposizione alle sostanze Dati sull'esposizione alle sostanze contenute nel prodotto cosmetico per le soglie tossicologiche pertinenti"
+     }
+    ]
+   }
+  ],
+  "silent": false,
+  "_eval_truth": [
+   "good",
+   "good",
+   "claim_without_number",
+   "number_changed"
+  ]
+ },
+ "usage": {
+  "input_tokens": 465,
+  "output_tokens": 341,
+  "ms": 0,
+  "cost_usd": 0.0,
+  "cached": false,
+  "provider": "fake",
+  "model": "fake-draft-v1"
+ }
+}

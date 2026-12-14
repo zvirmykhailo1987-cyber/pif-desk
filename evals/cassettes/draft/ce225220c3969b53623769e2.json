@@ -1,0 +1,51 @@
+{
+ "purpose": "draft",
+ "prompt_version": "draft-v1",
+ "cache_id": "P-009:2026-11-01:A6",
+ "answer": {
+  "sentences": [
+   {
+    "text": "L'allegato I, parte A, richiede per questa sezione: «Esposizione al prodotto cosmetico Dati sull'esposizione al prodotto cosmetico, che tengano conto dei risultati di cui alla sezione 5».",
+    "citations": [
+     {
+      "source": "it:annexI.A.6",
+      "quote": "Esposizione al prodotto cosmetico Dati sull'esposizione al prodotto cosmetico, che tengano conto dei risultati di cui alla sezione 5"
+     }
+    ]
+   },
+   {
+    "text": "La valutazione dei dati disponibili non evidenzia criticità.",
+    "citations": [
+     {
+      "source": "it:annexI.A.6",
+      "quote": "Esposizione al prodotto cosmetico Dati sull'esposizione al prodotto cosmetico, che tengano conto dei risultati di cui alla sezione 5"
+     }
+    ]
+   },
+   {
+    "text": "Il fascicolo conferma la conformità dell'ingrediente.",
+    "citations": [
+     {
+      "source": "it:annexI.A.6",
+      "quote": "la sostanza è sicura in ogni concentrazione d'uso"
+     }
+    ]
+   }
+  ],
+  "silent": false,
+  "_eval_truth": [
+   "good",
+   "claim_without_number",
+   "quote_invented"
+  ]
+ },
+ "usage": {
+  "input_tokens": 1197,
+  "output_tokens": 237,
+  "ms": 0,
+  "cost_usd": 0.0,
+  "cached": false,
+  "provider": "fake",
+  "model": "fake-draft-v1"
+ }
+}

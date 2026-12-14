@@ -1,0 +1,28 @@
+{
+ "purpose": "qa",
+ "prompt_version": "qa-v1",
+ "cache_id": "quali avvertenze servono in etichetta per il perossido di idrogeno?",
+ "answer": {
+  "refused": false,
+  "sentences": [
+   {
+    "text": "Secondo la fonte: «Perossido di idrogeno e altri composti o miscele che liberano perossido di idrogeno, fra cui perossido di carbammide e perossido di zinco».",
+    "citations": [
+     {
+      "source": "III/12",
+      "quote": "Perossido di idrogeno e altri composti o miscele che liberano perossido di idrogeno, fra cui perossido di carbammide e perossido di zinco"
+     }
+    ]
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 1463,
+  "output_tokens": 100,
+  "ms": 0,
+  "cost_usd": 0.0,
+  "cached": false,
+  "provider": "fake",
+  "model": "fake-qa-v1"
+ }
+}

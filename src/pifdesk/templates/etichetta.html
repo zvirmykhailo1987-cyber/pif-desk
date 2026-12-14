@@ -1,0 +1,57 @@
+{% extends "base.html" %}
+{% block title %}Leggere un'etichetta{% endblock %}
+{% block content %}
+<div class="head">
+  <div><p class="eyebrow">Ricostruzione dall'elenco INCI · art. 19, par. 1, lett. g)</p><h1>Cosa può contenere questa etichetta</h1>
+    <p class="lead">Gli ingredienti oltre l'1 % sono in ordine decrescente, quelli all'1 % o meno in ordine libero, i coloranti alla fine; l'etichetta non dice dove passa la soglia dell'1 %. Per ogni posizione possibile della soglia il codice risolve i vincoli lineari esattamente e ne prende l'unione: l'intervallo di ogni ingrediente, con una formula d'esempio che raggiunge il massimo.</p></div>
+</div>
+<div class="split">
+  <form class="card stack" method="post" action="/etichetta">
+    <input type="hidden" name="csrf" value="{{ csrf }}">
+    <label class="field">Elenco degli ingredienti, come stampato <textarea name="text" rows="6">{{ text }}</textarea></label>
+    <div class="form-grid">
+      <label class="field">Tipo di prodotto
+        <select name="kind">{% for code, k in KINDS.items() %}<option value="{{ code }}" {% if code == kind %}selected{% endif %}>{{ k.it }}</option>{% endfor %}</select></label>
+      <label class="field">Normativa al <input type="date" name="data" value="{{ when }}"></label>
+    </div>
+    <label class="field">Ipotesi (facoltative), una per riga: <code>Phenoxyethanol &lt;= 1</code>, <code>Aqua &gt;= 60</code>, <code>Glycerin = 3</code>
+      <textarea name="assumptions" rows="3">{{ assumptions }}</textarea></label>
+    <div class="actions"><button class="btn primary" type="submit">{{ m.icon('scan') }}Calcola gli intervalli</button></div>
+  </form>
+  <aside class="card"><h3>Come leggere il risultato</h3>
+    <p class="small muted">«Potrebbe superare» vuol dire: esiste almeno una formula coerente con l'etichetta in cui la sostanza supera il limite dell'allegato per questo tipo di prodotto. Non vuol dire che lo superi. «Supera certamente»: anche il minimo è oltre il limite. Un'ipotesi stringe gli intervalli solo se è vera: è scritta nel risultato.</p></aside>
+</div>
+{% if result %}
+<section id="risultato">
+  <h2>Intervalli possibili</h2>
+  {% if not result.feasible %}<p class="note stop">Nessuna formula rispetta insieme l'etichetta, le ipotesi e la somma di 100 %: controlla le ipotesi.</p>
+  {% else %}
+  <p class="sub">{{ result['items'] }} ingredienti; la soglia dell'1 % può cadere dopo {{ result.feasible_k | length }} posizioni diverse.</p>
+  {% for n in result.notes %}<p class="small muted">{{ n }}</p>{% endfor %}
+  {% if chart %}
+  <div class="card section-gap">
+    <svg class="chart" viewBox="0 0 {{ chart.w }} {{ chart.h }}" role="img" aria-label="Intervalli di concentrazione in percentuale">
+      {% for t in chart.ticks %}<line class="grid" x1="{{ t.x }}" y1="2" x2="{{ t.x }}" y2="{{ chart.base }}"/><text x="{{ t.x }}" y="{{ chart.h - 6 }}" text-anchor="middle">{{ t.v }} %</text>{% endfor %}
+      <line class="axis" x1="{{ chart.x0 }}" y1="2" x2="{{ chart.x0 }}" y2="{{ chart.base }}"/>
+      {% for r in chart.rows %}
+        <text class="lbl" x="0" y="{{ r.y + 12 }}">{{ r.label }}</text>
+        <line class="range {{ r.cls }}" x1="{{ r.x1 }}" y1="{{ r.y + 8 }}" x2="{{ r.x2 }}" y2="{{ r.y + 8 }}"/>
+        {% if r.lim is not none %}<line class="lim" x1="{{ r.lim }}" y1="{{ r.y }}" x2="{{ r.lim }}" y2="{{ r.y + 16 }}"/>{% endif %}
+        <text x="{{ r.x2 + 8 }}" y="{{ r.y + 12 }}">{{ r.text }}</text>
+      {% endfor %}
+    </svg>
+    <div class="legend"><span><i class="base"></i>intervallo possibile</span><span><i class="warn"></i>potrebbe superare il limite</span><span><i class="stop"></i>vietato o supera certamente</span><span><i class="lim"></i>limite dell'allegato (% p/p)</span></div>
+  </div>
+  {% endif %}
+  <div class="table-wrap section-gap"><table>
+    <thead><tr><th class="n">#</th><th>Ingrediente</th><th class="n">Minimo %</th><th class="n">Massimo %</th><th>Allegati</th><th>Perché il massimo</th></tr></thead>
+    <tbody>{% for r in result.rows %}
+      <tr><td class="n">{{ r.position }}</td><td>{{ r.name }}{% if r.colorant %} <span class="tag">colorante</span>{% endif %}{% if r.resolved and r.resolved != r.name %}<br><span class="faint small">= {{ r.resolved }}</span>{% endif %}{% if r.status != 'certain' %}<br><span class="faint small">non identificato con certezza</span>{% endif %}</td>
+        <td class="n">{{ r.min_pct }}</td><td class="n">{{ r.max_pct }}</td>
+        <td>{% if r.flag %}<span class="status {{ {'vietato': 'stop', 'supera certamente': 'stop', 'potrebbe superare': 'warn'}.get(r.flag, 'ok') }}">{{ r.flag }}</span>{% endif %}{% for l in r.limits %}<br><span class="small mono">{{ l }}</span>{% endfor %}</td>
+        <td class="small muted">{{ r.explain }}</td></tr>
+    {% endfor %}</tbody></table></div>
+  {% endif %}
+</section>
+{% endif %}
+{% endblock %}

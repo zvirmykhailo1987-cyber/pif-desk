@@ -1,0 +1,51 @@
+{
+ "purpose": "draft",
+ "prompt_version": "draft-v1",
+ "cache_id": "P-004:2026-11-01:A3",
+ "answer": {
+  "sentences": [
+   {
+    "text": "L'allegato I, parte A, richiede per questa sezione: «Qualità microbiologica Le specifiche microbiologiche della sostanza o miscela e del prodotto cosmetico.».",
+    "citations": [
+     {
+      "source": "it:annexI.A.3",
+      "quote": "Qualità microbiologica Le specifiche microbiologiche della sostanza o miscela e del prodotto cosmetico."
+     }
+    ]
+   },
+   {
+    "text": "La valutazione dei dati disponibili non evidenzia criticità.",
+    "citations": [
+     {
+      "source": "it:annexI.A.3",
+      "quote": "Qualità microbiologica Le specifiche microbiologiche della sostanza o miscela e del prodotto cosmetico."
+     }
+    ]
+   },
+   {
+    "text": "La voce dell'allegato non pone limiti.",
+    "citations": [
+     {
+      "source": "IV/999",
+      "quote": "nessun limite di concentrazione previsto"
+     }
+    ]
+   }
+  ],
+  "silent": false,
+  "_eval_truth": [
+   "good",
+   "claim_without_number",
+   "source_not_retrieved"
+  ]
+ },
+ "usage": {
+  "input_tokens": 420,
+  "output_tokens": 210,
+  "ms": 0,
+  "cost_usd": 0.0,
+  "cached": false,
+  "provider": "fake",
+  "model": "fake-draft-v1"
+ }
+}

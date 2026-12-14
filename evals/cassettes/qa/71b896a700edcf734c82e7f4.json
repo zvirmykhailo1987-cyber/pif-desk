@@ -1,0 +1,28 @@
+{
+ "purpose": "qa",
+ "prompt_version": "qa-v1",
+ "cache_id": "quali sono le tariffe per notificare un prodotto nel cpnp?",
+ "answer": {
+  "refused": false,
+  "sentences": [
+   {
+    "text": "Secondo la fonte: «g) «prodotto per le unghie» significa un prodotto cosmetico destinato all'applicazione sulle unghie;».",
+    "citations": [
+     {
+      "source": "it:pre.g",
+      "quote": "g) «prodotto per le unghie» significa un prodotto cosmetico destinato all'applicazione sulle unghie;"
+     }
+    ]
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 656,
+  "output_tokens": 87,
+  "ms": 0,
+  "cost_usd": 0.0,
+  "cached": false,
+  "provider": "fake",
+  "model": "fake-qa-v1"
+ }
+}

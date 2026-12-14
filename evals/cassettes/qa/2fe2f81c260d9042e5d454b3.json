@@ -1,0 +1,28 @@
+{
+ "purpose": "qa",
+ "prompt_version": "qa-v1",
+ "cache_id": "qual e la concentrazione massima di fluoruro di sodio nei dentifrici?",
+ "answer": {
+  "refused": false,
+  "sentences": [
+   {
+    "text": "Secondo la fonte: «Allegato III, voce 31».",
+    "citations": [
+     {
+      "source": "III/31",
+      "quote": "Allegato III, voce 31"
+     }
+    ]
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 2346,
+  "output_tokens": 42,
+  "ms": 0,
+  "cost_usd": 0.0,
+  "cached": false,
+  "provider": "fake",
+  "model": "fake-qa-v1"
+ }
+}

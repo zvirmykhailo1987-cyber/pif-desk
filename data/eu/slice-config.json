@@ -1,0 +1,64 @@
+{
+ "_selection_rule": "Annex II entries kept = the refs in annex_II_refs + every entry with a CAS number in annex_II_cas + every entry that differs between the loaded versions. Each regulation-*.json lists which rule kept each entry under annex_II_selection.",
+ "versions": [
+  "02009R1223-20240424",
+  "02009R1223-20260518"
+ ],
+ "annexes_full": [
+  "III",
+  "IV",
+  "V",
+  "VI"
+ ],
+ "annex_II_refs": [
+  "221",
+  "289",
+  "675",
+  "677",
+  "1339",
+  "1374",
+  "1375",
+  "1577",
+  "1670",
+  "1703",
+  "1730",
+  "1731"
+ ],
+ "annex_II_cas": [
+  "10043-35-3",
+  "11113-50-1",
+  "1303-86-2",
+  "80-54-6"
+ ],
+ "articles": [
+  "art2",
+  "art3",
+  "art10",
+  "art11",
+  "art14",
+  "art15",
+  "art17",
+  "art18",
+  "art19",
+  "art20",
+  "art23"
+ ],
+ "sccs": {
+  "SCCS/1601/18": {
+   "substance": "Salicylic acid",
+   "cas": [
+    "69-72-7"
+   ],
+   "title": "Opinion on salicylic acid (CAS 69-72-7), Submission I, final opinion with corrigendum of 20-21 June 2019",
+   "url": "https://ec.europa.eu/health/system/files/2021-08/sccs_o_223_0.pdf"
+  },
+  "SCCS/1575/16": {
+   "substance": "Phenoxyethanol",
+   "cas": [
+    "122-99-6"
+   ],
+   "title": "Opinion on phenoxyethanol, final opinion of 6 October 2016",
+   "url": "https://ec.europa.eu/health/system/files/2021-08/sccs_o_195.pdf"
+  }
+ }
+}

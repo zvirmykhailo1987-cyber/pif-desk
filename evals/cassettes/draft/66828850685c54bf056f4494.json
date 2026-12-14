@@ -1,0 +1,51 @@
+{
+ "purpose": "draft",
+ "prompt_version": "draft-v1",
+ "cache_id": "P-005:2026-11-01:A4",
+ "answer": {
+  "sentences": [
+   {
+    "text": "L'allegato I, parte A, richiede per questa sezione: «Impurezze, tracce, informazioni sul materiale d'imballaggio La purezza delle sostanze e delle miscele.».",
+    "citations": [
+     {
+      "source": "it:annexI.A.4",
+      "quote": "Impurezze, tracce, informazioni sul materiale d'imballaggio La purezza delle sostanze e delle miscele."
+     }
+    ]
+   },
+   {
+    "text": "La voce dell'allegato non pone limiti.",
+    "citations": [
+     {
+      "source": "IV/999",
+      "quote": "nessun limite di concentrazione previsto"
+     }
+    ]
+   },
+   {
+    "text": "L'allegato I, parte A, richiede per questa sezione: «Impurezze, tracce, informazioni sul materiale d'imballaggio La purezza delle sostanze e delle miscele.». Il valore è 12,5 %.",
+    "citations": [
+     {
+      "source": "it:annexI.A.4",
+      "quote": "Impurezze, tracce, informazioni sul materiale d'imballaggio La purezza delle sostanze e delle miscele."
+     }
+    ]
+   }
+  ],
+  "silent": false,
+  "_eval_truth": [
+   "good",
+   "source_not_retrieved",
+   "number_changed"
+  ]
+ },
+ "usage": {
+  "input_tokens": 892,
+  "output_tokens": 236,
+  "ms": 0,
+  "cost_usd": 0.0,
+  "cached": false,
+  "provider": "fake",
+  "model": "fake-draft-v1"
+ }
+}

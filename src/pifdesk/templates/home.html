@@ -1,0 +1,53 @@
+{% extends "base.html" %}
+{% block title %}Panoramica{% endblock %}
+{% block content %}
+<div class="head">
+  <div>
+    <p class="eyebrow">Fascicolo informativo sul prodotto · art. 10–11, allegato I</p>
+    <h1>Scrivania PIF</h1>
+    <p class="lead">Controlla le formule sugli allegati II–VI nella versione in vigore alla data scelta, scrive la bozza della parte A della relazione sulla sicurezza con una citazione per ogni frase, e lascia ogni decisione al valutatore.</p>
+  </div>
+  <div class="head-actions"><a class="btn primary" href="/prodotti/nuovo">{{ m.icon('pen') }}Nuova formula</a><a class="btn" href="/etichetta">{{ m.icon('scan') }}Leggi un'etichetta</a></div>
+</div>
+
+<div class="grid g4">
+  <div class="card kpi"><div class="v">{{ rows | length }}</div><div class="l">prodotti in questa sessione</div>
+    <div class="vs">{{ statuses.get('non_conforme', 0) }} non conformi · {{ statuses.get('da_verificare', 0) }} da verificare</div></div>
+  <div class="card kpi"><div class="v accent">{{ ref.entries }}</div><div class="l">voci degli allegati caricate</div>
+    <div class="vs">{{ ref.entry_versions }} versioni di voce, {{ ref.versions }} testi consolidati</div></div>
+  <div class="card kpi"><div class="v">{{ ref.acts }}</div><div class="l">atti modificativi collegati alle voci</div>
+    <div class="vs">{{ ref.ingredients }} ingredienti, {{ ref.sccs_paragraphs }} paragrafi SCCS</div></div>
+  <div class="card kpi"><div class="v">{% if quality.checks %}{{ '%.0f' % (100 * quality.checks.micro.rules.recall) }}<small>%</small>{% else %}—{% endif %}</div>
+    <div class="l">rilievi iniettati trovati dalle regole (dev set sintetico)</div>
+    <div class="vs"><a href="/qualita">Come è misurato e i suoi limiti</a></div></div>
+</div>
+
+<section>
+  <h2>Prodotti e controlli di oggi</h2>
+  <p class="sub">Esito dei controlli del codice sugli allegati alla data di oggi. «Nessun problema rilevato» non significa conforme: significa che i controlli eseguiti non hanno trovato nulla.</p>
+  {% if rows %}
+  <div class="table-wrap"><table>
+    <thead><tr><th>Prodotto</th><th>Tipo</th><th>Esito</th><th class="n">Rilievi bloccanti</th><th class="n">Da verificare</th></tr></thead>
+    <tbody>
+    {% for r in rows %}
+      <tr><td class="wide"><a href="/prodotti/{{ r.p.id }}">{{ r.p.name }}</a></td><td>{{ KINDS[r.p.kind].it }}</td><td>{{ m.status(r.status) }}</td>
+        <td class="n">{{ r.counts.prohibited + r.counts.over_limit + r.counts.condition + r.counts.missing_warning + r.counts.formula_sum }}</td>
+        <td class="n">{{ r.counts.unknown }}</td></tr>
+    {% endfor %}
+    </tbody></table></div>
+  {% else %}{{ m.empty("Nessun prodotto in questa sessione.", 'flask', '/prodotti/nuovo', 'Inserisci una formula') }}{% endif %}
+</section>
+
+<div class="grid g2 section-gap">
+  <section class="card">
+    <h2>Rilievi per classe</h2>
+    <p class="sub">Numero di rilievi del codice su tutti i prodotti della sessione, per classe.</p>
+    {{ m.hbars(bars, 'Rilievi per classe') }}
+  </section>
+  <section class="card">
+    <h2>Ultime bozze</h2>
+    {% if runs %}<ul class="list">{% for r in runs %}<li><a href="/bozze/{{ r.id }}">Bozza {{ r.id }} — {{ r.name }}</a><span class="tag">{{ step_label(r.step) }}</span><span class="faint small">{{ r.at_date }}</span></li>{% endfor %}</ul>
+    {% else %}{{ m.empty("Nessuna bozza ancora. Apri un prodotto e prepara la bozza del PIF.", 'doc', '/prodotti', 'Vai ai prodotti') }}{% endif %}
+  </section>
+</div>
+{% endblock %}

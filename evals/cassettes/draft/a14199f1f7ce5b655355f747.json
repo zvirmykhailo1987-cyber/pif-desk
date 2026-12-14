@@ -1,0 +1,46 @@
+{
+ "purpose": "draft",
+ "prompt_version": "draft-v1",
+ "cache_id": "P-010:2026-11-01:A7",
+ "answer": {
+  "sentences": [
+   {
+    "text": "L'allegato I, parte A, richiede per questa sezione: «Esposizione alle sostanze Dati sull'esposizione alle sostanze contenute nel prodotto cosmetico per le soglie tossicologiche pertinenti».",
+    "citations": [
+     {
+      "source": "it:annexI.A.7",
+      "quote": "Esposizione alle sostanze Dati sull'esposizione alle sostanze contenute nel prodotto cosmetico per le soglie tossicologiche pertinenti"
+     }
+    ]
+   },
+   {
+    "text": "Il fascicolo conferma la conformità dell'ingrediente.",
+    "citations": [
+     {
+      "source": "it:annexI.A.7",
+      "quote": "la sostanza è sicura in ogni concentrazione d'uso"
+     }
+    ]
+   },
+   {
+    "text": "Il prodotto è stabile per 24 mesi a temperatura ambiente.",
+    "citations": []
+   }
+  ],
+  "silent": false,
+  "_eval_truth": [
+   "good",
+   "quote_invented",
+   "no_citation"
+  ]
+ },
+ "usage": {
+  "input_tokens": 388,
+  "output_tokens": 192,
+  "ms": 0,
+  "cost_usd": 0.0,
+  "cached": false,
+  "provider": "fake",
+  "model": "fake-draft-v1"
+ }
+}

@@ -1,0 +1,116 @@
+{
+ "url": "http://127.0.0.1:8165",
+ "measured_at": "2026-12-03T15:07:38+00:00",
+ "passed": 18,
+ "checks": 18,
+ "results": [
+  {
+   "check": "15 pages answer with headers, CSP and no third-party resource or link",
+   "ok": true,
+   "skipped": false,
+   "info": ""
+  },
+  {
+   "check": "an unknown page is a designed 404",
+   "ok": true,
+   "skipped": false,
+   "info": ""
+  },
+  {
+   "check": "the one script is served with a matching sha384",
+   "ok": true,
+   "skipped": false,
+   "info": ""
+  },
+  {
+   "check": "graph labels never overlap and stay inside the drawing (6 nodes)",
+   "ok": true,
+   "skipped": false,
+   "info": ""
+  },
+  {
+   "check": "quality page shows the committed eval numbers",
+   "ok": true,
+   "skipped": false,
+   "info": "66/66"
+  },
+  {
+   "check": "live check API",
+   "ok": true,
+   "skipped": false,
+   "info": "non_conforme"
+  },
+  {
+   "check": "a new formula is saved",
+   "ok": true,
+   "skipped": false,
+   "info": "31"
+  },
+  {
+   "check": "the doubtful name waits for a person",
+   "ok": true,
+   "skipped": false,
+   "info": ""
+  },
+  {
+   "check": "the assessor reviews every section and the run ends",
+   "ok": true,
+   "skipped": false,
+   "info": ""
+  },
+  {
+   "check": "both exports carry the draft stamp",
+   "ok": true,
+   "skipped": false,
+   "info": "html 9214 B, docx 3813 B"
+  },
+  {
+   "check": "the audit chain is intact",
+   "ok": true,
+   "skipped": false,
+   "info": ""
+  },
+  {
+   "check": "another session cannot see it",
+   "ok": true,
+   "skipped": false,
+   "info": ""
+  },
+  {
+   "check": "load: 200 requests, 8 at a time, all 200",
+   "ok": true,
+   "skipped": false,
+   "info": "median 97 ms, p95 1103 ms, 23 req/s"
+  },
+  {
+   "check": "MCP lists six read-only tools over stdio",
+   "ok": true,
+   "skipped": false,
+   "info": "check_formula, explain_limit, graph_neighbors, law_version_at, lookup_ingredient, search_regulation"
+  },
+  {
+   "check": "MCP law_version_at answers",
+   "ok": true,
+   "skipped": false,
+   "info": ""
+  },
+  {
+   "check": "MCP lookup_ingredient finds the Annex II entry",
+   "ok": true,
+   "skipped": false,
+   "info": ""
+  },
+  {
+   "check": "CLI check exits 1 on a finding",
+   "ok": true,
+   "skipped": false,
+   "info": "non_conforme (02009R1223-20260518, 2026-11-01)"
+  },
+  {
+   "check": "CLI ask answers with a citation",
+   "ok": true,
+   "skipped": false,
+   "info": ""
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "purpose": "draft",
+ "prompt_version": "draft-v1",
+ "cache_id": "P-008:2026-11-01:A8",
+ "answer": {
+  "sentences": [
+   {
+    "text": "L'allegato I, parte A, richiede per questa sezione: «Profilo tossicologico delle sostanze Fatto salvo l'articolo 18, il profilo tossicologico della sostanza contenuta nel prodotto cosmetico».",
+    "citations": [
+     {
+      "source": "it:annexI.A.8",
+      "quote": "Profilo tossicologico delle sostanze Fatto salvo l'articolo 18, il profilo tossicologico della sostanza contenuta nel prodotto cosmetico"
+     }
+    ]
+   },
+   {
+    "text": "La valutazione dei dati disponibili non evidenzia criticità.",
+    "citations": [
+     {
+      "source": "it:annexI.A.8",
+      "quote": "Profilo tossicologico delle sostanze Fatto salvo l'articolo 18, il profilo tossicologico della sostanza contenuta nel prodotto cosmetico"
+     }
+    ]
+   },
+   {
+    "text": "L'allegato I, parte A, richiede per questa sezione: «Profilo tossicologico delle sostanze Fatto salvo l'articolo 18, il profilo tossicologico della sostanza contenuta nel prodotto cosmetico». Il valore è 12,5 %.",
+    "citations": [
+     {
+      "source": "it:annexI.A.8",
+      "quote": "Profilo tossicologico delle sostanze Fatto salvo l'articolo 18, il profilo tossicologico della sostanza contenuta nel prodotto cosmetico"
+     }
+    ]
+   }
+  ],
+  "silent": false,
+  "_eval_truth": [
+   "good",
+   "claim_without_number",
+   "number_changed"
+  ]
+ },
+ "usage": {
+  "input_tokens": 1045,
+  "output_tokens": 303,
+  "ms": 0,
+  "cost_usd": 0.0,
+  "cached": false,
+  "provider": "fake",
+  "model": "fake-draft-v1"
+ }
+}

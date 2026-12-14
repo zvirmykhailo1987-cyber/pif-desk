@@ -1,0 +1,32 @@
+{% extends "base.html" %}
+{% block title %}Ingredienti{% endblock %}
+{% block content %}
+<div class="head"><div><p class="eyebrow">INCI · CAS · CE · sinonimi</p><h1>Ingredienti</h1>
+  <p class="lead">Cerca per nome, numero CAS o CE. L'identificazione automatica accetta solo un identificativo esatto; una grafia vicina viene proposta, non decisa.</p></div></div>
+<form class="bar" method="get" action="/ingredienti" role="search">
+  <label class="field">Nome, CAS o CE <input type="search" name="q" value="{{ q }}" maxlength="120" placeholder="es. Phenoxyethanol, 69-72-7, fenossietanolo"></label>
+  <button class="btn primary" type="submit">{{ m.icon('search') }}Cerca</button>
+</form>
+{% if res %}
+<div class="card">
+  <h3>Identificazione</h3>
+  <p>{% if res.status == 'certain' %}<span class="status ok">certa</span> <a href="/ingredienti/{{ res.ingredient_id }}">{{ res.name }}</a>{% elif res.status == 'doubtful' %}<span class="status warn">da confermare</span>{% else %}<span class="status stop">nessuna</span>{% endif %}
+    <span class="small muted">{{ res.reason }}</span></p>
+  {% if res.candidates %}<ul class="list small">{% for c in res.candidates %}<li><a href="/ingredienti/{{ c.ingredient_id }}">{{ c.name }}</a><span class="tag">{{ c.why }}</span></li>{% endfor %}</ul>{% endif %}
+</div>
+{% endif %}
+{% if q %}
+<section>
+  <h2>Identificativi che contengono «{{ q }}»</h2>
+  {% if rows %}<ul class="list">{% for r in rows %}<li><a href="/ingredienti/{{ r.id }}">{{ r.name }}</a>{% if r.origin == 'synthetic' %}<span class="tag">fuori dagli allegati caricati</span>{% endif %}</li>{% endfor %}</ul>
+  {% else %}{{ m.empty("Nessun identificativo contiene questo testo.", 'search', '/ingredienti', 'Nuova ricerca') }}{% endif %}
+</section>
+{% else %}
+<section><h2>Da provare</h2><ul class="list">
+  <li><a href="/ingredienti?q=Salicylic+Acid">Salicylic Acid</a><span class="muted small">allegati III e V, parere SCCS</span></li>
+  <li><a href="/ingredienti?q=TPO">TPO</a><span class="muted small">passato dall'allegato III al II nel 2025</span></li>
+  <li><a href="/ingredienti?q=Phenoxyethanl">Phenoxyethanl</a><span class="muted small">errore di battitura: proposto, non deciso</span></li>
+  <li><a href="/ingredienti?q=13463-41-7">13463-41-7</a><span class="muted small">solo il CAS</span></li>
+</ul></section>
+{% endif %}
+{% endblock %}

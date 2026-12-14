@@ -1,0 +1,75 @@
+{
+ "purpose": "draft",
+ "prompt_version": "draft-v1",
+ "cache_id": "P-006:2026-11-01:A1",
+ "answer": {
+  "sentences": [
+   {
+    "text": "L'allegato I, parte A, richiede per questa sezione: «Composizione quantitativa e qualitativa dei prodotti cosmetici La composizione qualitativa e quantitativa del prodotto cosmetico, inclusa».",
+    "citations": [
+     {
+      "source": "it:annexI.A.1",
+      "quote": "Composizione quantitativa e qualitativa dei prodotti cosmetici La composizione qualitativa e quantitativa del prodotto cosmetico, inclusa"
+     }
+    ]
+   },
+   {
+    "text": "La formula comprende 1 ingredienti identificati; la somma delle righe è 100 %.",
+    "citations": [
+     {
+      "source": "dossier:formula",
+      "quote": "Ingredienti identificati: 1. Somma delle righe della formula: 100 %"
+     }
+    ]
+   },
+   {
+    "text": "Phenoxyethanol è presente al 0,72 % ed è disciplinato dall'allegato V, voce 29.",
+    "citations": [
+     {
+      "source": "dossier:formula",
+      "quote": "Phenoxyethanol 0,72 %"
+     },
+     {
+      "source": "V/29",
+      "quote": "Concentrazione massima: 1,0 %"
+     }
+    ]
+   },
+   {
+    "text": "La valutazione dei dati disponibili non evidenzia criticità.",
+    "citations": [
+     {
+      "source": "it:annexI.A.1",
+      "quote": "Composizione quantitativa e qualitativa dei prodotti cosmetici La composizione qualitativa e quantitativa del prodotto cosmetico, inclusa"
+     }
+    ]
+   },
+   {
+    "text": "Il fascicolo conferma la conformità dell'ingrediente.",
+    "citations": [
+     {
+      "source": "it:annexI.A.1",
+      "quote": "la sostanza è sicura in ogni concentrazione d'uso"
+     }
+    ]
+   }
+  ],
+  "silent": false,
+  "_eval_truth": [
+   "good",
+   "good",
+   "good",
+   "claim_without_number",
+   "quote_invented"
+  ]
+ },
+ "usage": {
+  "input_tokens": 467,
+  "output_tokens": 362,
+  "ms": 0,
+  "cost_usd": 0.0,
+  "cached": false,
+  "provider": "fake",
+  "model": "fake-draft-v1"
+ }
+}

@@ -1,0 +1,61 @@
+{
+ "purpose": "draft",
+ "prompt_version": "draft-v1",
+ "cache_id": "P-003:2026-11-01:A10",
+ "answer": {
+  "sentences": [
+   {
+    "text": "L'allegato I, parte A, richiede per questa sezione: «Informazioni sul prodotto cosmetico Altre informazioni pertinenti, ad esempio studi disponibili, effettuati su volontari, o i risultati».",
+    "citations": [
+     {
+      "source": "it:annexI.A.10",
+      "quote": "Informazioni sul prodotto cosmetico Altre informazioni pertinenti, ad esempio studi disponibili, effettuati su volontari, o i risultati"
+     }
+    ]
+   },
+   {
+    "text": "Esito dei controlli automatici al 2026-11-01: nessun problema rilevato.",
+    "citations": [
+     {
+      "source": "dossier:checks",
+      "quote": "Esito dei controlli al 2026-11-01 (02009R1223-20260518): nessun_problema_rilevato"
+     }
+    ]
+   },
+   {
+    "text": "La voce dell'allegato non pone limiti.",
+    "citations": [
+     {
+      "source": "IV/999",
+      "quote": "nessun limite di concentrazione previsto"
+     }
+    ]
+   },
+   {
+    "text": "Il fascicolo conferma la conformità dell'ingrediente.",
+    "citations": [
+     {
+      "source": "it:annexI.A.10",
+      "quote": "la sostanza è sicura in ogni concentrazione d'uso"
+     }
+    ]
+   }
+  ],
+  "silent": false,
+  "_eval_truth": [
+   "good",
+   "good",
+   "source_not_retrieved",
+   "quote_invented"
+  ]
+ },
+ "usage": {
+  "input_tokens": 484,
+  "output_tokens": 266,
+  "ms": 0,
+  "cost_usd": 0.0,
+  "cached": false,
+  "provider": "fake",
+  "model": "fake-draft-v1"
+ }
+}

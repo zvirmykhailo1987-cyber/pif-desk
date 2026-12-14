@@ -1,0 +1,28 @@
+{
+ "purpose": "qa",
+ "prompt_version": "qa-v1",
+ "cache_id": "in cina i cosmetici importati devono essere testati sugli animali?",
+ "answer": {
+  "refused": false,
+  "sentences": [
+   {
+    "text": "Secondo la fonte: «Documentazione informativa sul prodotto.».",
+    "citations": [
+     {
+      "source": "it:art11.2",
+      "quote": "Documentazione informativa sul prodotto."
+     }
+    ]
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 1116,
+  "output_tokens": 53,
+  "ms": 0,
+  "cost_usd": 0.0,
+  "cached": false,
+  "provider": "fake",
+  "model": "fake-qa-v1"
+ }
+}

@@ -1,0 +1,81 @@
+{
+ "purpose": "draft",
+ "prompt_version": "draft-v1",
+ "cache_id": "P-005:2026-11-01:A7",
+ "answer": {
+  "sentences": [
+   {
+    "text": "L'allegato I, parte A, richiede per questa sezione: «Esposizione alle sostanze Dati sull'esposizione alle sostanze contenute nel prodotto cosmetico per le soglie tossicologiche pertinenti».",
+    "citations": [
+     {
+      "source": "it:annexI.A.7",
+      "quote": "Esposizione alle sostanze Dati sull'esposizione alle sostanze contenute nel prodotto cosmetico per le soglie tossicologiche pertinenti"
+     }
+    ]
+   },
+   {
+    "text": "Concentrazione di DI-HEMA TRIMETHYLHEXYL DICARBAMATE nel prodotto finito: 64,4 %.",
+    "citations": [
+     {
+      "source": "dossier:formula",
+      "quote": "DI-HEMA TRIMETHYLHEXYL DICARBAMATE 64,4 %"
+     }
+    ]
+   },
+   {
+    "text": "Concentrazione di HEMA nel prodotto finito: 27,6 %.",
+    "citations": [
+     {
+      "source": "dossier:formula",
+      "quote": "HEMA 27,6 %"
+     }
+    ]
+   },
+   {
+    "text": "Concentrazione di Trimethylbenzoyl diphenylphosphine oxide nel prodotto finito: 3 %.",
+    "citations": [
+     {
+      "source": "dossier:formula",
+      "quote": "Trimethylbenzoyl diphenylphosphine oxide 3 %"
+     }
+    ]
+   },
+   {
+    "text": "Il fascicolo conferma la conformità dell'ingrediente.",
+    "citations": [
+     {
+      "source": "it:annexI.A.7",
+      "quote": "la sostanza è sicura in ogni concentrazione d'uso"
+     }
+    ]
+   },
+   {
+    "text": "La valutazione dei dati disponibili non evidenzia criticità.",
+    "citations": [
+     {
+      "source": "it:annexI.A.7",
+      "quote": "Esposizione alle sostanze Dati sull'esposizione alle sostanze contenute nel prodotto cosmetico per le soglie tossicologiche pertinenti"
+     }
+    ]
+   }
+  ],
+  "silent": false,
+  "_eval_truth": [
+   "good",
+   "good",
+   "good",
+   "good",
+   "quote_invented",
+   "claim_without_number"
+  ]
+ },
+ "usage": {
+  "input_tokens": 864,
+  "output_tokens": 377,
+  "ms": 0,
+  "cost_usd": 0.0,
+  "cached": false,
+  "provider": "fake",
+  "model": "fake-draft-v1"
+ }
+}

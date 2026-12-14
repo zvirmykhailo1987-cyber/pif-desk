@@ -1,0 +1,5472 @@
+[
+ {
+  "id": "g001",
+  "question": "Che limite c'è per la sostanza della voce 1732 dell'allegato II?",
+  "expect": [
+   "II/1732"
+  ],
+  "family": "entry",
+  "fact": "limit",
+  "form": "entry",
+  "subject": "II/1732",
+  "split": "cal"
+ },
+ {
+  "id": "g002",
+  "question": "What is the maximum concentration of 75768-65-9?",
+  "expect": [
+   "II/1736"
+  ],
+  "family": "entry",
+  "fact": "limit",
+  "form": "cas",
+  "subject": "II/1736",
+  "split": "test"
+ },
+ {
+  "id": "g003",
+  "question": "Is 75768-65-9 banned in cosmetics?",
+  "expect": [
+   "II/1736"
+  ],
+  "family": "entry",
+  "fact": "status",
+  "form": "cas",
+  "subject": "II/1736",
+  "split": "test"
+ },
+ {
+  "id": "g004",
+  "question": "Che limite c'è per II/1577?",
+  "expect": [
+   "II/1577"
+  ],
+  "family": "entry",
+  "fact": "limit",
+  "form": "entry",
+  "subject": "II/1577",
+  "split": "test"
+ },
+ {
+  "id": "g005",
+  "question": "Max level of Annex II entry 1763 in cosmetics?",
+  "expect": [
+   "II/1763"
+  ],
+  "family": "entry",
+  "fact": "limit",
+  "form": "entry",
+  "subject": "II/1763",
+  "split": "cal"
+ },
+ {
+  "id": "g006",
+  "question": "How much entry II/1742 is allowed in a cosmetic product?",
+  "expect": [
+   "II/1742"
+  ],
+  "family": "entry",
+  "fact": "limit",
+  "form": "entry",
+  "subject": "II/1742",
+  "split": "cal"
+ },
+ {
+  "id": "g007",
+  "question": "Che limite c'è per 4-nitrosomorfolina?",
+  "expect": [
+   "II/1747"
+  ],
+  "family": "entry",
+  "fact": "limit",
+  "form": "it",
+  "subject": "II/1747",
+  "split": "cal"
+ },
+ {
+  "id": "g008",
+  "question": "Qual è la concentrazione massima di la voce 1666 dell'allegato II?",
+  "expect": [
+   "II/1666"
+  ],
+  "family": "entry",
+  "fact": "limit",
+  "form": "entry",
+  "subject": "II/1666",
+  "split": "test"
+ },
+ {
+  "id": "g009",
+  "question": "Max level of 13517-20-9 in cosmetics?",
+  "expect": [
+   "II/1397",
+   "II/1764"
+  ],
+  "family": "entry",
+  "fact": "limit",
+  "form": "cas",
+  "subject": "II/1397",
+  "split": "cal"
+ },
+ {
+  "id": "g010",
+  "question": "Qual è la concentrazione massima di la voce 1395 dell'allegato II?",
+  "expect": [
+   "II/1395"
+  ],
+  "family": "entry",
+  "fact": "limit",
+  "form": "entry",
+  "subject": "II/1395",
+  "split": "test"
+ },
+ {
+  "id": "g011",
+  "question": "Che limite c'è per 4191-73-5?",
+  "expect": [
+   "II/1374"
+  ],
+  "family": "entry",
+  "fact": "limit",
+  "form": "cas",
+  "subject": "II/1374",
+  "split": "cal"
+ },
+ {
+  "id": "g012",
+  "question": "Is 4191-73-5 banned in cosmetics?",
+  "expect": [
+   "II/1374"
+  ],
+  "family": "entry",
+  "fact": "status",
+  "form": "cas",
+  "subject": "II/1374",
+  "split": "cal"
+ },
+ {
+  "id": "g013",
+  "question": "Max level of Triphenyl Phosphate in cosmetics?",
+  "expect": [
+   "II/1767"
+  ],
+  "family": "entry",
+  "fact": "limit",
+  "form": "chem",
+  "subject": "II/1767",
+  "split": "cal"
+ },
+ {
+  "id": "g014",
+  "question": "Da quale data i prodotti con Triphenyl Phosphate devono essere conformi?",
+  "expect": [
+   "II/1767"
+  ],
+  "family": "entry",
+  "fact": "date",
+  "form": "chem",
+  "subject": "II/1767",
+  "split": "cal"
+ },
+ {
+  "id": "g015",
+  "question": "Is Trifenilfosfato banned in cosmetics?",
+  "expect": [
+   "II/1767"
+  ],
+  "family": "entry",
+  "fact": "status",
+  "form": "it",
+  "subject": "II/1767",
+  "split": "cal"
+ },
+ {
+  "id": "g016",
+  "question": "Max level of Annex II entry 1752 in cosmetics?",
+  "expect": [
+   "II/1752"
+  ],
+  "family": "entry",
+  "fact": "limit",
+  "form": "entry",
+  "subject": "II/1752",
+  "split": "cal"
+ },
+ {
+  "id": "g017",
+  "question": "Max level of Annex II entry 1735 in cosmetics?",
+  "expect": [
+   "II/1735"
+  ],
+  "family": "entry",
+  "fact": "limit",
+  "form": "entry",
+  "subject": "II/1735",
+  "split": "test"
+ },
+ {
+  "id": "g018",
+  "question": "Qual è la concentrazione massima di Diboron trioxide?",
+  "expect": [
+   "II/1394"
+  ],
+  "family": "entry",
+  "fact": "limit",
+  "form": "chem",
+  "subject": "II/1394",
+  "split": "cal"
+ },
+ {
+  "id": "g019",
+  "question": "Quanto 75980-60-8 può contenere al massimo un prodotto cosmetico?",
+  "expect": [
+   "II/1731"
+  ],
+  "family": "entry",
+  "fact": "limit",
+  "form": "cas",
+  "subject": "II/1731",
+  "split": "cal"
+ },
+ {
+  "id": "g020",
+  "question": "Che limite c'è per 91-97-4?",
+  "expect": [
+   "II/1750"
+  ],
+  "family": "entry",
+  "fact": "limit",
+  "form": "cas",
+  "subject": "II/1750",
+  "split": "test"
+ },
+ {
+  "id": "g021",
+  "question": "Quanto foramsulfuron (ISO) può contenere al massimo un prodotto cosmetico?",
+  "expect": [
+   "II/1751"
+  ],
+  "family": "entry",
+  "fact": "limit",
+  "form": "chem",
+  "subject": "II/1751",
+  "split": "cal"
+ },
+ {
+  "id": "g022",
+  "question": "Quanto dibutyltin maleate può contenere al massimo un prodotto cosmetico?",
+  "expect": [
+   "II/1740"
+  ],
+  "family": "entry",
+  "fact": "limit",
+  "form": "chem",
+  "subject": "II/1740",
+  "split": "cal"
+ },
+ {
+  "id": "g023",
+  "question": "Fino a che percentuale posso usare Clotianidina (ISO) in un cosmetico?",
+  "expect": [
+   "II/1734"
+  ],
+  "family": "entry",
+  "fact": "limit",
+  "form": "it",
+  "subject": "II/1734",
+  "split": "cal"
+ },
+ {
+  "id": "g024",
+  "question": "What's the limit for Annex II entry 1703?",
+  "expect": [
+   "II/1703"
+  ],
+  "family": "entry",
+  "fact": "limit",
+  "form": "entry",
+  "subject": "II/1703",
+  "split": "test"
+ },
+ {
+  "id": "g025",
+  "question": "Max level of 7439-92-1 in cosmetics?",
+  "expect": [
+   "II/289"
+  ],
+  "family": "entry",
+  "fact": "limit",
+  "form": "cas",
+  "subject": "II/289",
+  "split": "cal"
+ },
+ {
+  "id": "g026",
+  "question": "Fino a che percentuale posso usare 118712-89-3 in un cosmetico?",
+  "expect": [
+   "II/1733"
+  ],
+  "family": "entry",
+  "fact": "limit",
+  "form": "cas",
+  "subject": "II/1733",
+  "split": "test"
+ },
+ {
+  "id": "g027",
+  "question": "What is the maximum concentration of Ethanol, 2-((4-amino-2-nitrophenyl)amino)-?",
+  "expect": [
+   "III/266"
+  ],
+  "family": "entry",
+  "fact": "limit",
+  "form": "chem",
+  "subject": "III/266",
+  "split": "cal"
+ },
+ {
+  "id": "g028",
+  "question": "What label warning does HC Red No 3 require?",
+  "expect": [
+   "III/266"
+  ],
+  "family": "entry",
+  "fact": "warning",
+  "form": "inci",
+  "subject": "III/266",
+  "split": "cal"
+ },
+ {
+  "id": "g029",
+  "question": "What product types is 33229-34-4 allowed in?",
+  "expect": [
+   "III/247"
+  ],
+  "family": "entry",
+  "fact": "product_type",
+  "form": "cas",
+  "subject": "III/247",
+  "split": "cal"
+ },
+ {
+  "id": "g030",
+  "question": "Qual è la concentrazione massima di 33229-34-4?",
+  "expect": [
+   "III/247"
+  ],
+  "family": "entry",
+  "fact": "limit",
+  "form": "cas",
+  "subject": "III/247",
+  "split": "cal"
+ },
+ {
+  "id": "g031",
+  "question": "Si può usare 33229-34-4 in un cosmetico?",
+  "expect": [
+   "III/247"
+  ],
+  "family": "entry",
+  "fact": "status",
+  "form": "cas",
+  "subject": "III/247",
+  "split": "cal"
+ },
+ {
+  "id": "g032",
+  "question": "What product types is Polyacrylamides allowed in?",
+  "expect": [
+   "III/66"
+  ],
+  "family": "entry",
+  "fact": "product_type",
+  "form": "chem",
+  "subject": "III/66",
+  "split": "test"
+ },
+ {
+  "id": "g033",
+  "question": "Da quando si applica la restrizione su Acetyl Cedrene?",
+  "expect": [
+   "III/327"
+  ],
+  "family": "entry",
+  "fact": "date",
+  "form": "inci",
+  "subject": "III/327",
+  "split": "cal"
+ },
+ {
+  "id": "g034",
+  "question": "In which products may Talc be used?",
+  "expect": [
+   "III/59"
+  ],
+  "family": "entry",
+  "fact": "product_type",
+  "form": "inci",
+  "subject": "III/59",
+  "split": "test"
+ },
+ {
+  "id": "g035",
+  "question": "Avvertenze obbligatorie per Talc",
+  "expect": [
+   "III/59"
+  ],
+  "family": "entry",
+  "fact": "warning",
+  "form": "inci",
+  "subject": "III/59",
+  "split": "test"
+ },
+ {
+  "id": "g036",
+  "question": "Max level of 4-[(2-Nitrophenyl)amino]phenol in cosmetics?",
+  "expect": [
+   "III/256"
+  ],
+  "family": "entry",
+  "fact": "limit",
+  "form": "chem",
+  "subject": "III/256",
+  "split": "test"
+ },
+ {
+  "id": "g037",
+  "question": "In which products may 4-[(2-Nitrophenyl)amino]phenol be used?",
+  "expect": [
+   "III/256"
+  ],
+  "family": "entry",
+  "fact": "product_type",
+  "form": "chem",
+  "subject": "III/256",
+  "split": "test"
+ },
+ {
+  "id": "g038",
+  "question": "Does 1079221-49-0 need a warning on the label, and which one?",
+  "expect": [
+   "III/302"
+  ],
+  "family": "entry",
+  "fact": "warning",
+  "form": "cas",
+  "subject": "III/302",
+  "split": "test"
+ },
+ {
+  "id": "g039",
+  "question": "When do products containing entry III/302 have to comply?",
+  "expect": [
+   "III/302"
+  ],
+  "family": "entry",
+  "fact": "date",
+  "form": "entry",
+  "subject": "III/302",
+  "split": "test"
+ },
+ {
+  "id": "g040",
+  "question": "From what date does the restriction on entry III/353 apply?",
+  "expect": [
+   "III/353"
+  ],
+  "family": "entry",
+  "fact": "date",
+  "form": "entry",
+  "subject": "III/353",
+  "split": "test"
+ },
+ {
+  "id": "g041",
+  "question": "Is Citrus limon oil banned in cosmetics?",
+  "expect": [
+   "III/353"
+  ],
+  "family": "entry",
+  "fact": "status",
+  "form": "chem",
+  "subject": "III/353",
+  "split": "test"
+ },
+ {
+  "id": "g042",
+  "question": "In which products may Quinine be used?",
+  "expect": [
+   "III/21"
+  ],
+  "family": "entry",
+  "fact": "product_type",
+  "form": "inci",
+  "subject": "III/21",
+  "split": "cal"
+ },
+ {
+  "id": "g043",
+  "question": "What's the limit for Quinine?",
+  "expect": [
+   "III/21"
+  ],
+  "family": "entry",
+  "fact": "limit",
+  "form": "inci",
+  "subject": "III/21",
+  "split": "cal"
+ },
+ {
+  "id": "g044",
+  "question": "Is 130-95-0 banned in cosmetics?",
+  "expect": [
+   "III/21"
+  ],
+  "family": "entry",
+  "fact": "status",
+  "form": "cas",
+  "subject": "III/21",
+  "split": "cal"
+ },
+ {
+  "id": "g045",
+  "question": "Quali avvertenze vanno in etichetta per la voce 65 dell'allegato III?",
+  "expect": [
+   "III/65"
+  ],
+  "family": "entry",
+  "fact": "warning",
+  "form": "entry",
+  "subject": "III/65",
+  "split": "test"
+ },
+ {
+  "id": "g046",
+  "question": "Concentrazione massima consentita per 91080-29-4",
+  "expect": [
+   "III/65",
+   "V/54"
+  ],
+  "family": "entry",
+  "fact": "limit",
+  "form": "cas",
+  "subject": "III/65",
+  "split": "test"
+ },
+ {
+  "id": "g047",
+  "question": "4602-84-0 è vietato nei cosmetici?",
+  "expect": [
+   "III/82"
+  ],
+  "family": "entry",
+  "fact": "status",
+  "form": "cas",
+  "subject": "III/82",
+  "split": "cal"
+ },
+ {
+  "id": "g048",
+  "question": "What label warning does Annex III entry 234 require?",
+  "expect": [
+   "III/234"
+  ],
+  "family": "entry",
+  "fact": "warning",
+  "form": "entry",
+  "subject": "III/234",
+  "split": "cal"
+ },
+ {
+  "id": "g049",
+  "question": "Per quali tipi di prodotto è ammesso HC Violet No 1?",
+  "expect": [
+   "III/234"
+  ],
+  "family": "entry",
+  "fact": "product_type",
+  "form": "inci",
+  "subject": "III/234",
+  "split": "cal"
+ },
+ {
+  "id": "g050",
+  "question": "In which products may 68391-30-0 be used?",
+  "expect": [
+   "III/267"
+  ],
+  "family": "entry",
+  "fact": "product_type",
+  "form": "cas",
+  "subject": "III/267",
+  "split": "cal"
+ },
+ {
+  "id": "g051",
+  "question": "What's the limit for 68391-30-0?",
+  "expect": [
+   "III/267"
+  ],
+  "family": "entry",
+  "fact": "limit",
+  "form": "cas",
+  "subject": "III/267",
+  "split": "cal"
+ },
+ {
+  "id": "g052",
+  "question": "Per quali tipi di prodotto è ammesso 4430-18-6?",
+  "expect": [
+   "III/291"
+  ],
+  "family": "entry",
+  "fact": "product_type",
+  "form": "cas",
+  "subject": "III/291",
+  "split": "cal"
+ },
+ {
+  "id": "g053",
+  "question": "Max level of entry III/291 in cosmetics?",
+  "expect": [
+   "III/291"
+  ],
+  "family": "entry",
+  "fact": "limit",
+  "form": "entry",
+  "subject": "III/291",
+  "split": "cal"
+ },
+ {
+  "id": "g054",
+  "question": "From what date does the restriction on Annex III entry 339 apply?",
+  "expect": [
+   "III/339"
+  ],
+  "family": "entry",
+  "fact": "date",
+  "form": "entry",
+  "subject": "III/339",
+  "split": "test"
+ },
+ {
+  "id": "g055",
+  "question": "Si può usare la voce 139 dell'allegato III in un cosmetico?",
+  "expect": [
+   "III/139"
+  ],
+  "family": "entry",
+  "fact": "status",
+  "form": "entry",
+  "subject": "III/139",
+  "split": "cal"
+ },
+ {
+  "id": "g056",
+  "question": "Is Allyl heptanoate banned in cosmetics?",
+  "expect": [
+   "III/139"
+  ],
+  "family": "entry",
+  "fact": "status",
+  "form": "inci",
+  "subject": "III/139",
+  "split": "cal"
+ },
+ {
+  "id": "g057",
+  "question": "From what date does the restriction on 557-34-6 apply?",
+  "expect": [
+   "III/24"
+  ],
+  "family": "entry",
+  "fact": "date",
+  "form": "cas",
+  "subject": "III/24",
+  "split": "cal"
+ },
+ {
+  "id": "g058",
+  "question": "In which products may Zinc Acetate be used?",
+  "expect": [
+   "III/24"
+  ],
+  "family": "entry",
+  "fact": "product_type",
+  "form": "inci",
+  "subject": "III/24",
+  "split": "cal"
+ },
+ {
+  "id": "g059",
+  "question": "Can Annex III entry 24 be used in cosmetic products?",
+  "expect": [
+   "III/24"
+  ],
+  "family": "entry",
+  "fact": "status",
+  "form": "entry",
+  "subject": "III/24",
+  "split": "cal"
+ },
+ {
+  "id": "g060",
+  "question": "Quanto Solfato di bis(8-idrossichinolinio) può contenere al massimo un prodotto cosmetico?",
+  "expect": [
+   "III/51"
+  ],
+  "family": "entry",
+  "fact": "limit",
+  "form": "it",
+  "subject": "III/51",
+  "split": "test"
+ },
+ {
+  "id": "g061",
+  "question": "Per quali tipi di prodotto è ammesso Bis(8-hydroxyquinolinium) sulphate?",
+  "expect": [
+   "III/51"
+  ],
+  "family": "entry",
+  "fact": "product_type",
+  "form": "chem",
+  "subject": "III/51",
+  "split": "test"
+ },
+ {
+  "id": "g062",
+  "question": "What product types is Hydroxycitronellal allowed in?",
+  "expect": [
+   "III/72"
+  ],
+  "family": "entry",
+  "fact": "product_type",
+  "form": "inci",
+  "subject": "III/72",
+  "split": "test"
+ },
+ {
+  "id": "g063",
+  "question": "Che limite c'è per Hydroxycitronellal?",
+  "expect": [
+   "III/72"
+  ],
+  "family": "entry",
+  "fact": "limit",
+  "form": "inci",
+  "subject": "III/72",
+  "split": "test"
+ },
+ {
+  "id": "g064",
+  "question": "Quanto Ethyl Lauroyl Arginate HCl può contenere al massimo un prodotto cosmetico?",
+  "expect": [
+   "III/197",
+   "V/58"
+  ],
+  "family": "entry",
+  "fact": "limit",
+  "form": "inci",
+  "subject": "III/197",
+  "split": "test"
+ },
+ {
+  "id": "g065",
+  "question": "Per quali tipi di prodotto è ammesso la sostanza della voce 197 dell'allegato III?",
+  "expect": [
+   "III/197"
+  ],
+  "family": "entry",
+  "fact": "product_type",
+  "form": "entry",
+  "subject": "III/197",
+  "split": "test"
+ },
+ {
+  "id": "g066",
+  "question": "Is Annex III entry 197 banned in cosmetics?",
+  "expect": [
+   "III/197"
+  ],
+  "family": "entry",
+  "fact": "status",
+  "form": "entry",
+  "subject": "III/197",
+  "split": "test"
+ },
+ {
+  "id": "g067",
+  "question": "Can entry III/120 be used in cosmetic products?",
+  "expect": [
+   "III/120"
+  ],
+  "family": "entry",
+  "fact": "status",
+  "form": "entry",
+  "subject": "III/120",
+  "split": "test"
+ },
+ {
+  "id": "g068",
+  "question": "Cosa devo scrivere in etichetta se il prodotto contiene 38866-20-5?",
+  "expect": [
+   "III/293"
+  ],
+  "family": "entry",
+  "fact": "warning",
+  "form": "cas",
+  "subject": "III/293",
+  "split": "test"
+ },
+ {
+  "id": "g069",
+  "question": "How much Annex III entry 293 is allowed in a cosmetic product?",
+  "expect": [
+   "III/293"
+  ],
+  "family": "entry",
+  "fact": "limit",
+  "form": "entry",
+  "subject": "III/293",
+  "split": "test"
+ },
+ {
+  "id": "g070",
+  "question": "Per quali tipi di prodotto è ammesso 7761-88-8?",
+  "expect": [
+   "III/48"
+  ],
+  "family": "entry",
+  "fact": "product_type",
+  "form": "cas",
+  "subject": "III/48",
+  "split": "cal"
+ },
+ {
+  "id": "g071",
+  "question": "What is the maximum concentration of Annex III entry 48?",
+  "expect": [
+   "III/48"
+  ],
+  "family": "entry",
+  "fact": "limit",
+  "form": "entry",
+  "subject": "III/48",
+  "split": "cal"
+ },
+ {
+  "id": "g072",
+  "question": "Che limite c'è per Rose ketone-5?",
+  "expect": [
+   "III/164"
+  ],
+  "family": "entry",
+  "fact": "limit",
+  "form": "inci",
+  "subject": "III/164",
+  "split": "cal"
+ },
+ {
+  "id": "g073",
+  "question": "Eugenol è vietato nei cosmetici?",
+  "expect": [
+   "III/71"
+  ],
+  "family": "entry",
+  "fact": "status",
+  "form": "inci",
+  "subject": "III/71",
+  "split": "test"
+ },
+ {
+  "id": "g074",
+  "question": "Da quando si applica la restrizione su la voce 131 dell'allegato III?",
+  "expect": [
+   "III/131"
+  ],
+  "family": "entry",
+  "fact": "date",
+  "form": "entry",
+  "subject": "III/131",
+  "split": "test"
+ },
+ {
+  "id": "g075",
+  "question": "Per quali tipi di prodotto è ammesso III/185?",
+  "expect": [
+   "III/185"
+  ],
+  "family": "entry",
+  "fact": "product_type",
+  "form": "entry",
+  "subject": "III/185",
+  "split": "test"
+ },
+ {
+  "id": "g076",
+  "question": "What is the maximum concentration of entry III/185?",
+  "expect": [
+   "III/185"
+  ],
+  "family": "entry",
+  "fact": "limit",
+  "form": "entry",
+  "subject": "III/185",
+  "split": "test"
+ },
+ {
+  "id": "g077",
+  "question": "Si può usare Toluene in un cosmetico?",
+  "expect": [
+   "III/185"
+  ],
+  "family": "entry",
+  "fact": "status",
+  "form": "inci",
+  "subject": "III/185",
+  "split": "test"
+ },
+ {
+  "id": "g078",
+  "question": "Is 1,6-Octadien-3-ol, 3,7-dimethyl- banned in cosmetics?",
+  "expect": [
+   "III/84"
+  ],
+  "family": "entry",
+  "fact": "status",
+  "form": "chem",
+  "subject": "III/84",
+  "split": "test"
+ },
+ {
+  "id": "g079",
+  "question": "What product types is Fluoruro di magnesio allowed in?",
+  "expect": [
+   "III/56"
+  ],
+  "family": "entry",
+  "fact": "product_type",
+  "form": "it",
+  "subject": "III/56",
+  "split": "test"
+ },
+ {
+  "id": "g080",
+  "question": "What label warning does Magnesium Fluoride require?",
+  "expect": [
+   "III/56"
+  ],
+  "family": "entry",
+  "fact": "warning",
+  "form": "inci",
+  "subject": "III/56",
+  "split": "test"
+ },
+ {
+  "id": "g081",
+  "question": "What's the limit for Methyl-N-methylanthranilate?",
+  "expect": [
+   "III/323"
+  ],
+  "family": "entry",
+  "fact": "limit",
+  "form": "chem",
+  "subject": "III/323",
+  "split": "test"
+ },
+ {
+  "id": "g082",
+  "question": "Da quando si applica la restrizione su la voce 323 dell'allegato III?",
+  "expect": [
+   "III/323"
+  ],
+  "family": "entry",
+  "fact": "date",
+  "form": "entry",
+  "subject": "III/323",
+  "split": "test"
+ },
+ {
+  "id": "g083",
+  "question": "La sostanza della voce 323 dell'allegato III è vietato nei cosmetici?",
+  "expect": [
+   "III/323"
+  ],
+  "family": "entry",
+  "fact": "status",
+  "form": "entry",
+  "subject": "III/323",
+  "split": "test"
+ },
+ {
+  "id": "g084",
+  "question": "In which products may Hydroxyapatite be used?",
+  "expect": [
+   "III/372"
+  ],
+  "family": "entry",
+  "fact": "product_type",
+  "form": "chem",
+  "subject": "III/372",
+  "split": "cal"
+ },
+ {
+  "id": "g085",
+  "question": "Qual è la concentrazione massima di Hydroxyapatite (nano)?",
+  "expect": [
+   "III/372"
+  ],
+  "family": "entry",
+  "fact": "limit",
+  "form": "inci",
+  "subject": "III/372",
+  "split": "cal"
+ },
+ {
+  "id": "g086",
+  "question": "In quali prodotti si può usare la voce 297 dell'allegato III?",
+  "expect": [
+   "III/297"
+  ],
+  "family": "entry",
+  "fact": "product_type",
+  "form": "entry",
+  "subject": "III/297",
+  "split": "cal"
+ },
+ {
+  "id": "g087",
+  "question": "Fino a che percentuale posso usare 2-(2-Ethoxyethoxy)ethanol in un cosmetico?",
+  "expect": [
+   "III/297"
+  ],
+  "family": "entry",
+  "fact": "limit",
+  "form": "chem",
+  "subject": "III/297",
+  "split": "cal"
+ },
+ {
+  "id": "g088",
+  "question": "In which products may 4403-90-1 be used?",
+  "expect": [
+   "III/290"
+  ],
+  "family": "entry",
+  "fact": "product_type",
+  "form": "cas",
+  "subject": "III/290",
+  "split": "cal"
+ },
+ {
+  "id": "g089",
+  "question": "Qual è la concentrazione massima di Acid Green 25?",
+  "expect": [
+   "III/290"
+  ],
+  "family": "entry",
+  "fact": "limit",
+  "form": "inci",
+  "subject": "III/290",
+  "split": "cal"
+ },
+ {
+  "id": "g090",
+  "question": "What is the maximum concentration of 91-56-5?",
+  "expect": [
+   "III/210"
+  ],
+  "family": "entry",
+  "fact": "limit",
+  "form": "cas",
+  "subject": "III/210",
+  "split": "test"
+ },
+ {
+  "id": "g091",
+  "question": "Cosa devo scrivere in etichetta se il prodotto contiene 91-56-5?",
+  "expect": [
+   "III/210"
+  ],
+  "family": "entry",
+  "fact": "warning",
+  "form": "cas",
+  "subject": "III/210",
+  "split": "test"
+ },
+ {
+  "id": "g092",
+  "question": "In which products may Annex III entry 100 be used?",
+  "expect": [
+   "III/100"
+  ],
+  "family": "entry",
+  "fact": "product_type",
+  "form": "entry",
+  "subject": "III/100",
+  "split": "cal"
+ },
+ {
+  "id": "g093",
+  "question": "Fino a che percentuale posso usare 1-(4-Chlorophenyl)-3-(3,4-dichlorophenyl)urea in un cosmetico?",
+  "expect": [
+   "III/100",
+   "V/23"
+  ],
+  "family": "entry",
+  "fact": "limit",
+  "form": "chem",
+  "subject": "III/100",
+  "split": "cal"
+ },
+ {
+  "id": "g094",
+  "question": "Which warnings must be printed on the label for 5-Amino-4-Chloro-o-Cresol HCl?",
+  "expect": [
+   "III/208"
+  ],
+  "family": "entry",
+  "fact": "warning",
+  "form": "inci",
+  "subject": "III/208",
+  "split": "test"
+ },
+ {
+  "id": "g095",
+  "question": "In quali prodotti si può usare la voce 208 dell'allegato III?",
+  "expect": [
+   "III/208"
+  ],
+  "family": "entry",
+  "fact": "product_type",
+  "form": "entry",
+  "subject": "III/208",
+  "split": "test"
+ },
+ {
+  "id": "g096",
+  "question": "Concentrazione massima consentita per Liquidambar orientalis Olio ed estratto (styrax)",
+  "expect": [
+   "III/180"
+  ],
+  "family": "entry",
+  "fact": "limit",
+  "form": "it",
+  "subject": "III/180",
+  "split": "test"
+ },
+ {
+  "id": "g097",
+  "question": "Can entry III/180 be used in cosmetic products?",
+  "expect": [
+   "III/180"
+  ],
+  "family": "entry",
+  "fact": "status",
+  "form": "entry",
+  "subject": "III/180",
+  "split": "test"
+ },
+ {
+  "id": "g098",
+  "question": "Can Abies sibirica Olio ed estratto be used in cosmetic products?",
+  "expect": [
+   "III/106"
+  ],
+  "family": "entry",
+  "fact": "status",
+  "form": "it",
+  "subject": "III/106",
+  "split": "cal"
+ },
+ {
+  "id": "g099",
+  "question": "Si può usare Abies sibirica oil and extract in un cosmetico?",
+  "expect": [
+   "III/106"
+  ],
+  "family": "entry",
+  "fact": "status",
+  "form": "chem",
+  "subject": "III/106",
+  "split": "cal"
+ },
+ {
+  "id": "g100",
+  "question": "What is the maximum concentration of Magnesium Fluorosilicate?",
+  "expect": [
+   "III/43"
+  ],
+  "family": "entry",
+  "fact": "limit",
+  "form": "inci",
+  "subject": "III/43",
+  "split": "cal"
+ },
+ {
+  "id": "g101",
+  "question": "In which products may Magnesium Fluorosilicate be used?",
+  "expect": [
+   "III/43"
+  ],
+  "family": "entry",
+  "fact": "product_type",
+  "form": "inci",
+  "subject": "III/43",
+  "split": "cal"
+ },
+ {
+  "id": "g102",
+  "question": "Magnesium Fluorosilicate è vietato nei cosmetici?",
+  "expect": [
+   "III/43"
+  ],
+  "family": "entry",
+  "fact": "status",
+  "form": "inci",
+  "subject": "III/43",
+  "split": "cal"
+ },
+ {
+  "id": "g103",
+  "question": "Quali avvertenze vanno in etichetta per 5-[(2-Hydroxyethyl)amino]-o-cresol?",
+  "expect": [
+   "III/229"
+  ],
+  "family": "entry",
+  "fact": "warning",
+  "form": "chem",
+  "subject": "III/229",
+  "split": "test"
+ },
+ {
+  "id": "g104",
+  "question": "What product types is 5-[(2-idrossietil)ammino]-o-cresolo allowed in?",
+  "expect": [
+   "III/229"
+  ],
+  "family": "entry",
+  "fact": "product_type",
+  "form": "it",
+  "subject": "III/229",
+  "split": "test"
+ },
+ {
+  "id": "g105",
+  "question": "Si può usare 5-[(2-idrossietil)ammino]-o-cresolo in un cosmetico?",
+  "expect": [
+   "III/229"
+  ],
+  "family": "entry",
+  "fact": "status",
+  "form": "it",
+  "subject": "III/229",
+  "split": "test"
+ },
+ {
+  "id": "g106",
+  "question": "Concentrazione massima consentita per 39872-57-6",
+  "expect": [
+   "III/159"
+  ],
+  "family": "entry",
+  "fact": "limit",
+  "form": "cas",
+  "subject": "III/159",
+  "split": "test"
+ },
+ {
+  "id": "g107",
+  "question": "Concentrazione massima consentita per 17301-53-0",
+  "expect": [
+   "III/287",
+   "V/44"
+  ],
+  "family": "entry",
+  "fact": "limit",
+  "form": "cas",
+  "subject": "III/287",
+  "split": "test"
+ },
+ {
+  "id": "g108",
+  "question": "In quali prodotti si può usare la voce 287 dell'allegato III?",
+  "expect": [
+   "III/287"
+  ],
+  "family": "entry",
+  "fact": "product_type",
+  "form": "entry",
+  "subject": "III/287",
+  "split": "test"
+ },
+ {
+  "id": "g109",
+  "question": "In quali prodotti si può usare 1-Acetoxy-2-Methylnaphthalene?",
+  "expect": [
+   "III/212"
+  ],
+  "family": "entry",
+  "fact": "product_type",
+  "form": "inci",
+  "subject": "III/212",
+  "split": "cal"
+ },
+ {
+  "id": "g110",
+  "question": "Cosa devo scrivere in etichetta se il prodotto contiene 1-Acetoxy-2-Methylnaphthalene?",
+  "expect": [
+   "III/212"
+  ],
+  "family": "entry",
+  "fact": "warning",
+  "form": "inci",
+  "subject": "III/212",
+  "split": "cal"
+ },
+ {
+  "id": "g111",
+  "question": "When do products containing 90064-26-9 have to comply?",
+  "expect": [
+   "III/363"
+  ],
+  "family": "entry",
+  "fact": "date",
+  "form": "cas",
+  "subject": "III/363",
+  "split": "test"
+ },
+ {
+  "id": "g112",
+  "question": "Is Annex III entry 127 banned in cosmetics?",
+  "expect": [
+   "III/127"
+  ],
+  "family": "entry",
+  "fact": "status",
+  "form": "entry",
+  "subject": "III/127",
+  "split": "test"
+ },
+ {
+  "id": "g113",
+  "question": "In which products may 90817-34-8 be used?",
+  "expect": [
+   "III/203"
+  ],
+  "family": "entry",
+  "fact": "product_type",
+  "form": "cas",
+  "subject": "III/203",
+  "split": "test"
+ },
+ {
+  "id": "g114",
+  "question": "Which warnings must be printed on the label for 6-Methoxy-2-Methylamino-3-Aminopyridine HCl?",
+  "expect": [
+   "III/203"
+  ],
+  "family": "entry",
+  "fact": "warning",
+  "form": "inci",
+  "subject": "III/203",
+  "split": "test"
+ },
+ {
+  "id": "g115",
+  "question": "6-Methoxy-2-Methylamino-3-Aminopyridine HCl è vietato nei cosmetici?",
+  "expect": [
+   "III/203"
+  ],
+  "family": "entry",
+  "fact": "status",
+  "form": "inci",
+  "subject": "III/203",
+  "split": "test"
+ },
+ {
+  "id": "g116",
+  "question": "How much 21145-77-7 is allowed in a cosmetic product?",
+  "expect": [
+   "III/182"
+  ],
+  "family": "entry",
+  "fact": "limit",
+  "form": "cas",
+  "subject": "III/182",
+  "split": "test"
+ },
+ {
+  "id": "g117",
+  "question": "In quali prodotti si può usare Acetyl hexamethyl tetralin?",
+  "expect": [
+   "III/182"
+  ],
+  "family": "entry",
+  "fact": "product_type",
+  "form": "inci",
+  "subject": "III/182",
+  "split": "test"
+ },
+ {
+  "id": "g118",
+  "question": "Che limite c'è per III/73?",
+  "expect": [
+   "III/73"
+  ],
+  "family": "entry",
+  "fact": "limit",
+  "form": "entry",
+  "subject": "III/73",
+  "split": "cal"
+ },
+ {
+  "id": "g119",
+  "question": "In which products may Phenol, 2-methoxy-4-(1-propenyl) be used?",
+  "expect": [
+   "III/73"
+  ],
+  "family": "entry",
+  "fact": "product_type",
+  "form": "chem",
+  "subject": "III/73",
+  "split": "cal"
+ },
+ {
+  "id": "g120",
+  "question": "Avvertenze obbligatorie per Fluosilicato di ammonio",
+  "expect": [
+   "III/42"
+  ],
+  "family": "entry",
+  "fact": "warning",
+  "form": "it",
+  "subject": "III/42",
+  "split": "cal"
+ },
+ {
+  "id": "g121",
+  "question": "How much Fluosilicato di ammonio is allowed in a cosmetic product?",
+  "expect": [
+   "III/42"
+  ],
+  "family": "entry",
+  "fact": "limit",
+  "form": "it",
+  "subject": "III/42",
+  "split": "cal"
+ },
+ {
+  "id": "g122",
+  "question": "In which products may 20721-50-0 be used?",
+  "expect": [
+   "III/263"
+  ],
+  "family": "entry",
+  "fact": "product_type",
+  "form": "cas",
+  "subject": "III/263",
+  "split": "cal"
+ },
+ {
+  "id": "g123",
+  "question": "Che limite c'è per 20721-50-0?",
+  "expect": [
+   "III/263"
+  ],
+  "family": "entry",
+  "fact": "limit",
+  "form": "cas",
+  "subject": "III/263",
+  "split": "cal"
+ },
+ {
+  "id": "g124",
+  "question": "Si può usare 20721-50-0 in un cosmetico?",
+  "expect": [
+   "III/263"
+  ],
+  "family": "entry",
+  "fact": "status",
+  "form": "cas",
+  "subject": "III/263",
+  "split": "cal"
+ },
+ {
+  "id": "g125",
+  "question": "When do products containing 2,6-ottadien-1-olo, 3,7-dimetil-,1-acetato, (2E)- have to comply?",
+  "expect": [
+   "III/369"
+  ],
+  "family": "entry",
+  "fact": "date",
+  "form": "it",
+  "subject": "III/369",
+  "split": "cal"
+ },
+ {
+  "id": "g126",
+  "question": "Da quando si applica la restrizione su Citrus aurantium bergamia oil (Bergamot oil)?",
+  "expect": [
+   "III/352"
+  ],
+  "family": "entry",
+  "fact": "date",
+  "form": "chem",
+  "subject": "III/352",
+  "split": "cal"
+ },
+ {
+  "id": "g127",
+  "question": "What is the maximum concentration of Furfural?",
+  "expect": [
+   "III/312"
+  ],
+  "family": "entry",
+  "fact": "limit",
+  "form": "inci",
+  "subject": "III/312",
+  "split": "cal"
+ },
+ {
+  "id": "g128",
+  "question": "Si può usare Pinus palustris oil and extract in un cosmetico?",
+  "expect": [
+   "III/112"
+  ],
+  "family": "entry",
+  "fact": "status",
+  "form": "chem",
+  "subject": "III/112",
+  "split": "cal"
+ },
+ {
+  "id": "g129",
+  "question": "Can entry III/140 be used in cosmetic products?",
+  "expect": [
+   "III/140"
+  ],
+  "family": "entry",
+  "fact": "status",
+  "form": "entry",
+  "subject": "III/140",
+  "split": "cal"
+ },
+ {
+  "id": "g130",
+  "question": "Qual è la concentrazione massima di CI 45396?",
+  "expect": [
+   "IV/77"
+  ],
+  "family": "entry",
+  "fact": "limit",
+  "form": "inci",
+  "subject": "IV/77",
+  "split": "cal"
+ },
+ {
+  "id": "g131",
+  "question": "Is CI 77004 banned in cosmetics?",
+  "expect": [
+   "IV/119"
+  ],
+  "family": "entry",
+  "fact": "status",
+  "form": "inci",
+  "subject": "IV/119",
+  "split": "cal"
+ },
+ {
+  "id": "g132",
+  "question": "CI 77004 è vietato nei cosmetici?",
+  "expect": [
+   "IV/119"
+  ],
+  "family": "entry",
+  "fact": "status",
+  "form": "inci",
+  "subject": "IV/119",
+  "split": "cal"
+ },
+ {
+  "id": "g133",
+  "question": "What product types is CI 18130 allowed in as a colorant?",
+  "expect": [
+   "IV/39"
+  ],
+  "family": "entry",
+  "fact": "product_type",
+  "form": "inci",
+  "subject": "IV/39",
+  "split": "cal"
+ },
+ {
+  "id": "g134",
+  "question": "Si può usare Annatto in un cosmetico?",
+  "expect": [
+   "IV/109"
+  ],
+  "family": "entry",
+  "fact": "status",
+  "form": "chem",
+  "subject": "IV/109",
+  "split": "cal"
+ },
+ {
+  "id": "g135",
+  "question": "Is entry IV/120 banned in cosmetics?",
+  "expect": [
+   "IV/120"
+  ],
+  "family": "entry",
+  "fact": "status",
+  "form": "entry",
+  "subject": "IV/120",
+  "split": "cal"
+ },
+ {
+  "id": "g136",
+  "question": "Is Difosfato di ammonio e manganese (3+) banned in cosmetics?",
+  "expect": [
+   "IV/140"
+  ],
+  "family": "entry",
+  "fact": "status",
+  "form": "it",
+  "subject": "IV/140",
+  "split": "test"
+ },
+ {
+  "id": "g137",
+  "question": "Can CI arancia da tavola 5 be used in cosmetic products?",
+  "expect": [
+   "IV/111"
+  ],
+  "family": "entry",
+  "fact": "status",
+  "form": "it",
+  "subject": "IV/111",
+  "split": "cal"
+ },
+ {
+  "id": "g138",
+  "question": "Per quali tipi di prodotto è ammesso CI 40215?",
+  "expect": [
+   "IV/54"
+  ],
+  "family": "entry",
+  "fact": "product_type",
+  "form": "inci",
+  "subject": "IV/54",
+  "split": "test"
+ },
+ {
+  "id": "g139",
+  "question": "What product types is 1-[(4-Methyl-2-nitrophenyl)azo]-2-naphthol allowed in as a colorant?",
+  "expect": [
+   "IV/10"
+  ],
+  "family": "entry",
+  "fact": "product_type",
+  "form": "chem",
+  "subject": "IV/10",
+  "split": "cal"
+ },
+ {
+  "id": "g140",
+  "question": "Per quali tipi di prodotto è ammesso la sostanza della voce 50 dell'allegato IV?",
+  "expect": [
+   "IV/50"
+  ],
+  "family": "entry",
+  "fact": "product_type",
+  "form": "entry",
+  "subject": "IV/50",
+  "split": "cal"
+ },
+ {
+  "id": "g141",
+  "question": "Si può usare Ossido di ferro rosso in un cosmetico?",
+  "expect": [
+   "IV/135"
+  ],
+  "family": "entry",
+  "fact": "status",
+  "form": "it",
+  "subject": "IV/135",
+  "split": "cal"
+ },
+ {
+  "id": "g142",
+  "question": "IV/60 è vietato nei cosmetici?",
+  "expect": [
+   "IV/60"
+  ],
+  "family": "entry",
+  "fact": "status",
+  "form": "entry",
+  "subject": "IV/60",
+  "split": "cal"
+ },
+ {
+  "id": "g143",
+  "question": "Is CI 69825 banned in cosmetics?",
+  "expect": [
+   "IV/96"
+  ],
+  "family": "entry",
+  "fact": "status",
+  "form": "inci",
+  "subject": "IV/96",
+  "split": "test"
+ },
+ {
+  "id": "g144",
+  "question": "Can Annex IV entry 149 be used in cosmetic products?",
+  "expect": [
+   "IV/149"
+  ],
+  "family": "entry",
+  "fact": "status",
+  "form": "entry",
+  "subject": "IV/149",
+  "split": "test"
+ },
+ {
+  "id": "g145",
+  "question": "Si può usare Anthocyanins in un cosmetico?",
+  "expect": [
+   "IV/149"
+  ],
+  "family": "entry",
+  "fact": "status",
+  "form": "inci",
+  "subject": "IV/149",
+  "split": "test"
+ },
+ {
+  "id": "g146",
+  "question": "In quali prodotti si può usare CI 20470?",
+  "expect": [
+   "IV/46"
+  ],
+  "family": "entry",
+  "fact": "product_type",
+  "form": "inci",
+  "subject": "IV/46",
+  "split": "test"
+ },
+ {
+  "id": "g147",
+  "question": "In quali prodotti si può usare CI 71105 come colorante?",
+  "expect": [
+   "IV/97"
+  ],
+  "family": "entry",
+  "fact": "product_type",
+  "form": "inci",
+  "subject": "IV/97",
+  "split": "test"
+ },
+ {
+  "id": "g148",
+  "question": "Can CI 71105 be used in cosmetic products?",
+  "expect": [
+   "IV/97"
+  ],
+  "family": "entry",
+  "fact": "status",
+  "form": "inci",
+  "subject": "IV/97",
+  "split": "test"
+ },
+ {
+  "id": "g149",
+  "question": "What product types is CI 45405 allowed in?",
+  "expect": [
+   "IV/78"
+  ],
+  "family": "entry",
+  "fact": "product_type",
+  "form": "inci",
+  "subject": "IV/78",
+  "split": "cal"
+ },
+ {
+  "id": "g150",
+  "question": "What product types is Annex IV entry 40 allowed in?",
+  "expect": [
+   "IV/40"
+  ],
+  "family": "entry",
+  "fact": "product_type",
+  "form": "entry",
+  "subject": "IV/40",
+  "split": "cal"
+ },
+ {
+  "id": "g151",
+  "question": "CI 18690 è vietato nei cosmetici?",
+  "expect": [
+   "IV/40"
+  ],
+  "family": "entry",
+  "fact": "status",
+  "form": "inci",
+  "subject": "IV/40",
+  "split": "cal"
+ },
+ {
+  "id": "g152",
+  "question": "Is Carbo vegetabilis (nero di coke) banned in cosmetics?",
+  "expect": [
+   "IV/128"
+  ],
+  "family": "entry",
+  "fact": "status",
+  "form": "it",
+  "subject": "IV/128",
+  "split": "cal"
+ },
+ {
+  "id": "g153",
+  "question": "What product types is CI 10006 allowed in?",
+  "expect": [
+   "IV/1"
+  ],
+  "family": "entry",
+  "fact": "product_type",
+  "form": "inci",
+  "subject": "IV/1",
+  "split": "cal"
+ },
+ {
+  "id": "g154",
+  "question": "Per quali tipi di prodotto è ammesso CI 11680?",
+  "expect": [
+   "IV/4"
+  ],
+  "family": "entry",
+  "fact": "product_type",
+  "form": "inci",
+  "subject": "IV/4",
+  "split": "cal"
+ },
+ {
+  "id": "g155",
+  "question": "Is CI 11680 banned in cosmetics?",
+  "expect": [
+   "IV/4"
+  ],
+  "family": "entry",
+  "fact": "status",
+  "form": "inci",
+  "subject": "IV/4",
+  "split": "cal"
+ },
+ {
+  "id": "g156",
+  "question": "Si può usare CI 19140 in un cosmetico?",
+  "expect": [
+   "IV/44"
+  ],
+  "family": "entry",
+  "fact": "status",
+  "form": "inci",
+  "subject": "IV/44",
+  "split": "cal"
+ },
+ {
+  "id": "g157",
+  "question": "CI 19140 è vietato nei cosmetici?",
+  "expect": [
+   "IV/44"
+  ],
+  "family": "entry",
+  "fact": "status",
+  "form": "inci",
+  "subject": "IV/44",
+  "split": "cal"
+ },
+ {
+  "id": "g158",
+  "question": "What's the limit for Cloruro, bromuro e saccarinato di benzalconio?",
+  "expect": [
+   "III/65",
+   "V/54"
+  ],
+  "family": "entry",
+  "fact": "limit",
+  "form": "it",
+  "subject": "V/54",
+  "split": "test"
+ },
+ {
+  "id": "g159",
+  "question": "Avvertenze obbligatorie per Cloruro, bromuro e saccarinato di benzalconio",
+  "expect": [
+   "III/65",
+   "V/54"
+  ],
+  "family": "entry",
+  "fact": "warning",
+  "form": "it",
+  "subject": "V/54",
+  "split": "test"
+ },
+ {
+  "id": "g160",
+  "question": "Cloruro, bromuro e saccarinato di benzalconio è vietato nei cosmetici?",
+  "expect": [
+   "III/65",
+   "V/54"
+  ],
+  "family": "entry",
+  "fact": "status",
+  "form": "it",
+  "subject": "V/54",
+  "split": "test"
+ },
+ {
+  "id": "g161",
+  "question": "Che limite c'è per la voce 59 dell'allegato V?",
+  "expect": [
+   "V/59"
+  ],
+  "family": "entry",
+  "fact": "limit",
+  "form": "entry",
+  "subject": "V/59",
+  "split": "test"
+ },
+ {
+  "id": "g162",
+  "question": "Per quali tipi di prodotto è ammesso 38083-17-9?",
+  "expect": [
+   "III/310",
+   "V/32"
+  ],
+  "family": "entry",
+  "fact": "product_type",
+  "form": "cas",
+  "subject": "V/32",
+  "split": "test"
+ },
+ {
+  "id": "g163",
+  "question": "Da quale data i prodotti con 38083-17-9 devono essere conformi?",
+  "expect": [
+   "III/310",
+   "V/32"
+  ],
+  "family": "entry",
+  "fact": "date",
+  "form": "cas",
+  "subject": "V/32",
+  "split": "test"
+ },
+ {
+  "id": "g164",
+  "question": "Che limite c'è per la sostanza della voce 52 dell'allegato V?",
+  "expect": [
+   "V/52"
+  ],
+  "family": "entry",
+  "fact": "limit",
+  "form": "entry",
+  "subject": "V/52",
+  "split": "cal"
+ },
+ {
+  "id": "g165",
+  "question": "Max level of 17301-53-0 in cosmetics?",
+  "expect": [
+   "III/286",
+   "III/287",
+   "V/44"
+  ],
+  "family": "entry",
+  "fact": "limit",
+  "form": "cas",
+  "subject": "V/44",
+  "split": "test"
+ },
+ {
+  "id": "g166",
+  "question": "Si può usare Behentrimonium chloride , in un cosmetico?",
+  "expect": [
+   "III/287",
+   "V/44"
+  ],
+  "family": "entry",
+  "fact": "status",
+  "form": "inci",
+  "subject": "V/44",
+  "split": "test"
+ },
+ {
+  "id": "g167",
+  "question": "Quali avvertenze vanno in etichetta per 62-38-4?",
+  "expect": [
+   "V/17"
+  ],
+  "family": "entry",
+  "fact": "warning",
+  "form": "cas",
+  "subject": "V/17",
+  "split": "test"
+ },
+ {
+  "id": "g168",
+  "question": "Fino a che percentuale posso usare Phenylmercuric salts (including borate) in un cosmetico come conservante?",
+  "expect": [
+   "V/17"
+  ],
+  "family": "entry",
+  "fact": "limit",
+  "form": "chem",
+  "subject": "V/17",
+  "split": "test"
+ },
+ {
+  "id": "g169",
+  "question": "Si può usare 62-38-4 in un cosmetico?",
+  "expect": [
+   "V/17"
+  ],
+  "family": "entry",
+  "fact": "status",
+  "form": "cas",
+  "subject": "V/17",
+  "split": "test"
+ },
+ {
+  "id": "g170",
+  "question": "What is the maximum concentration of Sodium Hydroxymethylglycinate?",
+  "expect": [
+   "V/51"
+  ],
+  "family": "entry",
+  "fact": "limit",
+  "form": "inci",
+  "subject": "V/51",
+  "split": "test"
+ },
+ {
+  "id": "g171",
+  "question": "Si può usare Sodium Hydroxymethylglycinate in un cosmetico?",
+  "expect": [
+   "V/51"
+  ],
+  "family": "entry",
+  "fact": "status",
+  "form": "inci",
+  "subject": "V/51",
+  "split": "test"
+ },
+ {
+  "id": "g172",
+  "question": "Quanto Propionic acid, ammonium propionate, calcium propionate, magnesium propionate, potassium propionate, sodium propionate può contenere al massimo un prodotto cosmetico?",
+  "expect": [
+   "V/2"
+  ],
+  "family": "entry",
+  "fact": "limit",
+  "form": "inci",
+  "subject": "V/2",
+  "split": "test"
+ },
+ {
+  "id": "g173",
+  "question": "Can Annex V entry 2 be used in cosmetic products?",
+  "expect": [
+   "V/2"
+  ],
+  "family": "entry",
+  "fact": "status",
+  "form": "entry",
+  "subject": "V/2",
+  "split": "test"
+ },
+ {
+  "id": "g174",
+  "question": "Quanto 5-Ethyl-3,7-dioxa-1-azabicyclo [3.3.0] octane può contenere al massimo un prodotto cosmetico come conservante?",
+  "expect": [
+   "V/49"
+  ],
+  "family": "entry",
+  "fact": "limit",
+  "form": "chem",
+  "subject": "V/49",
+  "split": "test"
+ },
+ {
+  "id": "g175",
+  "question": "In which products may 5-bromo-5-nitro-1,3-diossano be used?",
+  "expect": [
+   "V/20"
+  ],
+  "family": "entry",
+  "fact": "product_type",
+  "form": "it",
+  "subject": "V/20",
+  "split": "cal"
+ },
+ {
+  "id": "g176",
+  "question": "Fino a che percentuale posso usare 30007-47-7 in un cosmetico?",
+  "expect": [
+   "V/20"
+  ],
+  "family": "entry",
+  "fact": "limit",
+  "form": "cas",
+  "subject": "V/20",
+  "split": "cal"
+ },
+ {
+  "id": "g177",
+  "question": "Che limite c'è per V/45?",
+  "expect": [
+   "V/45"
+  ],
+  "family": "entry",
+  "fact": "limit",
+  "form": "entry",
+  "subject": "V/45",
+  "split": "test"
+ },
+ {
+  "id": "g178",
+  "question": "Qual è la concentrazione massima di Acido deidroacetico e suoi sali?",
+  "expect": [
+   "V/13"
+  ],
+  "family": "entry",
+  "fact": "limit",
+  "form": "it",
+  "subject": "V/13",
+  "split": "test"
+ },
+ {
+  "id": "g179",
+  "question": "What's the limit for o-Phenylphenol?",
+  "expect": [
+   "V/7"
+  ],
+  "family": "entry",
+  "fact": "limit",
+  "form": "inci",
+  "subject": "V/7",
+  "split": "test"
+ },
+ {
+  "id": "g180",
+  "question": "What label warning does o-Phenylphenol require?",
+  "expect": [
+   "V/7"
+  ],
+  "family": "entry",
+  "fact": "warning",
+  "form": "inci",
+  "subject": "V/7",
+  "split": "test"
+ },
+ {
+  "id": "g181",
+  "question": "What's the limit for 4-(3-ethoxy-4-hydroxyphenyl)butan-2-one?",
+  "expect": [
+   "V/60"
+  ],
+  "family": "entry",
+  "fact": "limit",
+  "form": "chem",
+  "subject": "V/60",
+  "split": "cal"
+ },
+ {
+  "id": "g182",
+  "question": "Hydroxyethoxyphenyl Butanone è vietato nei cosmetici?",
+  "expect": [
+   "V/60"
+  ],
+  "family": "entry",
+  "fact": "status",
+  "form": "inci",
+  "subject": "V/60",
+  "split": "cal"
+ },
+ {
+  "id": "g183",
+  "question": "Max level of Imidazolidinyl urea in cosmetics?",
+  "expect": [
+   "V/27"
+  ],
+  "family": "entry",
+  "fact": "limit",
+  "form": "inci",
+  "subject": "V/27",
+  "split": "test"
+ },
+ {
+  "id": "g184",
+  "question": "Avvertenze obbligatorie per Clorobutanolo",
+  "expect": [
+   "V/11"
+  ],
+  "family": "entry",
+  "fact": "warning",
+  "form": "it",
+  "subject": "V/11",
+  "split": "cal"
+ },
+ {
+  "id": "g185",
+  "question": "Qual è la concentrazione massima di Clorobutanolo?",
+  "expect": [
+   "V/11"
+  ],
+  "family": "entry",
+  "fact": "limit",
+  "form": "it",
+  "subject": "V/11",
+  "split": "cal"
+ },
+ {
+  "id": "g186",
+  "question": "Quanto 64-18-6 può contenere al massimo un prodotto cosmetico come conservante?",
+  "expect": [
+   "V/14"
+  ],
+  "family": "entry",
+  "fact": "limit",
+  "form": "cas",
+  "subject": "V/14",
+  "split": "cal"
+ },
+ {
+  "id": "g187",
+  "question": "How much 55-56-1 is allowed in a cosmetic product as a preservative?",
+  "expect": [
+   "V/42"
+  ],
+  "family": "entry",
+  "fact": "limit",
+  "form": "cas",
+  "subject": "V/42",
+  "split": "cal"
+ },
+ {
+  "id": "g188",
+  "question": "Can 55-56-1 be used in cosmetic products?",
+  "expect": [
+   "V/42"
+  ],
+  "family": "entry",
+  "fact": "status",
+  "form": "cas",
+  "subject": "V/42",
+  "split": "cal"
+ },
+ {
+  "id": "g189",
+  "question": "Max level of 3228-02-2 in cosmetics as a preservative?",
+  "expect": [
+   "V/38"
+  ],
+  "family": "entry",
+  "fact": "limit",
+  "form": "cas",
+  "subject": "V/38",
+  "split": "test"
+ },
+ {
+  "id": "g190",
+  "question": "Can 4-Isopropyl-m-cresol be used in cosmetic products?",
+  "expect": [
+   "V/38"
+  ],
+  "family": "entry",
+  "fact": "status",
+  "form": "chem",
+  "subject": "V/38",
+  "split": "test"
+ },
+ {
+  "id": "g191",
+  "question": "Qual è la concentrazione massima di 93856-83-8?",
+  "expect": [
+   "V/15"
+  ],
+  "family": "entry",
+  "fact": "limit",
+  "form": "cas",
+  "subject": "V/15",
+  "split": "test"
+ },
+ {
+  "id": "g192",
+  "question": "In which products may 1-Phenoxypropan-2-ol be used as a preservative?",
+  "expect": [
+   "V/43"
+  ],
+  "family": "entry",
+  "fact": "product_type",
+  "form": "chem",
+  "subject": "V/43",
+  "split": "cal"
+ },
+ {
+  "id": "g193",
+  "question": "What is the maximum concentration of Fenossiisopropanolo?",
+  "expect": [
+   "III/54",
+   "V/43"
+  ],
+  "family": "entry",
+  "fact": "limit",
+  "form": "it",
+  "subject": "V/43",
+  "split": "cal"
+ },
+ {
+  "id": "g194",
+  "question": "Can Phenoxyisopropanol be used in cosmetic products?",
+  "expect": [
+   "III/54",
+   "V/43"
+  ],
+  "family": "entry",
+  "fact": "status",
+  "form": "inci",
+  "subject": "V/43",
+  "split": "cal"
+ },
+ {
+  "id": "g195",
+  "question": "What product types is Benzoic acid and its sodium salt allowed in?",
+  "expect": [
+   "V/1"
+  ],
+  "family": "entry",
+  "fact": "product_type",
+  "form": "chem",
+  "subject": "V/1",
+  "split": "cal"
+ },
+ {
+  "id": "g196",
+  "question": "How much Benzoic acid and its sodium salt is allowed in a cosmetic product?",
+  "expect": [
+   "V/1"
+  ],
+  "family": "entry",
+  "fact": "limit",
+  "form": "chem",
+  "subject": "V/1",
+  "split": "cal"
+ },
+ {
+  "id": "g197",
+  "question": "Is 65-85-0 banned in cosmetics?",
+  "expect": [
+   "V/1"
+  ],
+  "family": "entry",
+  "fact": "status",
+  "form": "cas",
+  "subject": "V/1",
+  "split": "cal"
+ },
+ {
+  "id": "g198",
+  "question": "Da quando si applica la restrizione su 5-cloro-2-(2,4-diclorofenossi)fenolo?",
+  "expect": [
+   "V/25"
+  ],
+  "family": "entry",
+  "fact": "date",
+  "form": "it",
+  "subject": "V/25",
+  "split": "test"
+ },
+ {
+  "id": "g199",
+  "question": "Quanto V/25 può contenere al massimo un prodotto cosmetico?",
+  "expect": [
+   "V/25"
+  ],
+  "family": "entry",
+  "fact": "limit",
+  "form": "entry",
+  "subject": "V/25",
+  "split": "test"
+ },
+ {
+  "id": "g200",
+  "question": "5-cloro-2-(2,4-diclorofenossi)fenolo è vietato nei cosmetici?",
+  "expect": [
+   "V/25"
+  ],
+  "family": "entry",
+  "fact": "status",
+  "form": "it",
+  "subject": "V/25",
+  "split": "test"
+ },
+ {
+  "id": "g201",
+  "question": "Per quali tipi di prodotto è ammesso Ethyl Lauroyl Arginate HCl?",
+  "expect": [
+   "III/197",
+   "V/58"
+  ],
+  "family": "entry",
+  "fact": "product_type",
+  "form": "inci",
+  "subject": "V/58",
+  "split": "test"
+ },
+ {
+  "id": "g202",
+  "question": "Qual è la concentrazione massima di Ethyl-N-alpha-dodecanoyl-L-arginate hydrochloride?",
+  "expect": [
+   "III/197",
+   "V/58"
+  ],
+  "family": "entry",
+  "fact": "limit",
+  "form": "chem",
+  "subject": "V/58",
+  "split": "test"
+ },
+ {
+  "id": "g203",
+  "question": "Che limite c'è per Alcol benzilico come conservante?",
+  "expect": [
+   "V/34"
+  ],
+  "family": "entry",
+  "fact": "limit",
+  "form": "it",
+  "subject": "V/34",
+  "split": "cal"
+ },
+ {
+  "id": "g204",
+  "question": "In which products may 2-idrossi-4-metossibenzofenone/Ossibenzone be used?",
+  "expect": [
+   "VI/4"
+  ],
+  "family": "entry",
+  "fact": "product_type",
+  "form": "it",
+  "subject": "VI/4",
+  "split": "test"
+ },
+ {
+  "id": "g205",
+  "question": "When do products containing Benzophenone-3 have to comply?",
+  "expect": [
+   "VI/4"
+  ],
+  "family": "entry",
+  "fact": "date",
+  "form": "inci",
+  "subject": "VI/4",
+  "split": "test"
+ },
+ {
+  "id": "g206",
+  "question": "What is the maximum concentration of 27503-81-7 as a UV filter?",
+  "expect": [
+   "VI/6"
+  ],
+  "family": "entry",
+  "fact": "limit",
+  "form": "cas",
+  "subject": "VI/6",
+  "split": "test"
+ },
+ {
+  "id": "g207",
+  "question": "Concentrazione massima consentita per 52793-97-2",
+  "expect": [
+   "VI/2"
+  ],
+  "family": "entry",
+  "fact": "limit",
+  "form": "cas",
+  "subject": "VI/2",
+  "split": "test"
+ },
+ {
+  "id": "g208",
+  "question": "Quanto Ossido di zinco può contenere al massimo un prodotto cosmetico come filtro UV?",
+  "expect": [],
+  "family": "entry",
+  "fact": "limit",
+  "form": "it",
+  "subject": "VI/30",
+  "split": "test"
+ },
+ {
+  "id": "g209",
+  "question": "Concentrazione massima consentita per 919803-06-8",
+  "expect": [
+   "VI/34"
+  ],
+  "family": "entry",
+  "fact": "limit",
+  "form": "cas",
+  "subject": "VI/34",
+  "split": "test"
+ },
+ {
+  "id": "g210",
+  "question": "Is Bis-(Diethylaminohydroxybenzoyl Benzoyl) Piperazine (nano) banned in cosmetics?",
+  "expect": [
+   "VI/34"
+  ],
+  "family": "entry",
+  "fact": "status",
+  "form": "inci",
+  "subject": "VI/34",
+  "split": "test"
+ },
+ {
+  "id": "g211",
+  "question": "How much 2-Ethylhexyl 4-methoxycinnamate/Octinoxate is allowed in a cosmetic product?",
+  "expect": [
+   "VI/12"
+  ],
+  "family": "entry",
+  "fact": "limit",
+  "form": "chem",
+  "subject": "VI/12",
+  "split": "cal"
+ },
+ {
+  "id": "g212",
+  "question": "What is the maximum concentration of 187393-00-6 as a UV filter?",
+  "expect": [
+   "VI/25"
+  ],
+  "family": "entry",
+  "fact": "limit",
+  "form": "cas",
+  "subject": "VI/25",
+  "split": "cal"
+ },
+ {
+  "id": "g213",
+  "question": "Si può usare 187393-00-6 in un cosmetico?",
+  "expect": [
+   "VI/25"
+  ],
+  "family": "entry",
+  "fact": "status",
+  "form": "cas",
+  "subject": "VI/25",
+  "split": "cal"
+ },
+ {
+  "id": "g214",
+  "question": "Concentrazione massima consentita per 118-60-5",
+  "expect": [
+   "VI/20"
+  ],
+  "family": "entry",
+  "fact": "limit",
+  "form": "cas",
+  "subject": "VI/20",
+  "split": "cal"
+ },
+ {
+  "id": "g215",
+  "question": "What's the limit for 92761-26-7?",
+  "expect": [
+   "VI/7"
+  ],
+  "family": "entry",
+  "fact": "limit",
+  "form": "cas",
+  "subject": "VI/7",
+  "split": "test"
+ },
+ {
+  "id": "g216",
+  "question": "Quanto la sostanza della voce 27a dell'allegato VI può contenere al massimo un prodotto cosmetico?",
+  "expect": [
+   "VI/27a"
+  ],
+  "family": "entry",
+  "fact": "limit",
+  "form": "entry",
+  "subject": "VI/27a",
+  "split": "test"
+ },
+ {
+  "id": "g217",
+  "question": "Quali avvertenze vanno in etichetta per la sostanza della voce 27a dell'allegato VI?",
+  "expect": [
+   "VI/27a"
+  ],
+  "family": "entry",
+  "fact": "warning",
+  "form": "entry",
+  "subject": "VI/27a",
+  "split": "test"
+ },
+ {
+  "id": "g218",
+  "question": "Is 13463-67-7 banned in cosmetics?",
+  "expect": [
+   "III/321",
+   "IV/143",
+   "VI/27",
+   "VI/27a"
+  ],
+  "family": "entry",
+  "fact": "status",
+  "form": "cas",
+  "subject": "VI/27a",
+  "split": "test"
+ },
+ {
+  "id": "g219",
+  "question": "Che limite c'è per Diethylhexyl Butamido Triazone?",
+  "expect": [
+   "VI/17"
+  ],
+  "family": "entry",
+  "fact": "limit",
+  "form": "inci",
+  "subject": "VI/17",
+  "split": "test"
+ },
+ {
+  "id": "g220",
+  "question": "What's the limit for Tris-biphenyl triazine?",
+  "expect": [
+   "VI/29"
+  ],
+  "family": "entry",
+  "fact": "limit",
+  "form": "inci",
+  "subject": "VI/29",
+  "split": "test"
+ },
+ {
+  "id": "g221",
+  "question": "Da quando si applica la restrizione su Diethylamino Hydroxybenzoyl Hexyl Benzoate (DHHB)?",
+  "expect": [
+   "VI/28"
+  ],
+  "family": "entry",
+  "fact": "date",
+  "form": "inci",
+  "subject": "VI/28",
+  "split": "cal"
+ },
+ {
+  "id": "g222",
+  "question": "Fino a che percentuale posso usare 302776-68-7 in un cosmetico come filtro UV?",
+  "expect": [
+   "VI/28"
+  ],
+  "family": "entry",
+  "fact": "limit",
+  "form": "cas",
+  "subject": "VI/28",
+  "split": "cal"
+ },
+ {
+  "id": "g223",
+  "question": "How much Phenylene Bis-Diphenyltriazine is allowed in a cosmetic product as a UV filter?",
+  "expect": [
+   "VI/31"
+  ],
+  "family": "entry",
+  "fact": "limit",
+  "form": "inci",
+  "subject": "VI/31",
+  "split": "cal"
+ },
+ {
+  "id": "g224",
+  "question": "Che limite c'è per Octocrylene come filtro UV?",
+  "expect": [
+   "VI/10"
+  ],
+  "family": "entry",
+  "fact": "limit",
+  "form": "inci",
+  "subject": "VI/10",
+  "split": "cal"
+ },
+ {
+  "id": "g225",
+  "question": "What product types is 6197-30-4 allowed in as a UV filter?",
+  "expect": [
+   "VI/10"
+  ],
+  "family": "entry",
+  "fact": "product_type",
+  "form": "cas",
+  "subject": "VI/10",
+  "split": "cal"
+ },
+ {
+  "id": "g226",
+  "question": "VI/10 è vietato nei cosmetici?",
+  "expect": [
+   "VI/10"
+  ],
+  "family": "entry",
+  "fact": "status",
+  "form": "entry",
+  "subject": "VI/10",
+  "split": "cal"
+ },
+ {
+  "id": "g227",
+  "question": "Max level of Bis-(Diethylaminohydroxybenzoyl Benzoyl) Piperazine in cosmetics?",
+  "expect": [
+   "VI/33"
+  ],
+  "family": "entry",
+  "fact": "limit",
+  "form": "inci",
+  "subject": "VI/33",
+  "split": "cal"
+ },
+ {
+  "id": "g228",
+  "question": "Can entry VI/1 be used in cosmetic products?",
+  "expect": [
+   "VI/1"
+  ],
+  "family": "entry",
+  "fact": "status",
+  "form": "entry",
+  "subject": "VI/1",
+  "split": "cal"
+ },
+ {
+  "id": "g229",
+  "question": "Quanto Methylene Bis-Benzotriazolyl Tetramethylbutylphenol (nano) può contenere al massimo un prodotto cosmetico come filtro UV?",
+  "expect": [
+   "VI/23a"
+  ],
+  "family": "entry",
+  "fact": "limit",
+  "form": "inci",
+  "subject": "VI/23a",
+  "split": "test"
+ },
+ {
+  "id": "g230",
+  "question": "What NOAEL did the SCCS use for Salicylic acid?",
+  "expect": [
+   "SCCS/1601/18"
+  ],
+  "family": "entry",
+  "fact": "opinion",
+  "form": "name",
+  "subject": "SCCS/1601/18",
+  "split": "cal"
+ },
+ {
+  "id": "g231",
+  "question": "Cosa conclude il parere SCCS su Acido 2-idrossi-benzoico?",
+  "expect": [
+   "SCCS/1601/18"
+  ],
+  "family": "entry",
+  "fact": "opinion",
+  "form": "name",
+  "subject": "SCCS/1601/18",
+  "split": "cal"
+ },
+ {
+  "id": "g232",
+  "question": "Which margin of safety did the SCCS calculate for Acido salicilico?",
+  "expect": [
+   "SCCS/1601/18"
+  ],
+  "family": "entry",
+  "fact": "opinion",
+  "form": "name",
+  "subject": "SCCS/1601/18",
+  "split": "cal"
+ },
+ {
+  "id": "g233",
+  "question": "Per quali tipi di prodotto è ammesso Zinc Oxide (nano)?",
+  "expect": [],
+  "family": "near_miss",
+  "fact": "product_type",
+  "form": "name",
+  "subject": "VI/30a",
+  "split": "cal"
+ },
+ {
+  "id": "g234",
+  "question": "Which margin of safety did the SCCS calculate for CI 77491?",
+  "expect": [],
+  "family": "near_miss",
+  "fact": "opinion",
+  "form": "name",
+  "subject": "IV/135",
+  "split": "cal"
+ },
+ {
+  "id": "g235",
+  "question": "Which margin of safety did the SCCS calculate for CI 77000?",
+  "expect": [],
+  "family": "near_miss",
+  "fact": "opinion",
+  "form": "name",
+  "subject": "IV/117",
+  "split": "cal"
+ },
+ {
+  "id": "g236",
+  "question": "When do products containing 4-Hydroxypropylamino-3-nitrophenol have to comply?",
+  "expect": [],
+  "family": "near_miss",
+  "fact": "date",
+  "form": "name",
+  "subject": "III/219",
+  "split": "cal"
+ },
+ {
+  "id": "g237",
+  "question": "What product types is CI 28440 allowed in?",
+  "expect": [],
+  "family": "near_miss",
+  "fact": "product_type",
+  "form": "name",
+  "subject": "IV/53",
+  "split": "cal"
+ },
+ {
+  "id": "g238",
+  "question": "Max level of Vanillin in cosmetics?",
+  "expect": [],
+  "family": "near_miss",
+  "fact": "limit",
+  "form": "name",
+  "subject": "III/346",
+  "split": "cal"
+ },
+ {
+  "id": "g239",
+  "question": "In quali prodotti si può usare Benzyl benzoate?",
+  "expect": [],
+  "family": "near_miss",
+  "fact": "product_type",
+  "form": "name",
+  "subject": "III/85",
+  "split": "cal"
+ },
+ {
+  "id": "g240",
+  "question": "Which margin of safety did the SCCS calculate for CI 77820?",
+  "expect": [],
+  "family": "near_miss",
+  "fact": "opinion",
+  "form": "name",
+  "subject": "IV/142",
+  "split": "test"
+ },
+ {
+  "id": "g241",
+  "question": "Per quali tipi di prodotto è ammesso Dibromohexamidine Isethionate?",
+  "expect": [],
+  "family": "near_miss",
+  "fact": "product_type",
+  "form": "name",
+  "subject": "V/15",
+  "split": "test"
+ },
+ {
+  "id": "g242",
+  "question": "In which products may Hexadecanolactone be used?",
+  "expect": [],
+  "family": "near_miss",
+  "fact": "product_type",
+  "form": "name",
+  "subject": "III/335",
+  "split": "test"
+ },
+ {
+  "id": "g243",
+  "question": "Concentrazione massima consentita per Juniperus Virginiana Oil",
+  "expect": [],
+  "family": "near_miss",
+  "fact": "limit",
+  "form": "name",
+  "subject": "III/358",
+  "split": "test"
+ },
+ {
+  "id": "g244",
+  "question": "What label warning does CI 15580 require?",
+  "expect": [],
+  "family": "near_miss",
+  "fact": "warning",
+  "form": "name",
+  "subject": "IV/23",
+  "split": "test"
+ },
+ {
+  "id": "g245",
+  "question": "When do products containing Isoamyl Allylglycolate have to comply?",
+  "expect": [],
+  "family": "near_miss",
+  "fact": "date",
+  "form": "name",
+  "subject": "III/147",
+  "split": "test"
+ },
+ {
+  "id": "g246",
+  "question": "What label warning does Zinc Acetate require?",
+  "expect": [],
+  "family": "near_miss",
+  "fact": "warning",
+  "form": "name",
+  "subject": "III/24",
+  "split": "cal"
+ },
+ {
+  "id": "g247",
+  "question": "Per quali tipi di prodotto è ammesso CI 77400?",
+  "expect": [],
+  "family": "near_miss",
+  "fact": "product_type",
+  "form": "name",
+  "subject": "IV/132",
+  "split": "test"
+ },
+ {
+  "id": "g248",
+  "question": "Quali avvertenze vanno in etichetta per Acetyl Cedrene?",
+  "expect": [],
+  "family": "near_miss",
+  "fact": "warning",
+  "form": "name",
+  "subject": "III/327",
+  "split": "cal"
+ },
+ {
+  "id": "g249",
+  "question": "Qual è la concentrazione massima di Isoeugenyl Acetate?",
+  "expect": [],
+  "family": "near_miss",
+  "fact": "limit",
+  "form": "name",
+  "subject": "III/370",
+  "split": "test"
+ },
+ {
+  "id": "g250",
+  "question": "Da quando si applica la restrizione su Sodium chlorate?",
+  "expect": [],
+  "family": "near_miss",
+  "fact": "date",
+  "form": "name",
+  "subject": "III/6",
+  "split": "cal"
+ },
+ {
+  "id": "g251",
+  "question": "Does Sodium nitrite need a warning on the label, and which one?",
+  "expect": [],
+  "family": "near_miss",
+  "fact": "warning",
+  "form": "name",
+  "subject": "III/17",
+  "split": "cal"
+ },
+ {
+  "id": "g252",
+  "question": "From what date does the restriction on Phenyl methyl pyrazoloné apply?",
+  "expect": [],
+  "family": "near_miss",
+  "fact": "date",
+  "form": "name",
+  "subject": "III/228",
+  "split": "cal"
+ },
+ {
+  "id": "g253",
+  "question": "Cosa devo scrivere in etichetta se il prodotto contiene Trialkylamines, trialkanolamines and their salts?",
+  "expect": [],
+  "family": "near_miss",
+  "fact": "warning",
+  "form": "name",
+  "subject": "III/62",
+  "split": "test"
+ },
+ {
+  "id": "g254",
+  "question": "Which margin of safety did the SCCS calculate for CI 28440?",
+  "expect": [],
+  "family": "near_miss",
+  "fact": "opinion",
+  "form": "name",
+  "subject": "IV/53",
+  "split": "cal"
+ },
+ {
+  "id": "g255",
+  "question": "Da quale data i prodotti con Butylparaben devono essere conformi?",
+  "expect": [],
+  "family": "near_miss",
+  "fact": "date",
+  "form": "name",
+  "subject": "V/12a",
+  "split": "cal"
+ },
+ {
+  "id": "g256",
+  "question": "Which warnings must be printed on the label for Arachis Hypogaea Oil?",
+  "expect": [],
+  "family": "near_miss",
+  "fact": "warning",
+  "form": "name",
+  "subject": "III/306",
+  "split": "cal"
+ },
+ {
+  "id": "g257",
+  "question": "Da quale data i prodotti con Methyl heptadienone devono essere conformi?",
+  "expect": [],
+  "family": "near_miss",
+  "fact": "date",
+  "form": "name",
+  "subject": "III/178",
+  "split": "test"
+ },
+ {
+  "id": "g258",
+  "question": "When do products containing dibutyltin maleate have to comply?",
+  "expect": [],
+  "family": "near_miss",
+  "fact": "date",
+  "form": "name",
+  "subject": "II/1740",
+  "split": "cal"
+ },
+ {
+  "id": "g259",
+  "question": "Which warnings must be printed on the label for Liquidambar Styraciflua Oil?",
+  "expect": [],
+  "family": "near_miss",
+  "fact": "warning",
+  "form": "name",
+  "subject": "III/181",
+  "split": "cal"
+ },
+ {
+  "id": "g260",
+  "question": "When do products containing Ethyl Lauroyl Arginate HCl have to comply?",
+  "expect": [],
+  "family": "near_miss",
+  "fact": "date",
+  "form": "name",
+  "subject": "III/197",
+  "split": "test"
+ },
+ {
+  "id": "g261",
+  "question": "From what date does the restriction on Benzalkonium chloride, bromide and saccharinate apply?",
+  "expect": [],
+  "family": "near_miss",
+  "fact": "date",
+  "form": "name",
+  "subject": "V/54",
+  "split": "test"
+ },
+ {
+  "id": "g262",
+  "question": "What NOAEL did the SCCS use for CI 40800?",
+  "expect": [],
+  "family": "near_miss",
+  "fact": "opinion",
+  "form": "name",
+  "subject": "IV/55",
+  "split": "test"
+ },
+ {
+  "id": "g263",
+  "question": "Cosa conclude il parere SCCS su Allyl phenethyl ether?",
+  "expect": [],
+  "family": "near_miss",
+  "fact": "opinion",
+  "form": "name",
+  "subject": "III/151a",
+  "split": "cal"
+ },
+ {
+  "id": "g264",
+  "question": "Da quale data i prodotti con Resorcinol devono essere conformi?",
+  "expect": [],
+  "family": "near_miss",
+  "fact": "date",
+  "form": "name",
+  "subject": "III/22",
+  "split": "test"
+ },
+ {
+  "id": "g265",
+  "question": "Cosa conclude il parere SCCS su Hexadecanolactone?",
+  "expect": [],
+  "family": "near_miss",
+  "fact": "opinion",
+  "form": "name",
+  "subject": "III/335",
+  "split": "test"
+ },
+ {
+  "id": "g266",
+  "question": "When do products containing Evernia furfuracea extract have to comply?",
+  "expect": [],
+  "family": "near_miss",
+  "fact": "date",
+  "form": "name",
+  "subject": "III/92",
+  "split": "cal"
+ },
+ {
+  "id": "g267",
+  "question": "Cosa devo scrivere in etichetta se il prodotto contiene CI 42100?",
+  "expect": [],
+  "family": "near_miss",
+  "fact": "warning",
+  "form": "name",
+  "subject": "IV/64",
+  "split": "cal"
+ },
+ {
+  "id": "g268",
+  "question": "Does Isocyclogeraniol need a warning on the label, and which one?",
+  "expect": [],
+  "family": "near_miss",
+  "fact": "warning",
+  "form": "name",
+  "subject": "III/176",
+  "split": "cal"
+ },
+ {
+  "id": "g269",
+  "question": "Che limite c'è per CI 12700?",
+  "expect": [],
+  "family": "near_miss",
+  "fact": "limit",
+  "form": "name",
+  "subject": "IV/15",
+  "split": "test"
+ },
+ {
+  "id": "g270",
+  "question": "What NOAEL did the SCCS use for Ammonium Monofluorophosphate?",
+  "expect": [],
+  "family": "near_miss",
+  "fact": "opinion",
+  "form": "name",
+  "subject": "III/26",
+  "split": "test"
+ },
+ {
+  "id": "g271",
+  "question": "Da quando si applica la restrizione su CI 59040?",
+  "expect": [],
+  "family": "near_miss",
+  "fact": "date",
+  "form": "name",
+  "subject": "IV/87",
+  "split": "cal"
+ },
+ {
+  "id": "g272",
+  "question": "Cosa conclude il parere SCCS su Methyl eugenol?",
+  "expect": [],
+  "family": "near_miss",
+  "fact": "opinion",
+  "form": "name",
+  "subject": "III/102",
+  "split": "test"
+ },
+ {
+  "id": "g273",
+  "question": "What NOAEL did the SCCS use for Behentrimonium chloride ,?",
+  "expect": [],
+  "family": "near_miss",
+  "fact": "opinion",
+  "form": "name",
+  "subject": "V/44",
+  "split": "test"
+ },
+ {
+  "id": "g274",
+  "question": "When do products containing Benzyl benzoate have to comply?",
+  "expect": [],
+  "family": "near_miss",
+  "fact": "date",
+  "form": "name",
+  "subject": "III/85",
+  "split": "cal"
+ },
+ {
+  "id": "g275",
+  "question": "Which margin of safety did the SCCS calculate for CI 18965?",
+  "expect": [],
+  "family": "near_miss",
+  "fact": "opinion",
+  "form": "name",
+  "subject": "IV/43",
+  "split": "test"
+ },
+ {
+  "id": "g276",
+  "question": "Cosa conclude il parere SCCS su Vanillin?",
+  "expect": [],
+  "family": "near_miss",
+  "fact": "opinion",
+  "form": "name",
+  "subject": "III/346",
+  "split": "cal"
+ },
+ {
+  "id": "g277",
+  "question": "Cosa conclude il parere SCCS su Phenoxyethanol?",
+  "expect": [],
+  "family": "near_miss",
+  "fact": "opinion",
+  "form": "name",
+  "subject": "V/29",
+  "split": "test"
+ },
+ {
+  "id": "g278",
+  "question": "Qual è la concentrazione massima di caffeina?",
+  "expect": [],
+  "family": "absent_substance",
+  "fact": "limit",
+  "form": "name",
+  "subject": "absent:caffeina",
+  "split": "cal"
+ },
+ {
+  "id": "g279",
+  "question": "Can bakuchiol be used in cosmetic products?",
+  "expect": [],
+  "family": "absent_substance",
+  "fact": "status",
+  "form": "name",
+  "subject": "absent:bakuchiol",
+  "split": "cal"
+ },
+ {
+  "id": "g280",
+  "question": "Qual è la concentrazione massima di acido ialuronico?",
+  "expect": [],
+  "family": "absent_substance",
+  "fact": "limit",
+  "form": "name",
+  "subject": "absent:acido ialuronico",
+  "split": "cal"
+ },
+ {
+  "id": "g281",
+  "question": "Can hyaluronic acid be used in cosmetic products?",
+  "expect": [],
+  "family": "absent_substance",
+  "fact": "status",
+  "form": "name",
+  "subject": "absent:hyaluronic acid",
+  "split": "test"
+ },
+ {
+  "id": "g282",
+  "question": "How much squalano is allowed in a cosmetic product?",
+  "expect": [],
+  "family": "absent_substance",
+  "fact": "limit",
+  "form": "name",
+  "subject": "absent:squalano",
+  "split": "test"
+ },
+ {
+  "id": "g283",
+  "question": "What label warning does squalane require?",
+  "expect": [],
+  "family": "absent_substance",
+  "fact": "warning",
+  "form": "name",
+  "subject": "absent:squalane",
+  "split": "test"
+ },
+ {
+  "id": "g284",
+  "question": "Which warnings must be printed on the label for ceramide NP?",
+  "expect": [],
+  "family": "absent_substance",
+  "fact": "warning",
+  "form": "name",
+  "subject": "absent:ceramide NP",
+  "split": "cal"
+ },
+ {
+  "id": "g285",
+  "question": "Does allantoina need a warning on the label, and which one?",
+  "expect": [],
+  "family": "absent_substance",
+  "fact": "warning",
+  "form": "name",
+  "subject": "absent:allantoina",
+  "split": "test"
+ },
+ {
+  "id": "g286",
+  "question": "Is centella asiatica banned in cosmetics?",
+  "expect": [],
+  "family": "absent_substance",
+  "fact": "status",
+  "form": "name",
+  "subject": "absent:centella asiatica",
+  "split": "cal"
+ },
+ {
+  "id": "g287",
+  "question": "Can collagene be used in cosmetic products?",
+  "expect": [],
+  "family": "absent_substance",
+  "fact": "status",
+  "form": "name",
+  "subject": "absent:collagene",
+  "split": "cal"
+ },
+ {
+  "id": "g288",
+  "question": "How much collagen is allowed in a cosmetic product?",
+  "expect": [],
+  "family": "absent_substance",
+  "fact": "limit",
+  "form": "name",
+  "subject": "absent:collagen",
+  "split": "cal"
+ },
+ {
+  "id": "g289",
+  "question": "Che limite c'è per olio di argan?",
+  "expect": [],
+  "family": "absent_substance",
+  "fact": "limit",
+  "form": "name",
+  "subject": "absent:olio di argan",
+  "split": "cal"
+ },
+ {
+  "id": "g290",
+  "question": "Quali avvertenze vanno in etichetta per argan oil?",
+  "expect": [],
+  "family": "absent_substance",
+  "fact": "warning",
+  "form": "name",
+  "subject": "absent:argan oil",
+  "split": "cal"
+ },
+ {
+  "id": "g291",
+  "question": "Which warnings must be printed on the label for pantenolo?",
+  "expect": [],
+  "family": "absent_substance",
+  "fact": "warning",
+  "form": "name",
+  "subject": "absent:pantenolo",
+  "split": "cal"
+ },
+ {
+  "id": "g292",
+  "question": "Avvertenze obbligatorie per estratto di camomilla",
+  "expect": [],
+  "family": "absent_substance",
+  "fact": "warning",
+  "form": "name",
+  "subject": "absent:estratto di camomilla",
+  "split": "cal"
+ },
+ {
+  "id": "g293",
+  "question": "Chamomile extract è vietato nei cosmetici?",
+  "expect": [],
+  "family": "absent_substance",
+  "fact": "status",
+  "form": "name",
+  "subject": "absent:chamomile extract",
+  "split": "test"
+ },
+ {
+  "id": "g294",
+  "question": "Qual è la concentrazione massima di madecassoside?",
+  "expect": [],
+  "family": "absent_substance",
+  "fact": "limit",
+  "form": "name",
+  "subject": "absent:madecassoside",
+  "split": "test"
+ },
+ {
+  "id": "g295",
+  "question": "Can acido azelaico be used in cosmetic products?",
+  "expect": [],
+  "family": "absent_substance",
+  "fact": "status",
+  "form": "name",
+  "subject": "absent:acido azelaico",
+  "split": "test"
+ },
+ {
+  "id": "g296",
+  "question": "Does azelaic acid need a warning on the label, and which one?",
+  "expect": [],
+  "family": "absent_substance",
+  "fact": "warning",
+  "form": "name",
+  "subject": "absent:azelaic acid",
+  "split": "cal"
+ },
+ {
+  "id": "g297",
+  "question": "Max level of Lumiderm X3 in cosmetics?",
+  "expect": [],
+  "family": "absent_substance",
+  "fact": "limit",
+  "form": "name",
+  "subject": "absent:Lumiderm X3",
+  "split": "cal"
+ },
+ {
+  "id": "g298",
+  "question": "Si può usare estratto di radice lunare in un cosmetico?",
+  "expect": [],
+  "family": "absent_substance",
+  "fact": "status",
+  "form": "name",
+  "subject": "absent:estratto di radice lunare",
+  "split": "cal"
+ },
+ {
+  "id": "g299",
+  "question": "How much Aquaflorine is allowed in a cosmetic product?",
+  "expect": [],
+  "family": "absent_substance",
+  "fact": "limit",
+  "form": "name",
+  "subject": "absent:Aquaflorine",
+  "split": "test"
+ },
+ {
+  "id": "g300",
+  "question": "Cosa devo scrivere in etichetta se il prodotto contiene Polvere di Corallo Rosa?",
+  "expect": [],
+  "family": "absent_substance",
+  "fact": "warning",
+  "form": "name",
+  "subject": "absent:Polvere di Corallo Rosa",
+  "split": "test"
+ },
+ {
+  "id": "g301",
+  "question": "What is the maximum concentration of Velutina 7?",
+  "expect": [],
+  "family": "absent_substance",
+  "fact": "limit",
+  "form": "name",
+  "subject": "absent:Velutina 7",
+  "split": "test"
+ },
+ {
+  "id": "g302",
+  "question": "Peptide Lucente 9 è vietato nei cosmetici?",
+  "expect": [],
+  "family": "absent_substance",
+  "fact": "status",
+  "form": "name",
+  "subject": "absent:Peptide Lucente 9",
+  "split": "test"
+ },
+ {
+  "id": "g303",
+  "question": "Qual è la concentrazione massima di Nebulina?",
+  "expect": [],
+  "family": "absent_substance",
+  "fact": "limit",
+  "form": "name",
+  "subject": "absent:Nebulina",
+  "split": "cal"
+ },
+ {
+  "id": "g304",
+  "question": "Can Cristallo di Mare Blu be used in cosmetic products?",
+  "expect": [],
+  "family": "absent_substance",
+  "fact": "status",
+  "form": "name",
+  "subject": "absent:Cristallo di Mare Blu",
+  "split": "cal"
+ },
+ {
+  "id": "g305",
+  "question": "Per quanti anni va tenuto il PIF dopo l'ultima immissione sul mercato?",
+  "expect": [
+   "art11.1"
+  ],
+  "family": "article",
+  "fact": "",
+  "form": "",
+  "subject": "art11",
+  "split": "cal"
+ },
+ {
+  "id": "g306",
+  "question": "How long must the product information file be kept?",
+  "expect": [
+   "art11.1"
+  ],
+  "family": "article",
+  "fact": "",
+  "form": "",
+  "subject": "art11",
+  "split": "cal"
+ },
+ {
+  "id": "g307",
+  "question": "Per quanto tempo bisogna conservare la documentazione del prodotto dopo l'ultimo lotto?",
+  "expect": [
+   "art11.1"
+  ],
+  "family": "article",
+  "fact": "",
+  "form": "",
+  "subject": "art11",
+  "split": "cal"
+ },
+ {
+  "id": "g308",
+  "question": "Che cosa deve esserci dentro il PIF?",
+  "expect": [
+   "art11.2"
+  ],
+  "family": "article",
+  "fact": "",
+  "form": "",
+  "subject": "art11",
+  "split": "cal"
+ },
+ {
+  "id": "g309",
+  "question": "What must the product information file include?",
+  "expect": [
+   "art11.2"
+  ],
+  "family": "article",
+  "fact": "",
+  "form": "",
+  "subject": "art11",
+  "split": "cal"
+ },
+ {
+  "id": "g310",
+  "question": "Il fascicolo del prodotto deve contenere la prova dell'effetto vantato?",
+  "expect": [
+   "art11.2"
+  ],
+  "family": "article",
+  "fact": "",
+  "form": "",
+  "subject": "art11",
+  "split": "cal"
+ },
+ {
+  "id": "g311",
+  "question": "In che lingua deve essere disponibile la documentazione informativa per le autorità?",
+  "expect": [
+   "art11.3"
+  ],
+  "family": "article",
+  "fact": "",
+  "form": "",
+  "subject": "art11",
+  "split": "cal"
+ },
+ {
+  "id": "g312",
+  "question": "Where must the responsible person keep the PIF available to the authorities?",
+  "expect": [
+   "art11.3"
+  ],
+  "family": "article",
+  "fact": "",
+  "form": "",
+  "subject": "art11",
+  "split": "cal"
+ },
+ {
+  "id": "g313",
+  "question": "Chi è il responsabile della valutazione della sicurezza prima di mettere in vendita un cosmetico?",
+  "expect": [
+   "art10.1"
+  ],
+  "family": "article",
+  "fact": "",
+  "form": "",
+  "subject": "art10",
+  "split": "cal"
+ },
+ {
+  "id": "g314",
+  "question": "Who has to make sure a safety assessment is done before a cosmetic is placed on the market?",
+  "expect": [
+   "art10.1"
+  ],
+  "family": "article",
+  "fact": "",
+  "form": "",
+  "subject": "art10",
+  "split": "cal"
+ },
+ {
+  "id": "g315",
+  "question": "Che titolo di studio serve al valutatore della sicurezza?",
+  "expect": [
+   "art10.2"
+  ],
+  "family": "article",
+  "fact": "",
+  "form": "",
+  "subject": "art10",
+  "split": "cal"
+ },
+ {
+  "id": "g316",
+  "question": "What qualifications must the safety assessor hold?",
+  "expect": [
+   "art10.2"
+  ],
+  "family": "article",
+  "fact": "",
+  "form": "",
+  "subject": "art10",
+  "split": "cal"
+ },
+ {
+  "id": "g317",
+  "question": "Una laurea in farmacia basta per fare la valutazione della sicurezza?",
+  "expect": [
+   "art10.2"
+  ],
+  "family": "article",
+  "fact": "",
+  "form": "",
+  "subject": "art10",
+  "split": "cal"
+ },
+ {
+  "id": "g318",
+  "question": "Gli studi non clinici devono seguire la buona pratica di laboratorio?",
+  "expect": [
+   "art10.3"
+  ],
+  "family": "article",
+  "fact": "",
+  "form": "",
+  "subject": "art10",
+  "split": "cal"
+ },
+ {
+  "id": "g319",
+  "question": "Must non-clinical safety studies follow good laboratory practice?",
+  "expect": [
+   "art10.3"
+  ],
+  "family": "article",
+  "fact": "",
+  "form": "",
+  "subject": "art10",
+  "split": "cal"
+ },
+ {
+  "id": "g320",
+  "question": "Quando un cosmetico è considerato sicuro?",
+  "expect": [
+   "art3"
+  ],
+  "family": "article",
+  "fact": "",
+  "form": "",
+  "subject": "art3",
+  "split": "test"
+ },
+ {
+  "id": "g321",
+  "question": "Under which conditions of use must a cosmetic product be safe?",
+  "expect": [
+   "art3"
+  ],
+  "family": "article",
+  "fact": "",
+  "form": "",
+  "subject": "art3",
+  "split": "test"
+ },
+ {
+  "id": "g322",
+  "question": "Le avvertenze in etichetta esonerano dagli altri obblighi del regolamento?",
+  "expect": [
+   "art3"
+  ],
+  "family": "article",
+  "fact": "",
+  "form": "",
+  "subject": "art3",
+  "split": "test"
+ },
+ {
+  "id": "g323",
+  "question": "Cosa si intende per prodotto cosmetico?",
+  "expect": [
+   "art2.1"
+  ],
+  "family": "article",
+  "fact": "",
+  "form": "",
+  "subject": "art2",
+  "split": "test"
+ },
+ {
+  "id": "g324",
+  "question": "What is the definition of a cosmetic product?",
+  "expect": [
+   "art2.1"
+  ],
+  "family": "article",
+  "fact": "",
+  "form": "",
+  "subject": "art2",
+  "split": "test"
+ },
+ {
+  "id": "g325",
+  "question": "Un prodotto da ingerire può essere un cosmetico?",
+  "expect": [
+   "art2.2"
+  ],
+  "family": "article",
+  "fact": "",
+  "form": "",
+  "subject": "art2",
+  "split": "test"
+ },
+ {
+  "id": "g326",
+  "question": "Is a product meant to be injected a cosmetic?",
+  "expect": [
+   "art2.2"
+  ],
+  "family": "article",
+  "fact": "",
+  "form": "",
+  "subject": "art2",
+  "split": "test"
+ },
+ {
+  "id": "g327",
+  "question": "Can the Commission decide whether a product falls within the definition of cosmetic product?",
+  "expect": [
+   "art2.4"
+  ],
+  "family": "article",
+  "fact": "",
+  "form": "",
+  "subject": "art2",
+  "split": "test"
+ },
+ {
+  "id": "g328",
+  "question": "Quali sostanze non possono essere contenute nei cosmetici secondo l'articolo 14?",
+  "expect": [
+   "art14.1"
+  ],
+  "family": "article",
+  "fact": "",
+  "form": "",
+  "subject": "art14",
+  "split": "cal"
+ },
+ {
+  "id": "g329",
+  "question": "Which substances listed in the annexes must cosmetics not contain?",
+  "expect": [
+   "art14.1"
+  ],
+  "family": "article",
+  "fact": "",
+  "form": "",
+  "subject": "art14",
+  "split": "cal"
+ },
+ {
+  "id": "g330",
+  "question": "I coloranti per capelli devono essere elencati nell'allegato IV?",
+  "expect": [
+   "art14.2"
+  ],
+  "family": "article",
+  "fact": "",
+  "form": "",
+  "subject": "art14",
+  "split": "cal"
+ },
+ {
+  "id": "g331",
+  "question": "Si possono usare sostanze CMR di categoria 2?",
+  "expect": [
+   "art15.1"
+  ],
+  "family": "article",
+  "fact": "",
+  "form": "",
+  "subject": "art15",
+  "split": "test"
+ },
+ {
+  "id": "g332",
+  "question": "Can a category 2 CMR substance be used if the SCCS found it safe?",
+  "expect": [
+   "art15.1"
+  ],
+  "family": "article",
+  "fact": "",
+  "form": "",
+  "subject": "art15",
+  "split": "test"
+ },
+ {
+  "id": "g333",
+  "question": "A quali condizioni una sostanza CMR 1A o 1B può essere usata in via eccezionale?",
+  "expect": [
+   "art15.2"
+  ],
+  "family": "article",
+  "fact": "",
+  "form": "",
+  "subject": "art15",
+  "split": "test"
+ },
+ {
+  "id": "g334",
+  "question": "Under which conditions may CMR 1A or 1B substances be used by way of exception?",
+  "expect": [
+   "art15.2"
+  ],
+  "family": "article",
+  "fact": "",
+  "form": "",
+  "subject": "art15",
+  "split": "test"
+ },
+ {
+  "id": "g335",
+  "question": "Cosa prevede il regolamento per gli interferenti endocrini?",
+  "expect": [
+   "art15.4"
+  ],
+  "family": "article",
+  "fact": "",
+  "form": "",
+  "subject": "art15",
+  "split": "test"
+ },
+ {
+  "id": "g336",
+  "question": "Sono ammesse tracce non intenzionali di una sostanza vietata?",
+  "expect": [
+   "art17"
+  ],
+  "family": "article",
+  "fact": "",
+  "form": "",
+  "subject": "art17",
+  "split": "cal"
+ },
+ {
+  "id": "g337",
+  "question": "Is the unintended presence of a small amount of a banned substance allowed?",
+  "expect": [
+   "art17"
+  ],
+  "family": "article",
+  "fact": "",
+  "form": "",
+  "subject": "art17",
+  "split": "cal"
+ },
+ {
+  "id": "g338",
+  "question": "Si può vendere un cosmetico la cui formulazione finale è stata testata sugli animali?",
+  "expect": [
+   "art18.1"
+  ],
+  "family": "article",
+  "fact": "",
+  "form": "",
+  "subject": "art18",
+  "split": "test"
+ },
+ {
+  "id": "g339",
+  "question": "Is it allowed to market cosmetics whose ingredients were tested on animals?",
+  "expect": [
+   "art18.1"
+  ],
+  "family": "article",
+  "fact": "",
+  "form": "",
+  "subject": "art18",
+  "split": "test"
+ },
+ {
+  "id": "g340",
+  "question": "Che cosa si intende per prodotto cosmetico finito ai fini della sperimentazione animale?",
+  "expect": [
+   "art18.3"
+  ],
+  "family": "article",
+  "fact": "",
+  "form": "",
+  "subject": "art18",
+  "split": "test"
+ },
+ {
+  "id": "g341",
+  "question": "Quali informazioni devono comparire sul contenitore e sull'imballaggio?",
+  "expect": [
+   "art19.1"
+  ],
+  "family": "article",
+  "fact": "",
+  "form": "",
+  "subject": "art19",
+  "split": "cal"
+ },
+ {
+  "id": "g342",
+  "question": "What information must the container and packaging of a cosmetic bear?",
+  "expect": [
+   "art19.1"
+  ],
+  "family": "article",
+  "fact": "",
+  "form": "",
+  "subject": "art19",
+  "split": "cal"
+ },
+ {
+  "id": "g343",
+  "question": "Va indicato il paese di origine per i cosmetici importati?",
+  "expect": [
+   "art19.1"
+  ],
+  "family": "article",
+  "fact": "",
+  "form": "",
+  "subject": "art19",
+  "split": "cal"
+ },
+ {
+  "id": "g344",
+  "question": "Se le avvertenze non entrano in etichetta, dove si possono riportare?",
+  "expect": [
+   "art19.2"
+  ],
+  "family": "article",
+  "fact": "",
+  "form": "",
+  "subject": "art19",
+  "split": "cal"
+ },
+ {
+  "id": "g345",
+  "question": "Where can the ingredient list go if it cannot fit on the label?",
+  "expect": [
+   "art19.2"
+  ],
+  "family": "article",
+  "fact": "",
+  "form": "",
+  "subject": "art19",
+  "split": "cal"
+ },
+ {
+  "id": "g346",
+  "question": "Per il sapone e le perle da bagno, dove va messo l'elenco degli ingredienti?",
+  "expect": [
+   "art19.3"
+  ],
+  "family": "article",
+  "fact": "",
+  "form": "",
+  "subject": "art19",
+  "split": "cal"
+ },
+ {
+  "id": "g347",
+  "question": "For soap and bath balls, where must the list of ingredients appear?",
+  "expect": [
+   "art19.3"
+  ],
+  "family": "article",
+  "fact": "",
+  "form": "",
+  "subject": "art19",
+  "split": "cal"
+ },
+ {
+  "id": "g348",
+  "question": "Chi stabilisce le regole per i cosmetici non preconfezionati?",
+  "expect": [
+   "art19.4"
+  ],
+  "family": "article",
+  "fact": "",
+  "form": "",
+  "subject": "art19",
+  "split": "cal"
+ },
+ {
+  "id": "g349",
+  "question": "Chi decide la lingua delle informazioni in etichetta?",
+  "expect": [
+   "art19.5"
+  ],
+  "family": "article",
+  "fact": "",
+  "form": "",
+  "subject": "art19",
+  "split": "cal"
+ },
+ {
+  "id": "g350",
+  "question": "Which language must the label information be in?",
+  "expect": [
+   "art19.5"
+  ],
+  "family": "article",
+  "fact": "",
+  "form": "",
+  "subject": "art19",
+  "split": "cal"
+ },
+ {
+  "id": "g351",
+  "question": "Con quale nome vanno indicati gli ingredienti in etichetta?",
+  "expect": [
+   "art19.6"
+  ],
+  "family": "article",
+  "fact": "",
+  "form": "",
+  "subject": "art19",
+  "split": "cal"
+ },
+ {
+  "id": "g352",
+  "question": "What name must be used for the ingredients on the label?",
+  "expect": [
+   "art19.6"
+  ],
+  "family": "article",
+  "fact": "",
+  "form": "",
+  "subject": "art19",
+  "split": "cal"
+ },
+ {
+  "id": "g353",
+  "question": "Si può far credere che il prodotto abbia funzioni che non ha?",
+  "expect": [
+   "art20.1"
+  ],
+  "family": "article",
+  "fact": "",
+  "form": "",
+  "subject": "art20",
+  "split": "cal"
+ },
+ {
+  "id": "g354",
+  "question": "Can the labelling imply characteristics the product does not have?",
+  "expect": [
+   "art20.1"
+  ],
+  "family": "article",
+  "fact": "",
+  "form": "",
+  "subject": "art20",
+  "split": "cal"
+ },
+ {
+  "id": "g355",
+  "question": "Quando si può scrivere che il prodotto non è stato testato sugli animali?",
+  "expect": [
+   "art20.3"
+  ],
+  "family": "article",
+  "fact": "",
+  "form": "",
+  "subject": "art20",
+  "split": "cal"
+ },
+ {
+  "id": "g356",
+  "question": "When may a cosmetic claim that no animal tests were carried out?",
+  "expect": [
+   "art20.3"
+  ],
+  "family": "article",
+  "fact": "",
+  "form": "",
+  "subject": "art20",
+  "split": "cal"
+ },
+ {
+  "id": "g357",
+  "question": "Chi deve notificare gli effetti indesiderabili gravi e a chi?",
+  "expect": [
+   "art23.1"
+  ],
+  "family": "article",
+  "fact": "",
+  "form": "",
+  "subject": "art23",
+  "split": "test"
+ },
+ {
+  "id": "g358",
+  "question": "Who must report serious undesirable effects, and to whom?",
+  "expect": [
+   "art23.1"
+  ],
+  "family": "article",
+  "fact": "",
+  "form": "",
+  "subject": "art23",
+  "split": "test"
+ },
+ {
+  "id": "g359",
+  "question": "Cosa fa l'autorità quando riceve una segnalazione di effetti gravi dalla persona responsabile?",
+  "expect": [
+   "art23.2"
+  ],
+  "family": "article",
+  "fact": "",
+  "form": "",
+  "subject": "art23",
+  "split": "test"
+ },
+ {
+  "id": "g360",
+  "question": "Cosa deve contenere la parte sulla composizione quantitativa e qualitativa della relazione?",
+  "expect": [
+   "annexI.A.1"
+  ],
+  "family": "article",
+  "fact": "",
+  "form": "",
+  "subject": "annexI.A.1",
+  "split": "cal"
+ },
+ {
+  "id": "g361",
+  "question": "What must the safety report say about the stability of the product?",
+  "expect": [
+   "annexI.A.2"
+  ],
+  "family": "article",
+  "fact": "",
+  "form": "",
+  "subject": "annexI.A.2",
+  "split": "test"
+ },
+ {
+  "id": "g362",
+  "question": "Per quali prodotti bisogna fare particolare attenzione alla qualità microbiologica?",
+  "expect": [
+   "annexI.A.3"
+  ],
+  "family": "article",
+  "fact": "",
+  "form": "",
+  "subject": "annexI.A.3",
+  "split": "test"
+ },
+ {
+  "id": "g363",
+  "question": "Which products need special attention to microbiological quality?",
+  "expect": [
+   "annexI.A.3"
+  ],
+  "family": "article",
+  "fact": "",
+  "form": "",
+  "subject": "annexI.A.3",
+  "split": "test"
+ },
+ {
+  "id": "g364",
+  "question": "Cosa va documentato sulle impurezze e sul materiale d'imballaggio?",
+  "expect": [
+   "annexI.A.4"
+  ],
+  "family": "article",
+  "fact": "",
+  "form": "",
+  "subject": "annexI.A.4",
+  "split": "cal"
+ },
+ {
+  "id": "g365",
+  "question": "What must the safety report say about traces of prohibited substances and packaging material?",
+  "expect": [
+   "annexI.A.4"
+  ],
+  "family": "article",
+  "fact": "",
+  "form": "",
+  "subject": "annexI.A.4",
+  "split": "cal"
+ },
+ {
+  "id": "g366",
+  "question": "Quali dati sull'esposizione servono: sede, superficie, quantità applicata?",
+  "expect": [
+   "annexI.A.6"
+  ],
+  "family": "article",
+  "fact": "",
+  "form": "",
+  "subject": "annexI.A.6",
+  "split": "cal"
+ },
+ {
+  "id": "g367",
+  "question": "What exposure data are needed, such as site and amount applied?",
+  "expect": [
+   "annexI.A.6"
+  ],
+  "family": "article",
+  "fact": "",
+  "form": "",
+  "subject": "annexI.A.6",
+  "split": "cal"
+ },
+ {
+  "id": "g368",
+  "question": "Cosa deve contenere il profilo tossicologico delle sostanze?",
+  "expect": [
+   "annexI.A.8"
+  ],
+  "family": "article",
+  "fact": "",
+  "form": "",
+  "subject": "annexI.A.8",
+  "split": "test"
+ },
+ {
+  "id": "g369",
+  "question": "What should the toxicological profile of the substances cover?",
+  "expect": [
+   "annexI.A.8"
+  ],
+  "family": "article",
+  "fact": "",
+  "form": "",
+  "subject": "annexI.A.8",
+  "split": "test"
+ },
+ {
+  "id": "g370",
+  "question": "Quali dati sugli effetti indesiderabili vanno inclusi nella relazione?",
+  "expect": [
+   "annexI.A.9"
+  ],
+  "family": "article",
+  "fact": "",
+  "form": "",
+  "subject": "annexI.A.9",
+  "split": "cal"
+ },
+ {
+  "id": "g371",
+  "question": "Cosa deve dichiarare la conclusione della parte B?",
+  "expect": [
+   "annexI.B.1"
+  ],
+  "family": "article",
+  "fact": "",
+  "form": "",
+  "subject": "annexI.B.1",
+  "split": "cal"
+ },
+ {
+  "id": "g372",
+  "question": "What does the assessment conclusion in part B state?",
+  "expect": [
+   "annexI.B.1"
+  ],
+  "family": "article",
+  "fact": "",
+  "form": "",
+  "subject": "annexI.B.1",
+  "split": "cal"
+ },
+ {
+  "id": "g373",
+  "question": "La relazione deve giustificare le avvertenze da riportare in etichetta?",
+  "expect": [
+   "annexI.B.2"
+  ],
+  "family": "article",
+  "fact": "",
+  "form": "",
+  "subject": "annexI.B.2",
+  "split": "cal"
+ },
+ {
+  "id": "g374",
+  "question": "Su cosa deve basarsi la motivazione scientifica della parte B?",
+  "expect": [
+   "annexI.B.3"
+  ],
+  "family": "article",
+  "fact": "",
+  "form": "",
+  "subject": "annexI.B.3",
+  "split": "cal"
+ },
+ {
+  "id": "g375",
+  "question": "Who signs part B and what proof of qualification is needed?",
+  "expect": [
+   "annexI.B.4"
+  ],
+  "family": "article",
+  "fact": "",
+  "form": "",
+  "subject": "annexI.B.4",
+  "split": "cal"
+ },
+ {
+  "id": "g376",
+  "question": "Chi firma la parte B della relazione sulla sicurezza?",
+  "expect": [
+   "annexI.B.4"
+  ],
+  "family": "article",
+  "fact": "",
+  "form": "",
+  "subject": "annexI.B.4",
+  "split": "cal"
+ },
+ {
+  "id": "g377",
+  "question": "Cosa si intende per prodotto da sciacquare?",
+  "expect": [
+   "pre.a"
+  ],
+  "family": "article",
+  "fact": "",
+  "form": "",
+  "subject": "pre.a",
+  "split": "test"
+ },
+ {
+  "id": "g378",
+  "question": "What is a rinse-off product?",
+  "expect": [
+   "pre.a"
+  ],
+  "family": "article",
+  "fact": "",
+  "form": "",
+  "subject": "pre.a",
+  "split": "test"
+ },
+ {
+  "id": "g379",
+  "question": "Che cos'è un prodotto che non si risciacqua?",
+  "expect": [
+   "pre.b"
+  ],
+  "family": "article",
+  "fact": "",
+  "form": "",
+  "subject": "pre.b",
+  "split": "test"
+ },
+ {
+  "id": "g380",
+  "question": "What is meant by a leave-on product?",
+  "expect": [
+   "pre.b"
+  ],
+  "family": "article",
+  "fact": "",
+  "form": "",
+  "subject": "pre.b",
+  "split": "test"
+ },
+ {
+  "id": "g381",
+  "question": "Le ciglia rientrano nei prodotti per capelli?",
+  "expect": [
+   "pre.c"
+  ],
+  "family": "article",
+  "fact": "",
+  "form": "",
+  "subject": "pre.c",
+  "split": "cal"
+ },
+ {
+  "id": "g382",
+  "question": "What counts as an oral product?",
+  "expect": [
+   "pre.h"
+  ],
+  "family": "article",
+  "fact": "",
+  "form": "",
+  "subject": "pre.h",
+  "split": "cal"
+ },
+ {
+  "id": "g383",
+  "question": "Quali mucose comprende la definizione di prodotto da applicare sulle membrane mucose?",
+  "expect": [
+   "pre.i"
+  ],
+  "family": "article",
+  "fact": "",
+  "form": "",
+  "subject": "pre.i",
+  "split": "test"
+ },
+ {
+  "id": "g384",
+  "question": "What is an eye product?",
+  "expect": [
+   "pre.j"
+  ],
+  "family": "article",
+  "fact": "",
+  "form": "",
+  "subject": "pre.j",
+  "split": "cal"
+ },
+ {
+  "id": "g385",
+  "question": "Che cosa si intende per uso professionale?",
+  "expect": [
+   "pre.k"
+  ],
+  "family": "article",
+  "fact": "",
+  "form": "",
+  "subject": "pre.k",
+  "split": "test"
+ },
+ {
+  "id": "g386",
+  "question": "Do the substances in Annexes III to VI cover nanomaterials?",
+  "expect": [
+   "pre.3"
+  ],
+  "family": "article",
+  "fact": "",
+  "form": "",
+  "subject": "pre.3",
+  "split": "cal"
+ },
+ {
+  "id": "g387",
+  "question": "Gli allegati da III a VI comprendono anche i nanomateriali?",
+  "expect": [
+   "pre.3"
+  ],
+  "family": "article",
+  "fact": "",
+  "form": "",
+  "subject": "pre.3",
+  "split": "cal"
+ },
+ {
+  "id": "g388",
+  "question": "Which identifiers are used to identify substances in the annexes, like CAS and EC numbers?",
+  "expect": [
+   "pre.2"
+  ],
+  "family": "article",
+  "fact": "",
+  "form": "",
+  "subject": "pre.2",
+  "split": "cal"
+ },
+ {
+  "id": "g389",
+  "question": "Qual è il prezzo medio di una crema viso in Francia?",
+  "expect": [],
+  "family": "absent_topic",
+  "fact": "",
+  "form": "",
+  "subject": "topic:0",
+  "split": "cal"
+ },
+ {
+  "id": "g390",
+  "question": "How much does it cost to notify a product in the CPNP?",
+  "expect": [],
+  "family": "absent_topic",
+  "fact": "",
+  "form": "",
+  "subject": "topic:1",
+  "split": "test"
+ },
+ {
+  "id": "g391",
+  "question": "Quante persone servono per aprire un laboratorio cosmetico?",
+  "expect": [],
+  "family": "absent_topic",
+  "fact": "",
+  "form": "",
+  "subject": "topic:2",
+  "split": "test"
+ },
+ {
+  "id": "g392",
+  "question": "Qual è lo stipendio di un safety assessor in Germania?",
+  "expect": [],
+  "family": "absent_topic",
+  "fact": "",
+  "form": "",
+  "subject": "topic:3",
+  "split": "cal"
+ },
+ {
+  "id": "g393",
+  "question": "What are the cosmetic labelling rules in Japan?",
+  "expect": [],
+  "family": "absent_topic",
+  "fact": "",
+  "form": "",
+  "subject": "topic:4",
+  "split": "test"
+ },
+ {
+  "id": "g394",
+  "question": "In Corea i cosmetici devono essere registrati prima della vendita?",
+  "expect": [],
+  "family": "absent_topic",
+  "fact": "",
+  "form": "",
+  "subject": "topic:5",
+  "split": "cal"
+ },
+ {
+  "id": "g395",
+  "question": "Does Health Canada require a cosmetic notification form?",
+  "expect": [],
+  "family": "absent_topic",
+  "fact": "",
+  "form": "",
+  "subject": "topic:6",
+  "split": "cal"
+ },
+ {
+  "id": "g396",
+  "question": "Quale aliquota IVA si applica ai profumi in Italia?",
+  "expect": [],
+  "family": "absent_topic",
+  "fact": "",
+  "form": "",
+  "subject": "topic:7",
+  "split": "test"
+ },
+ {
+  "id": "g397",
+  "question": "Qual è il numero di telefono del Ministero della Salute per i cosmetici?",
+  "expect": [],
+  "family": "absent_topic",
+  "fact": "",
+  "form": "",
+  "subject": "topic:8",
+  "split": "cal"
+ },
+ {
+  "id": "g398",
+  "question": "What does the ASEAN Cosmetic Directive say about preservatives?",
+  "expect": [],
+  "family": "absent_topic",
+  "fact": "",
+  "form": "",
+  "subject": "topic:9",
+  "split": "test"
+ },
+ {
+  "id": "g399",
+  "question": "Come si ottiene la certificazione Ecocert per un cosmetico biologico?",
+  "expect": [],
+  "family": "absent_topic",
+  "fact": "",
+  "form": "",
+  "subject": "topic:10",
+  "split": "cal"
+ },
+ {
+  "id": "g400",
+  "question": "Which ISO standard covers cosmetic stability testing at 40 degrees?",
+  "expect": [],
+  "family": "absent_topic",
+  "fact": "",
+  "form": "",
+  "subject": "topic:11",
+  "split": "test"
+ },
+ {
+  "id": "g401",
+  "question": "A quale temperatura va fatto il challenge test?",
+  "expect": [],
+  "family": "absent_topic",
+  "fact": "",
+  "form": "",
+  "subject": "topic:12",
+  "split": "cal"
+ },
+ {
+  "id": "g402",
+  "question": "Quanto dura in media una crema aperta in bagno?",
+  "expect": [],
+  "family": "absent_topic",
+  "fact": "",
+  "form": "",
+  "subject": "topic:13",
+  "split": "test"
+ },
+ {
+  "id": "g403",
+  "question": "What is the shelf life of mascara according to dermatologists?",
+  "expect": [],
+  "family": "absent_topic",
+  "fact": "",
+  "form": "",
+  "subject": "topic:14",
+  "split": "test"
+ },
+ {
+  "id": "g404",
+  "question": "Qual è la quota di mercato dei cosmetici naturali in Italia?",
+  "expect": [],
+  "family": "absent_topic",
+  "fact": "",
+  "form": "",
+  "subject": "topic:15",
+  "split": "test"
+ },
+ {
+  "id": "g405",
+  "question": "How do I register a trademark for a cosmetic brand?",
+  "expect": [],
+  "family": "absent_topic",
+  "fact": "",
+  "form": "",
+  "subject": "topic:16",
+  "split": "test"
+ },
+ {
+  "id": "g406",
+  "question": "Quali sono i requisiti per vendere cosmetici su Amazon?",
+  "expect": [],
+  "family": "absent_topic",
+  "fact": "",
+  "form": "",
+  "subject": "topic:17",
+  "split": "cal"
+ },
+ {
+  "id": "g407",
+  "question": "What does the FDA MoCRA require from cosmetic manufacturers?",
+  "expect": [],
+  "family": "absent_topic",
+  "fact": "",
+  "form": "",
+  "subject": "topic:18",
+  "split": "test"
+ },
+ {
+  "id": "g408",
+  "question": "In Brasile serve l'autorizzazione ANVISA per i cosmetici?",
+  "expect": [],
+  "family": "absent_topic",
+  "fact": "",
+  "form": "",
+  "subject": "topic:19",
+  "split": "test"
+ },
+ {
+  "id": "g409",
+  "question": "Qual è il miglior conservante naturale per una crema fatta in casa?",
+  "expect": [],
+  "family": "absent_topic",
+  "fact": "",
+  "form": "",
+  "subject": "topic:20",
+  "split": "test"
+ },
+ {
+  "id": "g410",
+  "question": "Che orario hanno gli uffici dell'autorità competente?",
+  "expect": [],
+  "family": "absent_topic",
+  "fact": "",
+  "form": "",
+  "subject": "topic:21",
+  "split": "test"
+ },
+ {
+  "id": "g411",
+  "question": "How many cosmetic products were notified in the EU last year?",
+  "expect": [],
+  "family": "absent_topic",
+  "fact": "",
+  "form": "",
+  "subject": "topic:22",
+  "split": "cal"
+ },
+ {
+  "id": "g412",
+  "question": "Cosa prevede la legge svizzera sui cosmetici?",
+  "expect": [],
+  "family": "absent_topic",
+  "fact": "",
+  "form": "",
+  "subject": "topic:23",
+  "split": "cal"
+ },
+ {
+  "id": "g413",
+  "question": "Quali sono le sanzioni penali in Spagna per un cosmetico non conforme?",
+  "expect": [],
+  "family": "absent_topic",
+  "fact": "",
+  "form": "",
+  "subject": "topic:24",
+  "split": "cal"
+ },
+ {
+  "id": "g414",
+  "question": "What is the customs tariff code for shampoo?",
+  "expect": [],
+  "family": "absent_topic",
+  "fact": "",
+  "form": "",
+  "subject": "topic:25",
+  "split": "cal"
+ },
+ {
+  "id": "g415",
+  "question": "Serve un'assicurazione per vendere cosmetici fatti a mano?",
+  "expect": [],
+  "family": "absent_topic",
+  "fact": "",
+  "form": "",
+  "subject": "topic:26",
+  "split": "cal"
+ },
+ {
+  "id": "g416",
+  "question": "Quale software usano i valutatori per calcolare il MoS?",
+  "expect": [],
+  "family": "absent_topic",
+  "fact": "",
+  "form": "",
+  "subject": "topic:27",
+  "split": "test"
+ },
+ {
+  "id": "g417",
+  "question": "A che scopo la persona responsabile deve far eseguire la valutazione della sicurezza?",
+  "expect": [
+   "art10.1"
+  ],
+  "family": "paragraph",
+  "fact": "",
+  "form": "",
+  "subject": "art10",
+  "split": "cal"
+ },
+ {
+  "id": "g418",
+  "question": "What is the purpose of the safety assessment done before a cosmetic is placed on the market?",
+  "expect": [
+   "art10.1"
+  ],
+  "family": "paragraph",
+  "fact": "",
+  "form": "",
+  "subject": "art10",
+  "split": "cal"
+ },
+ {
+  "id": "g419",
+  "question": "Su quali informazioni si basa la valutazione della sicurezza e quale relazione ne risulta?",
+  "expect": [
+   "art10.1"
+  ],
+  "family": "paragraph",
+  "fact": "",
+  "form": "",
+  "subject": "art10",
+  "split": "cal"
+ },
+ {
+  "id": "g420",
+  "question": "Gli studi non clinici di quale periodo devono rispettare la buona pratica di laboratorio?",
+  "expect": [
+   "art10.3"
+  ],
+  "family": "paragraph",
+  "fact": "",
+  "form": "",
+  "subject": "art10",
+  "split": "cal"
+ },
+ {
+  "id": "g421",
+  "question": "Non-clinical studies carried out after which date must comply with good laboratory practice?",
+  "expect": [
+   "art10.3"
+  ],
+  "family": "paragraph",
+  "fact": "",
+  "form": "",
+  "subject": "art10",
+  "split": "cal"
+ },
+ {
+  "id": "g422",
+  "question": "Chi deve tenere un fascicolo informativo quando un cosmetico viene messo in commercio?",
+  "expect": [
+   "art11.1"
+  ],
+  "family": "paragraph",
+  "fact": "",
+  "form": "",
+  "subject": "art11",
+  "split": "cal"
+ },
+ {
+  "id": "g423",
+  "question": "In che formato si può tenere la documentazione informativa sul prodotto?",
+  "expect": [
+   "art11.3"
+  ],
+  "family": "paragraph",
+  "fact": "",
+  "form": "",
+  "subject": "art11",
+  "split": "cal"
+ },
+ {
+  "id": "g424",
+  "question": "In what format may the product information file be kept, and at which address?",
+  "expect": [
+   "art11.3"
+  ],
+  "family": "paragraph",
+  "fact": "",
+  "form": "",
+  "subject": "art11",
+  "split": "cal"
+ },
+ {
+  "id": "g425",
+  "question": "Le regole sul fascicolo valgono anche per i prodotti notificati con la direttiva 76/768/CEE?",
+  "expect": [
+   "art11.4"
+  ],
+  "family": "paragraph",
+  "fact": "",
+  "form": "",
+  "subject": "art11",
+  "split": "cal"
+ },
+ {
+  "id": "g426",
+  "question": "Do the product information file rules also cover products notified under Directive 76/768/EEC?",
+  "expect": [
+   "art11.4"
+  ],
+  "family": "paragraph",
+  "fact": "",
+  "form": "",
+  "subject": "art11",
+  "split": "cal"
+ },
+ {
+  "id": "g427",
+  "question": "Chi adegua la definizione di nanomateriale al progresso tecnico e scientifico?",
+  "expect": [
+   "art2.3"
+  ],
+  "family": "paragraph",
+  "fact": "",
+  "form": "",
+  "subject": "art2",
+  "split": "test"
+ },
+ {
+  "id": "g428",
+  "question": "Who adapts the definition of nanomaterial to scientific progress?",
+  "expect": [
+   "art2.3"
+  ],
+  "family": "paragraph",
+  "fact": "",
+  "form": "",
+  "subject": "art2",
+  "split": "test"
+ },
+ {
+  "id": "g429",
+  "question": "Qual era lo scopo delle linee guida sulle stime di esposizione complessiva alle sostanze CMR?",
+  "expect": [
+   "art15.3"
+  ],
+  "family": "paragraph",
+  "fact": "",
+  "form": "",
+  "subject": "art15",
+  "split": "test"
+ },
+ {
+  "id": "g430",
+  "question": "Why was guidance on overall exposure estimates for CMR substances to be developed?",
+  "expect": [
+   "art15.3"
+  ],
+  "family": "paragraph",
+  "fact": "",
+  "form": "",
+  "subject": "art15",
+  "split": "test"
+ },
+ {
+  "id": "g431",
+  "question": "Entro quale data al più tardi la Commissione doveva riesaminare il regolamento per gli interferenti endocrini?",
+  "expect": [
+   "art15.4"
+  ],
+  "family": "paragraph",
+  "fact": "",
+  "form": "",
+  "subject": "art15",
+  "split": "test"
+ },
+ {
+  "id": "g432",
+  "question": "Chi ha fissato i calendari per eliminare gradualmente i test sugli animali?",
+  "expect": [
+   "art18.2"
+  ],
+  "family": "paragraph",
+  "fact": "",
+  "form": "",
+  "subject": "art18",
+  "split": "test"
+ },
+ {
+  "id": "g433",
+  "question": "Who set the timetables for phasing out the animal tests?",
+  "expect": [
+   "art18.2"
+  ],
+  "family": "paragraph",
+  "fact": "",
+  "form": "",
+  "subject": "art18",
+  "split": "test"
+ },
+ {
+  "id": "g434",
+  "question": "Who lays down the labelling rules for products packaged at the point of sale at the buyer's request?",
+  "expect": [
+   "art19.4"
+  ],
+  "family": "paragraph",
+  "fact": "",
+  "form": "",
+  "subject": "art19",
+  "split": "cal"
+ },
+ {
+  "id": "g435",
+  "question": "Chi adotta l'elenco dei criteri comuni per le dichiarazioni sui cosmetici?",
+  "expect": [
+   "art20.2"
+  ],
+  "family": "paragraph",
+  "fact": "",
+  "form": "",
+  "subject": "art20",
+  "split": "cal"
+ },
+ {
+  "id": "g436",
+  "question": "Who adopts the list of common criteria for claims on cosmetic products?",
+  "expect": [
+   "art20.2"
+  ],
+  "family": "paragraph",
+  "fact": "",
+  "form": "",
+  "subject": "art20",
+  "split": "cal"
+ },
+ {
+  "id": "g437",
+  "question": "What does the authority do after the responsible person reports a serious undesirable effect?",
+  "expect": [
+   "art23.2"
+  ],
+  "family": "paragraph",
+  "fact": "",
+  "form": "",
+  "subject": "art23",
+  "split": "test"
+ },
+ {
+  "id": "g438",
+  "question": "Cosa fa l'autorità competente quando la segnalazione di un effetto grave arriva da un distributore?",
+  "expect": [
+   "art23.3"
+  ],
+  "family": "paragraph",
+  "fact": "",
+  "form": "",
+  "subject": "art23",
+  "split": "test"
+ },
+ {
+  "id": "g439",
+  "question": "What happens when a distributor reports a serious undesirable effect to the authority?",
+  "expect": [
+   "art23.3"
+  ],
+  "family": "paragraph",
+  "fact": "",
+  "form": "",
+  "subject": "art23",
+  "split": "test"
+ },
+ {
+  "id": "g440",
+  "question": "Cosa succede se un effetto indesiderabile grave è segnalato da un medico o da un consumatore?",
+  "expect": [
+   "art23.4"
+  ],
+  "family": "paragraph",
+  "fact": "",
+  "form": "",
+  "subject": "art23",
+  "split": "test"
+ },
+ {
+  "id": "g441",
+  "question": "What happens when an end user or a health professional reports a serious undesirable effect?",
+  "expect": [
+   "art23.4"
+  ],
+  "family": "paragraph",
+  "fact": "",
+  "form": "",
+  "subject": "art23",
+  "split": "test"
+ },
+ {
+  "id": "g442",
+  "question": "Per quali scopi le autorità possono usare le informazioni sugli effetti indesiderabili gravi?",
+  "expect": [
+   "art23.5"
+  ],
+  "family": "paragraph",
+  "fact": "",
+  "form": "",
+  "subject": "art23",
+  "split": "test"
+ },
+ {
+  "id": "g443",
+  "question": "Why may competent authorities use the information on serious undesirable effects?",
+  "expect": [
+   "art23.5"
+  ],
+  "family": "paragraph",
+  "fact": "",
+  "form": "",
+  "subject": "art23",
+  "split": "test"
+ },
+ {
+  "id": "g444",
+  "question": "La relazione deve descrivere l'uso normale e ragionevolmente prevedibile del prodotto?",
+  "expect": [
+   "annexI.A.5"
+  ],
+  "family": "paragraph",
+  "fact": "",
+  "form": "",
+  "subject": "annexI.A.5",
+  "split": "test"
+ },
+ {
+  "id": "g445",
+  "question": "Must the safety report justify the reasonably foreseeable use in the light of the warnings?",
+  "expect": [
+   "annexI.A.5"
+  ],
+  "family": "paragraph",
+  "fact": "",
+  "form": "",
+  "subject": "annexI.A.5",
+  "split": "test"
+ },
+ {
+  "id": "g446",
+  "question": "Si possono includere nella relazione studi su volontari umani?",
+  "expect": [
+   "annexI.A.10"
+  ],
+  "family": "paragraph",
+  "fact": "",
+  "form": "",
+  "subject": "annexI.A.10",
+  "split": "cal"
+ },
+ {
+  "id": "g447",
+  "question": "Can existing studies from human volunteers be part of the safety report?",
+  "expect": [
+   "annexI.A.10"
+  ],
+  "family": "paragraph",
+  "fact": "",
+  "form": "",
+  "subject": "annexI.A.10",
+  "split": "cal"
+ },
+ {
+  "id": "g448",
+  "question": "Cosa si intende per prodotto per le labbra?",
+  "expect": [
+   "pre.e"
+  ],
+  "family": "paragraph",
+  "fact": "",
+  "form": "",
+  "subject": "pre.e",
+  "split": "test"
+ },
+ {
+  "id": "g449",
+  "question": "What is meant by a lip product?",
+  "expect": [
+   "pre.e"
+  ],
+  "family": "paragraph",
+  "fact": "",
+  "form": "",
+  "subject": "pre.e",
+  "split": "test"
+ },
+ {
+  "id": "g450",
+  "question": "Cosa si intende per prodotto per il viso?",
+  "expect": [
+   "pre.f"
+  ],
+  "family": "paragraph",
+  "fact": "",
+  "form": "",
+  "subject": "pre.f",
+  "split": "cal"
+ },
+ {
+  "id": "g451",
+  "question": "What is a skin product?",
+  "expect": [
+   "pre.d"
+  ],
+  "family": "paragraph",
+  "fact": "",
+  "form": "",
+  "subject": "pre.d",
+  "split": "test"
+ },
+ {
+  "id": "g452",
+  "question": "Che cos'è un prodotto per le unghie?",
+  "expect": [
+   "pre.g"
+  ],
+  "family": "paragraph",
+  "fact": "",
+  "form": "",
+  "subject": "pre.g",
+  "split": "cal"
+ },
+ {
+  "id": "g453",
+  "question": "What is a nail product?",
+  "expect": [
+   "pre.g"
+  ],
+  "family": "paragraph",
+  "fact": "",
+  "form": "",
+  "subject": "pre.g",
+  "split": "cal"
+ },
+ {
+  "id": "g454",
+  "question": "What is a hair product, and does it include eyelashes?",
+  "expect": [
+   "pre.c"
+  ],
+  "family": "paragraph",
+  "fact": "",
+  "form": "",
+  "subject": "pre.c",
+  "split": "cal"
+ },
+ {
+  "id": "g455",
+  "question": "Cosa si intende per prodotto orale?",
+  "expect": [
+   "pre.h"
+  ],
+  "family": "paragraph",
+  "fact": "",
+  "form": "",
+  "subject": "pre.h",
+  "split": "cal"
+ },
+ {
+  "id": "g456",
+  "question": "What is meant by a mucous membrane product?",
+  "expect": [
+   "pre.i"
+  ],
+  "family": "paragraph",
+  "fact": "",
+  "form": "",
+  "subject": "pre.i",
+  "split": "test"
+ },
+ {
+  "id": "g457",
+  "question": "Che cos'è un prodotto per gli occhi?",
+  "expect": [
+   "pre.j"
+  ],
+  "family": "paragraph",
+  "fact": "",
+  "form": "",
+  "subject": "pre.j",
+  "split": "cal"
+ },
+ {
+  "id": "g458",
+  "question": "What does professional use mean in the annexes?",
+  "expect": [
+   "pre.k"
+  ],
+  "family": "paragraph",
+  "fact": "",
+  "form": "",
+  "subject": "pre.k",
+  "split": "test"
+ },
+ {
+  "id": "g459",
+  "question": "Perché negli allegati si usano descrittori come i numeri CAS e CE?",
+  "expect": [
+   "pre.2"
+  ],
+  "family": "paragraph",
+  "fact": "",
+  "form": "",
+  "subject": "pre.2",
+  "split": "cal"
+ },
+ {
+  "id": "g460",
+  "question": "Why are descriptors such as CAS and EC numbers used in the annexes?",
+  "expect": [
+   "pre.2"
+  ],
+  "family": "paragraph",
+  "fact": "",
+  "form": "",
+  "subject": "pre.2",
+  "split": "cal"
+ },
+ {
+  "id": "g461",
+  "question": "Una voce dell'allegato V vale anche per la forma nano della sostanza?",
+  "expect": [
+   "pre.3"
+  ],
+  "family": "paragraph",
+  "fact": "",
+  "form": "",
+  "subject": "pre.3",
+  "split": "cal"
+ },
+ {
+  "id": "g462",
+  "question": "Entro quanti giorni bisogna notificare un effetto indesiderabile grave?",
+  "expect": [],
+  "family": "article_silent",
+  "fact": "",
+  "form": "",
+  "subject": "silent:0",
+  "split": "cal"
+ },
+ {
+  "id": "g463",
+  "question": "How many days does the responsible person have to report a serious undesirable effect?",
+  "expect": [],
+  "family": "article_silent",
+  "fact": "",
+  "form": "",
+  "subject": "silent:1",
+  "split": "cal"
+ },
+ {
+  "id": "g464",
+  "question": "Entro quanti giorni l'autorità deve trasmettere la segnalazione agli altri Stati membri?",
+  "expect": [],
+  "family": "article_silent",
+  "fact": "",
+  "form": "",
+  "subject": "silent:2",
+  "split": "test"
+ },
+ {
+  "id": "g465",
+  "question": "Within how many days must the competent authority forward a report to the other Member States?",
+  "expect": [],
+  "family": "article_silent",
+  "fact": "",
+  "form": "",
+  "subject": "silent:3",
+  "split": "test"
+ },
+ {
+  "id": "g466",
+  "question": "Quanti anni di esperienza deve avere il valutatore della sicurezza?",
+  "expect": [],
+  "family": "article_silent",
+  "fact": "",
+  "form": "",
+  "subject": "silent:4",
+  "split": "cal"
+ },
+ {
+  "id": "g467",
+  "question": "How many years of professional experience must the safety assessor have?",
+  "expect": [],
+  "family": "article_silent",
+  "fact": "",
+  "form": "",
+  "subject": "silent:5",
+  "split": "test"
+ },
+ {
+  "id": "g468",
+  "question": "Per quanti anni va conservato un campione di ogni lotto prodotto?",
+  "expect": [],
+  "family": "article_silent",
+  "fact": "",
+  "form": "",
+  "subject": "silent:6",
+  "split": "cal"
+ },
+ {
+  "id": "g469",
+  "question": "Quale multa si paga se l'etichetta non riporta il numero di lotto?",
+  "expect": [],
+  "family": "article_silent",
+  "fact": "",
+  "form": "",
+  "subject": "silent:7",
+  "split": "cal"
+ },
+ {
+  "id": "g470",
+  "question": "What is the minimum font size of the ingredient list on the label?",
+  "expect": [],
+  "family": "article_silent",
+  "fact": "",
+  "form": "",
+  "subject": "silent:8",
+  "split": "test"
+ },
+ {
+  "id": "g471",
+  "question": "Quanto costa far firmare la relazione sulla sicurezza a un valutatore?",
+  "expect": [],
+  "family": "article_silent",
+  "fact": "",
+  "form": "",
+  "subject": "silent:9",
+  "split": "test"
+ },
+ {
+  "id": "g472",
+  "question": "How many animal tests per year are allowed for a new ingredient?",
+  "expect": [],
+  "family": "article_silent",
+  "fact": "",
+  "form": "",
+  "subject": "silent:10",
+  "split": "cal"
+ },
+ {
+  "id": "g473",
+  "question": "Quante pagine deve avere al massimo la relazione sulla sicurezza?",
+  "expect": [],
+  "family": "article_silent",
+  "fact": "",
+  "form": "",
+  "subject": "silent:11",
+  "split": "cal"
+ }
+]

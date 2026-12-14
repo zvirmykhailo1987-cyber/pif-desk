@@ -1,0 +1,55 @@
+{# Shared pieces of the design system (docs/DESIGN.md). #}
+{% macro icon(name, cls='') -%}
+<svg class="i {{ cls }}" aria-hidden="true" focusable="false"><use href="/static/icons.svg#{{ name }}"></use></svg>
+{%- endmacro %}
+
+{% macro status(s, big=false) -%}
+{%- set ic = {'non_conforme': 'x', 'da_verificare': 'ask', 'nessun_problema_rilevato': 'check'}[s] -%}
+<span class="status {{ STATUS_CLS[s] }}{{ ' big' if big }}">{{ icon(ic) }}{{ STATUS_IT[s] }}</span>
+{%- endmacro %}
+
+{% macro cls(c) -%}<span class="cls {{ c }}">{{ CLASS_IT[c] }}</span>{%- endmacro %}
+
+{% macro entry_link(key) -%}
+{%- if key -%}<a class="mono" href="/allegati/{{ key.split('/')[0] }}/{{ key.split('/')[1] }}">All. {{ key }}</a>{%- endif -%}
+{%- endmacro %}
+
+{% macro source_link(sid) -%}
+{%- if sid.startswith('dossier:') -%}<span class="src">{{ sid }}</span>
+{%- elif sid.startswith('SCCS/') -%}<a href="/cerca?q={{ sid | urlencode }}">{{ sid }}</a>
+{%- elif '/' in sid and not sid.startswith(('it:', 'en:')) -%}{{ entry_link(sid) }}
+{%- else -%}<a href="/cerca?q={{ sid.split(':')[-1] | urlencode }}">{{ sid }}</a>{%- endif -%}
+{%- endmacro %}
+
+{% macro sentence(x) -%}
+<div class="sentence{% if not x.kept %} dropped{% endif %}">
+  <p class="txt">{{ x.text }}</p>
+  {% if not x.kept %}<p class="why">{{ icon('alert') }} Scartata dal verificatore: {{ x.reason }}</p>{% endif %}
+  {% for c in x.citations %}<div class="cite">{{ source_link(c.source) }}<q>{{ c.quote }}</q></div>{% endfor %}
+</div>
+{%- endmacro %}
+
+{# the empty state is always designed: a sentence and a way forward #}
+{% macro empty(text, ic='search', href='/', action='Torna alla panoramica') -%}
+<div class="empty" data-state="empty">{{ icon(ic) }}<p>{{ text }}</p><p class="more"><a class="btn" href="{{ href }}">{{ action }}</a></p></div>
+{%- endmacro %}
+
+{% macro hbars(c, title='') -%}
+<svg class="chart" viewBox="0 0 {{ c.w }} {{ c.h }}" role="img" aria-label="{{ title }}">
+  {%- for t in c.ticks %}<line class="grid" x1="{{ t.x }}" y1="2" x2="{{ t.x }}" y2="{{ c.base }}"/><text x="{{ t.x }}" y="{{ c.h - 4 }}" text-anchor="middle">{{ t.v }}{{ c.unit }}</text>{% endfor %}
+  <line class="axis" x1="{{ c.x0 }}" y1="2" x2="{{ c.x0 }}" y2="{{ c.base }}"/>
+  {%- for b in c.bars %}
+  <text class="lbl" x="0" y="{{ b.y + 14 }}">{{ b.label }}</text>
+  <rect class="{{ b.cls }}" x="{{ c.x0 }}" y="{{ b.y }}" width="{{ b.w }}" height="18" rx="3"/>
+  <text class="val" x="{{ c.x0 + b.w + 6 }}" y="{{ b.y + 14 }}">{{ b.value }}{{ c.unit }}</text>
+  {%- endfor %}
+</svg>
+{%- endmacro %}
+
+{# the graph as an indented tree (charts.tree): one row per node, labels cut to the row, full text in <title> #}
+{% macro graph_svg(layout, label) -%}
+<svg class="graph" viewBox="0 0 {{ layout.w }} {{ layout.h }}" role="img" aria-label="{{ label }}">
+  {%- for l in layout.lines %}<path class="edge" d="{{ l.d }}"><title>{{ l.rel }}</title></path>{% endfor %}
+  {%- for n in layout.nodes %}<a href="/grafo?nodo={{ n.id | urlencode }}"><g class="node {{ n.kind }}{{ ' center' if n.center }}"><circle cx="{{ n.x }}" cy="{{ n.y }}" r="{{ 7 if n.center else 5 }}"/><text x="{{ n.lx }}" y="{{ n.y + 4 }}">{{ n.text }}</text><title>{{ n.kind }}: {{ n.full }}</title></g></a>{% endfor %}
+</svg>
+{%- endmacro %}

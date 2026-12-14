@@ -1,0 +1,10 @@
+{% extends "base.html" %}
+{% block title %}Errore {{ code }}{% endblock %}
+{% block content %}
+<div class="empty" data-state="error">
+  {{ m.icon('alert') }}
+  <h1>{{ code }}</h1>
+  <p>{{ message }}</p>
+  <p class="more"><a class="btn" href="/">Torna alla panoramica</a></p>
+</div>
+{% endblock %}

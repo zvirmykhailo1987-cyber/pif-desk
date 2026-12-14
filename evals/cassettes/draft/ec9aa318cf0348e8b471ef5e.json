@@ -1,0 +1,46 @@
+{
+ "purpose": "draft",
+ "prompt_version": "draft-v1",
+ "cache_id": "P-008:2026-11-01:A4",
+ "answer": {
+  "sentences": [
+   {
+    "text": "L'allegato I, parte A, richiede per questa sezione: «Impurezze, tracce, informazioni sul materiale d'imballaggio La purezza delle sostanze e delle miscele.».",
+    "citations": [
+     {
+      "source": "it:annexI.A.4",
+      "quote": "Impurezze, tracce, informazioni sul materiale d'imballaggio La purezza delle sostanze e delle miscele."
+     }
+    ]
+   },
+   {
+    "text": "Il prodotto è stabile per 24 mesi a temperatura ambiente.",
+    "citations": []
+   },
+   {
+    "text": "La voce dell'allegato non pone limiti.",
+    "citations": [
+     {
+      "source": "IV/999",
+      "quote": "nessun limite di concentrazione previsto"
+     }
+    ]
+   }
+  ],
+  "silent": false,
+  "_eval_truth": [
+   "good",
+   "no_citation",
+   "source_not_retrieved"
+  ]
+ },
+ "usage": {
+  "input_tokens": 878,
+  "output_tokens": 167,
+  "ms": 0,
+  "cost_usd": 0.0,
+  "cached": false,
+  "provider": "fake",
+  "model": "fake-draft-v1"
+ }
+}

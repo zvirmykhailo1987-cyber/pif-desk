@@ -1,0 +1,27 @@
+{% extends "base.html" %}
+{% block title %}Allegato {{ cur.annex }}/{{ cur.ref }}{% endblock %}
+{% block content %}
+<div class="head"><div><p class="eyebrow">Allegato {{ cur.annex }} · voce {{ cur.ref }}{% if cur.valid_to %} · non più in vigore dal {{ cur.valid_to }}{% endif %}</p><h1>{{ cur.name }}</h1>
+  <p class="lead">{{ cur.data.chemical_name }}{% if cur.data.cas %} · CAS {{ cur.data.cas | join(', ') }}{% endif %}{% if cur.data.ec %} · CE {{ cur.data.ec | join(', ') }}{% endif %}</p></div>
+  <div class="head-actions"><a class="btn" href="/grafo?nodo={{ ('entry:' ~ cur.annex ~ '/' ~ cur.ref) | urlencode }}">{{ m.icon('route') }}Nel grafo</a></div></div>
+<div class="split">
+  <div class="stack">
+    {% for c in cur.conditions %}
+    <div class="card">
+      <h3>{% if c.label %}Condizione ({{ c.label }}){% else %}Condizioni{% endif %}</h3>
+      <dl class="facts">
+        <dt>Tipo di prodotto</dt><dd>{{ c.product_type_it or c.product_type or 'tutti i prodotti' }}{% if c.product_type_it and c.product_type %}<br><span class="faint small">EN: {{ c.product_type }}</span>{% endif %}</dd>
+        <dt>Concentrazione massima</dt><dd>{{ c.max_text or '—' }}</dd>
+        <dt>Altre condizioni</dt><dd>{{ c.other_it or c.other or '—' }}</dd>
+        <dt>Avvertenze in etichetta</dt><dd>{{ c.warning_it or c.warning or '—' }}{% if not c.warning_it and c.warning %}<br><span class="faint small">testo italiano non allineato: si usa l'inglese</span>{% endif %}</dd>
+      </dl>
+    </div>
+    {% else %}<div class="card"><p class="muted">{% if cur.annex == 'II' %}Sostanza vietata nei prodotti cosmetici.{% else %}Nessuna condizione.{% endif %}</p></div>{% endfor %}
+  </div>
+  <aside class="stack">
+    <div class="card"><h3>Versioni</h3><ul class="timeline">{% for h in hist %}<li class="{{ 'closed' if h.valid_to }}"><strong>dal {{ h.valid_from }}{% if h.valid_to %} al {{ h.valid_to }}{% endif %}</strong><p class="small muted">▼{{ h.marker }} {{ h.act_title or h.act_celex }}{% if h.cmr %} · CMR{% endif %}</p></li>{% endfor %}</ul>
+      <p class="small faint">«dal» è la data della prima versione consolidata caricata che contiene questo testo; la data di applicazione dell'atto può essere diversa.</p></div>
+    <div class="card"><h3>Ingredienti</h3><ul class="list small">{% for i in ings %}<li><a href="/ingredienti/{{ i.id }}">{{ i.name }}</a></li>{% else %}<li class="muted">nessuno</li>{% endfor %}</ul></div>
+  </aside>
+</div>
+{% endblock %}

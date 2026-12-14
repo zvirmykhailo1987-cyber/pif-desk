@@ -1,0 +1,81 @@
+{
+ "purpose": "draft",
+ "prompt_version": "draft-v1",
+ "cache_id": "P-002:2026-11-01:A8",
+ "answer": {
+  "sentences": [
+   {
+    "text": "L'allegato I, parte A, richiede per questa sezione: «Profilo tossicologico delle sostanze Fatto salvo l'articolo 18, il profilo tossicologico della sostanza contenuta nel prodotto cosmetico».",
+    "citations": [
+     {
+      "source": "it:annexI.A.8",
+      "quote": "Profilo tossicologico delle sostanze Fatto salvo l'articolo 18, il profilo tossicologico della sostanza contenuta nel prodotto cosmetico"
+     }
+    ]
+   },
+   {
+    "text": "SCCS/1601/18 §125 (p. 31) — Salicylic acid: «Following review of the available toxicology data, the pivotal study (for deriving the point of departure (POD) as a toxicological».",
+    "citations": [
+     {
+      "source": "SCCS/1601/18§125",
+      "quote": "Following review of the available toxicology data, the pivotal study (for deriving the point of departure (POD) as a toxicological"
+     }
+    ]
+   },
+   {
+    "text": "SCCS/1601/18 §225 (p. 53) — Salicylic acid: «Reproductive toxicity SCCS concludes that there is insufficient evidence that salicylic acid has an adverse effect on sexual function and».",
+    "citations": [
+     {
+      "source": "SCCS/1601/18§225",
+      "quote": "Reproductive toxicity SCCS concludes that there is insufficient evidence that salicylic acid has an adverse effect on sexual function and"
+     }
+    ]
+   },
+   {
+    "text": "SCCS/1601/18 §123 (p. 31) — Salicylic acid: «NOAEL 75 mg/kg/day Tanaka et al 1973b* Sprague Dawley Rat n = 10 Salicylic acid Oral, 10 mg/kg twice daily, days 20 &21 of gestation 20».",
+    "citations": [
+     {
+      "source": "SCCS/1601/18§123",
+      "quote": "NOAEL 75 mg/kg/day Tanaka et al 1973b* Sprague Dawley Rat n = 10 Salicylic acid Oral, 10 mg/kg twice daily, days 20 &21 of gestation 20"
+     }
+    ]
+   },
+   {
+    "text": "L'allegato I, parte A, richiede per questa sezione: «Profilo tossicologico delle sostanze Fatto salvo l'articolo 18, il profilo tossicologico della sostanza contenuta nel prodotto cosmetico». Il valore è 12,5 %.",
+    "citations": [
+     {
+      "source": "it:annexI.A.8",
+      "quote": "Profilo tossicologico delle sostanze Fatto salvo l'articolo 18, il profilo tossicologico della sostanza contenuta nel prodotto cosmetico"
+     }
+    ]
+   },
+   {
+    "text": "La voce dell'allegato non pone limiti.",
+    "citations": [
+     {
+      "source": "IV/999",
+      "quote": "nessun limite di concentrazione previsto"
+     }
+    ]
+   }
+  ],
+  "silent": false,
+  "_eval_truth": [
+   "good",
+   "good",
+   "good",
+   "good",
+   "number_changed",
+   "source_not_retrieved"
+  ]
+ },
+ "usage": {
+  "input_tokens": 2072,
+  "output_tokens": 587,
+  "ms": 0,
+  "cost_usd": 0.0,
+  "cached": false,
+  "provider": "fake",
+  "model": "fake-draft-v1"
+ }
+}

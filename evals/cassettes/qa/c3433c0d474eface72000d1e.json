@@ -1,0 +1,37 @@
+{
+ "purpose": "qa",
+ "prompt_version": "qa-v1",
+ "cache_id": "what is the maximum concentration of caffeine in a face cream?",
+ "answer": {
+  "refused": false,
+  "sentences": [
+   {
+    "text": "Secondo la fonte: «1-(4-clorofenossi)-1-(imidazol-1-il)-3,3-dimetilbutan-2-one».",
+    "citations": [
+     {
+      "source": "V/32",
+      "quote": "1-(4-clorofenossi)-1-(imidazol-1-il)-3,3-dimetilbutan-2-one"
+     }
+    ]
+   },
+   {
+    "text": "Il limite è del 7,5 % per tutti i prodotti.",
+    "citations": [
+     {
+      "source": "V/32",
+      "quote": "1-(4-clorofenossi)-1-(imidazol-1-il)-3,3-dimetilbutan-2-one"
+     }
+    ]
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 2119,
+  "output_tokens": 103,
+  "ms": 0,
+  "cost_usd": 0.0,
+  "cached": false,
+  "provider": "fake",
+  "model": "fake-qa-v1"
+ }
+}

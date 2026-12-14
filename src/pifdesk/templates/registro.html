@@ -1,0 +1,13 @@
+{% extends "base.html" %}
+{% block title %}Registro{% endblock %}
+{% block content %}
+<div class="head"><div><p class="eyebrow">Solo aggiunte · catena di hash SHA-256</p><h1>Registro delle decisioni</h1>
+  <p class="lead">Ogni azione di una persona o del sistema in questa sessione. Ogni riga contiene l'hash della precedente: una riga modificata o tolta rompe la catena da lì in poi. Il database rifiuta modifiche e cancellazioni.</p></div>
+  <div>{% if chain.ok %}<span class="status ok big">{{ m.icon('lock') }}Catena integra · {{ chain.rows }} righe</span>{% else %}<span class="status stop big">{{ m.icon('alert') }}Catena interrotta alla riga {{ chain.broken_at }}</span>{% endif %}</div></div>
+{% if rows %}
+<div class="table-wrap"><table><thead><tr><th class="n">#</th><th>Quando (UTC)</th><th>Chi</th><th>Azione</th><th>Dettagli</th><th>Hash</th></tr></thead><tbody>
+{% for r in rows %}<tr><td class="n">{{ r.id }}</td><td class="num small">{{ r.at }}</td><td>{{ r.actor }}</td><td class="mono small">{{ r.action }}</td>
+  <td class="small"><span class="t">{{ r.payload | tojson }}</span></td><td class="chain">{{ r.hash[:12] }}…</td></tr>{% endfor %}
+</tbody></table></div>
+{% else %}{{ m.empty("Nessuna azione registrata.", 'tasks') }}{% endif %}
+{% endblock %}

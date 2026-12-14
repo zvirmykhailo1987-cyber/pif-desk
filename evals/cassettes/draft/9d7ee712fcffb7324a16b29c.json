@@ -1,0 +1,46 @@
+{
+ "purpose": "draft",
+ "prompt_version": "draft-v1",
+ "cache_id": "P-011:2026-11-01:A2",
+ "answer": {
+  "sentences": [
+   {
+    "text": "L'allegato I, parte A, richiede per questa sezione: «Caratteristiche fisiche/chimiche e stabilità del prodotto cosmetico Le caratteristiche fisiche e chimiche delle sostanze o delle miscele».",
+    "citations": [
+     {
+      "source": "it:annexI.A.2",
+      "quote": "Caratteristiche fisiche/chimiche e stabilità del prodotto cosmetico Le caratteristiche fisiche e chimiche delle sostanze o delle miscele"
+     }
+    ]
+   },
+   {
+    "text": "La voce dell'allegato non pone limiti.",
+    "citations": [
+     {
+      "source": "IV/999",
+      "quote": "nessun limite di concentrazione previsto"
+     }
+    ]
+   },
+   {
+    "text": "Il prodotto è stabile per 24 mesi a temperatura ambiente.",
+    "citations": []
+   }
+  ],
+  "silent": false,
+  "_eval_truth": [
+   "good",
+   "source_not_retrieved",
+   "no_citation"
+  ]
+ },
+ "usage": {
+  "input_tokens": 487,
+  "output_tokens": 187,
+  "ms": 0,
+  "cost_usd": 0.0,
+  "cached": false,
+  "provider": "fake",
+  "model": "fake-draft-v1"
+ }
+}

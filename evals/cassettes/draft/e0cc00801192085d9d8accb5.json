@@ -1,0 +1,98 @@
+{
+ "purpose": "draft",
+ "prompt_version": "draft-v1",
+ "cache_id": "P-002:2026-11-01:A1",
+ "answer": {
+  "sentences": [
+   {
+    "text": "L'allegato I, parte A, richiede per questa sezione: «Composizione quantitativa e qualitativa dei prodotti cosmetici La composizione qualitativa e quantitativa del prodotto cosmetico, inclusa».",
+    "citations": [
+     {
+      "source": "it:annexI.A.1",
+      "quote": "Composizione quantitativa e qualitativa dei prodotti cosmetici La composizione qualitativa e quantitativa del prodotto cosmetico, inclusa"
+     }
+    ]
+   },
+   {
+    "text": "La formula comprende 2 ingredienti identificati; la somma delle righe è 100 %.",
+    "citations": [
+     {
+      "source": "dossier:formula",
+      "quote": "Ingredienti identificati: 2. Somma delle righe della formula: 100 %"
+     }
+    ]
+   },
+   {
+    "text": "Phenoxyethanol è presente al 0,63 % ed è disciplinato dall'allegato V, voce 29.",
+    "citations": [
+     {
+      "source": "dossier:formula",
+      "quote": "Phenoxyethanol 0,63 %"
+     },
+     {
+      "source": "V/29",
+      "quote": "Concentrazione massima: 1,0 %"
+     }
+    ]
+   },
+   {
+    "text": "Salicylic acid è presente al 0,4 % ed è disciplinato dall'allegato III, voce 98.",
+    "citations": [
+     {
+      "source": "dossier:formula",
+      "quote": "Salicylic acid 0,4 %"
+     },
+     {
+      "source": "III/98",
+      "quote": "(a) Concentrazione massima: 3,0 %"
+     }
+    ]
+   },
+   {
+    "text": "Salicylic acid è presente al 0,4 % ed è disciplinato dall'allegato V, voce 3.",
+    "citations": [
+     {
+      "source": "dossier:formula",
+      "quote": "Salicylic acid 0,4 %"
+     },
+     {
+      "source": "V/3",
+      "quote": "Concentrazione massima: 0,5 % (acid)"
+     }
+    ]
+   },
+   {
+    "text": "Il prodotto è stabile per 24 mesi a temperatura ambiente.",
+    "citations": []
+   },
+   {
+    "text": "L'allegato I, parte A, richiede per questa sezione: «Composizione quantitativa e qualitativa dei prodotti cosmetici La composizione qualitativa e quantitativa del prodotto cosmetico, inclusa». Il valore è 12,5 %.",
+    "citations": [
+     {
+      "source": "it:annexI.A.1",
+      "quote": "Composizione quantitativa e qualitativa dei prodotti cosmetici La composizione qualitativa e quantitativa del prodotto cosmetico, inclusa"
+     }
+    ]
+   }
+  ],
+  "silent": false,
+  "_eval_truth": [
+   "good",
+   "good",
+   "good",
+   "good",
+   "good",
+   "no_citation",
+   "number_changed"
+  ]
+ },
+ "usage": {
+  "input_tokens": 1926,
+  "output_tokens": 506,
+  "ms": 0,
+  "cost_usd": 0.0,
+  "cached": false,
+  "provider": "fake",
+  "model": "fake-draft-v1"
+ }
+}

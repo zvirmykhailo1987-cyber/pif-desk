@@ -1,0 +1,37 @@
+{
+ "purpose": "qa",
+ "prompt_version": "qa-v1",
+ "cache_id": "quali requisiti chiede lo standard cosmos per la certificazione biologica?",
+ "answer": {
+  "refused": false,
+  "sentences": [
+   {
+    "text": "Secondo la fonte: «Approach B: Probabilistic approach: Estimated 95th percentile and standard error of the systemic exposure dose (SED) of salicylic acid from».",
+    "citations": [
+     {
+      "source": "SCCS/1601/18§202",
+      "quote": "Approach B: Probabilistic approach: Estimated 95th percentile and standard error of the systemic exposure dose (SED) of salicylic acid from"
+     }
+    ]
+   },
+   {
+    "text": "Il limite è del 7,5 % per tutti i prodotti.",
+    "citations": [
+     {
+      "source": "SCCS/1601/18§202",
+      "quote": "Approach B: Probabilistic approach: Estimated 95th percentile and standard error of the systemic exposure dose (SED) of salicylic acid from"
+     }
+    ]
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 1570,
+  "output_tokens": 171,
+  "ms": 0,
+  "cost_usd": 0.0,
+  "cached": false,
+  "provider": "fake",
+  "model": "fake-qa-v1"
+ }
+}

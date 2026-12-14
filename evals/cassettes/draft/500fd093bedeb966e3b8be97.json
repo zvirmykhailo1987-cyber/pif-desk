@@ -1,0 +1,51 @@
+{
+ "purpose": "draft",
+ "prompt_version": "draft-v1",
+ "cache_id": "P-002:2026-11-01:A4",
+ "answer": {
+  "sentences": [
+   {
+    "text": "L'allegato I, parte A, richiede per questa sezione: «Impurezze, tracce, informazioni sul materiale d'imballaggio La purezza delle sostanze e delle miscele.».",
+    "citations": [
+     {
+      "source": "it:annexI.A.4",
+      "quote": "Impurezze, tracce, informazioni sul materiale d'imballaggio La purezza delle sostanze e delle miscele."
+     }
+    ]
+   },
+   {
+    "text": "L'allegato I, parte A, richiede per questa sezione: «Impurezze, tracce, informazioni sul materiale d'imballaggio La purezza delle sostanze e delle miscele.». Il valore è 12,5 %.",
+    "citations": [
+     {
+      "source": "it:annexI.A.4",
+      "quote": "Impurezze, tracce, informazioni sul materiale d'imballaggio La purezza delle sostanze e delle miscele."
+     }
+    ]
+   },
+   {
+    "text": "Il fascicolo conferma la conformità dell'ingrediente.",
+    "citations": [
+     {
+      "source": "it:annexI.A.4",
+      "quote": "la sostanza è sicura in ogni concentrazione d'uso"
+     }
+    ]
+   }
+  ],
+  "silent": false,
+  "_eval_truth": [
+   "good",
+   "number_changed",
+   "quote_invented"
+  ]
+ },
+ "usage": {
+  "input_tokens": 1904,
+  "output_tokens": 245,
+  "ms": 0,
+  "cost_usd": 0.0,
+  "cached": false,
+  "provider": "fake",
+  "model": "fake-draft-v1"
+ }
+}

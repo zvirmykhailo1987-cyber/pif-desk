@@ -1,0 +1,295 @@
+{
+ "what": "dev eval before the round-4 changes (round-3 code), scored with `python -m pifdesk.evals --folder` on the same dev data: the 98 dev products (60 generated + the hand-written EXTRAS, round-4 cases included), the 111 generated names, the 48 hand-written questions (evals/dev/qa.json) and the 416 generated questions (evals/dev/qa-generated.json) split in calibration and test halves. Rules only, no model.",
+ "checks_micro": {
+  "rules": {
+   "tp": 68,
+   "fp": 11,
+   "fn": 4,
+   "precision": 0.8608,
+   "precision_ci": [
+    0.7676,
+    0.9204
+   ],
+   "recall": 0.9444,
+   "recall_ci": [
+    0.8657,
+    0.9782
+   ]
+  },
+  "naive": {
+   "tp": 20,
+   "fp": 12,
+   "fn": 52,
+   "precision": 0.625,
+   "precision_ci": [
+    0.4525,
+    0.7707
+   ],
+   "recall": 0.2778,
+   "recall_ci": [
+    0.1876,
+    0.3905
+   ]
+  }
+ },
+ "checks_disagreements": [
+  {
+   "product": "P-088",
+   "cls": "missing_warning",
+   "extra": [
+    "ammonia"
+   ],
+   "missed": []
+  },
+  {
+   "product": "P-088",
+   "cls": "unknown",
+   "extra": [
+    "ammonia"
+   ],
+   "missed": []
+  },
+  {
+   "product": "P-089",
+   "cls": "unknown",
+   "extra": [
+    "ammonia"
+   ],
+   "missed": []
+  },
+  {
+   "product": "P-090",
+   "cls": "missing_warning",
+   "extra": [
+    "ammonia"
+   ],
+   "missed": []
+  },
+  {
+   "product": "P-090",
+   "cls": "unknown",
+   "extra": [
+    "ammonia"
+   ],
+   "missed": []
+  },
+  {
+   "product": "P-091",
+   "cls": "over_limit",
+   "extra": [],
+   "missed": [
+    "ammonia"
+   ]
+  },
+  {
+   "product": "P-091",
+   "cls": "missing_warning",
+   "extra": [
+    "ammonia"
+   ],
+   "missed": []
+  },
+  {
+   "product": "P-091",
+   "cls": "unknown",
+   "extra": [
+    "ammonia"
+   ],
+   "missed": []
+  },
+  {
+   "product": "P-092",
+   "cls": "over_limit",
+   "extra": [],
+   "missed": [
+    "ethoxydiglycol"
+   ]
+  },
+  {
+   "product": "P-092",
+   "cls": "unknown",
+   "extra": [
+    "ethoxydiglycol"
+   ],
+   "missed": []
+  },
+  {
+   "product": "P-094",
+   "cls": "condition",
+   "extra": [],
+   "missed": [
+    "ci 15800"
+   ]
+  },
+  {
+   "product": "P-094",
+   "cls": "unknown",
+   "extra": [
+    "ci 15800"
+   ],
+   "missed": []
+  },
+  {
+   "product": "P-095",
+   "cls": "unknown",
+   "extra": [
+    "ci 15800"
+   ],
+   "missed": []
+  },
+  {
+   "product": "P-098",
+   "cls": "condition",
+   "extra": [],
+   "missed": [
+    "ci 15510"
+   ]
+  },
+  {
+   "product": "P-098",
+   "cls": "unknown",
+   "extra": [
+    "ci 15510"
+   ],
+   "missed": []
+  }
+ ],
+ "resolution": {
+  "items": 111,
+  "with_truth": 75,
+  "auto": 54,
+  "auto_right": 54,
+  "auto_wrong": 0,
+  "to_person": 25,
+  "to_person_top_right": 19,
+  "to_person_any_right": 19,
+  "none_right": 30,
+  "none_missed": 2,
+  "auto_precision": 1.0,
+  "auto_recall": 0.72,
+  "recall_after_person": 0.9733,
+  "by_variant": {
+   "annex_alias": {
+    "n": 12,
+    "certain": 12,
+    "auto_right": 12
+   },
+   "bad_cas": {
+    "n": 6,
+    "certain": 6,
+    "auto_right": 6
+   },
+   "cas_only": {
+    "n": 1,
+    "certain": 1,
+    "auto_right": 1
+   },
+   "case": {
+    "n": 14,
+    "certain": 14,
+    "auto_right": 14
+   },
+   "chemical_name": {
+    "n": 2,
+    "certain": 2,
+    "auto_right": 2
+   },
+   "exact": {
+    "n": 4,
+    "certain": 4,
+    "auto_right": 4
+   },
+   "generic": {
+    "n": 6,
+    "none": 6,
+    "none_right": 6
+   },
+   "inci_by_cas": {
+    "n": 2,
+    "doubtful": 2,
+    "person_top_right": 2
+   },
+   "invented": {
+    "n": 8,
+    "none": 8,
+    "none_right": 8
+   },
+   "italian": {
+    "n": 17,
+    "certain": 7,
+    "auto_right": 7,
+    "doubtful": 9,
+    "person_top_right": 9,
+    "none": 1,
+    "none_right": 1
+   },
+   "less_specific": {
+    "n": 4,
+    "doubtful": 4,
+    "person_top_wrong": 4
+   },
+   "name_cas": {
+    "n": 7,
+    "certain": 7,
+    "auto_right": 7
+   },
+   "ordinary": {
+    "n": 17,
+    "none": 15,
+    "none_right": 15,
+    "doubtful": 2,
+    "person_top_wrong": 2
+   },
+   "typo1": {
+    "n": 7,
+    "doubtful": 6,
+    "person_top_right": 6,
+    "certain": 1,
+    "auto_right": 1
+   },
+   "typo2": {
+    "n": 4,
+    "doubtful": 2,
+    "person_top_right": 2,
+    "none": 2,
+    "none_missed": 2
+   }
+  }
+ },
+ "qa_handwritten": {
+  "sentences": 29,
+  "kept": 29,
+  "answered_right_source": 22,
+  "kept_citations": 29,
+  "kept_citations_expected": 22,
+  "answered_other_source": 7,
+  "silent": 18,
+  "refused_right": 18,
+  "refused_wrong": 1,
+  "right_source_rate": 0.7333,
+  "right_source_ci": [
+   0.5555,
+   0.8582
+  ],
+  "refusal_precision": 0.9474,
+  "refusal_recall": 1.0,
+  "groundedness": 1.0,
+  "citation_accuracy": 0.7586
+ },
+ "qa_generated_cal": {
+  "answerable": 174,
+  "silent": 53,
+  "refused_answerable": 45,
+  "refused_silent": 46,
+  "right_source": 106,
+  "right_source_rate": 0.6092
+ },
+ "qa_generated_test": {
+  "answerable": 141,
+  "silent": 48,
+  "refused_answerable": 39,
+  "refused_silent": 40,
+  "right_source": 77,
+  "right_source_rate": 0.5461
+ }
+}

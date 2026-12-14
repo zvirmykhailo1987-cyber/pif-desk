@@ -1,0 +1,95 @@
+{
+ "purpose": "draft",
+ "prompt_version": "draft-v1",
+ "cache_id": "P-005:2026-11-01:A5",
+ "answer": {
+  "sentences": [
+   {
+    "text": "L'allegato I, parte A, richiede per questa sezione: «Uso normale e ragionevolmente prevedibile L'uso normale e ragionevolmente prevedibile del prodotto.».",
+    "citations": [
+     {
+      "source": "it:annexI.A.5",
+      "quote": "Uso normale e ragionevolmente prevedibile L'uso normale e ragionevolmente prevedibile del prodotto."
+     }
+    ]
+   },
+   {
+    "text": "Tipo di prodotto: Smalto gel per unghie, senza risciacquo.",
+    "citations": [
+     {
+      "source": "dossier:product",
+      "quote": "Tipo: Smalto gel per unghie"
+     },
+     {
+      "source": "it:pre.b",
+      "quote": "b) «prodotto da non sciacquare» significa un prodotto cosmetico destinato a restare a contatto prolungato con la cute, le zone pilifere o"
+     }
+    ]
+   },
+   {
+    "text": "L'etichetta riporta: «Solo per uso professionale.».",
+    "citations": [
+     {
+      "source": "dossier:label",
+      "quote": "Solo per uso professionale."
+     }
+    ]
+   },
+   {
+    "text": "L'etichetta riporta: «Può causare una reazione allergica.».",
+    "citations": [
+     {
+      "source": "dossier:label",
+      "quote": "Può causare una reazione allergica."
+     }
+    ]
+   },
+   {
+    "text": "L'etichetta riporta: «Solo per uso professionale.».",
+    "citations": [
+     {
+      "source": "dossier:label",
+      "quote": "Solo per uso professionale."
+     }
+    ]
+   },
+   {
+    "text": "L'allegato I, parte A, richiede per questa sezione: «Uso normale e ragionevolmente prevedibile L'uso normale e ragionevolmente prevedibile del prodotto.». Il valore è 12,5 %.",
+    "citations": [
+     {
+      "source": "it:annexI.A.5",
+      "quote": "Uso normale e ragionevolmente prevedibile L'uso normale e ragionevolmente prevedibile del prodotto."
+     }
+    ]
+   },
+   {
+    "text": "La valutazione dei dati disponibili non evidenzia criticità.",
+    "citations": [
+     {
+      "source": "it:annexI.A.5",
+      "quote": "Uso normale e ragionevolmente prevedibile L'uso normale e ragionevolmente prevedibile del prodotto."
+     }
+    ]
+   }
+  ],
+  "silent": false,
+  "_eval_truth": [
+   "good",
+   "good",
+   "good",
+   "good",
+   "good",
+   "number_changed",
+   "claim_without_number"
+  ]
+ },
+ "usage": {
+  "input_tokens": 880,
+  "output_tokens": 476,
+  "ms": 0,
+  "cost_usd": 0.0,
+  "cached": false,
+  "provider": "fake",
+  "model": "fake-draft-v1"
+ }
+}

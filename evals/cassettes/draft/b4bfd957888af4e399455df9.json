@@ -1,0 +1,46 @@
+{
+ "purpose": "draft",
+ "prompt_version": "draft-v1",
+ "cache_id": "P-004:2026-11-01:A4",
+ "answer": {
+  "sentences": [
+   {
+    "text": "L'allegato I, parte A, richiede per questa sezione: «Impurezze, tracce, informazioni sul materiale d'imballaggio La purezza delle sostanze e delle miscele.».",
+    "citations": [
+     {
+      "source": "it:annexI.A.4",
+      "quote": "Impurezze, tracce, informazioni sul materiale d'imballaggio La purezza delle sostanze e delle miscele."
+     }
+    ]
+   },
+   {
+    "text": "Il prodotto è stabile per 24 mesi a temperatura ambiente.",
+    "citations": []
+   },
+   {
+    "text": "Il fascicolo conferma la conformità dell'ingrediente.",
+    "citations": [
+     {
+      "source": "it:annexI.A.4",
+      "quote": "la sostanza è sicura in ogni concentrazione d'uso"
+     }
+    ]
+   }
+  ],
+  "silent": false,
+  "_eval_truth": [
+   "good",
+   "no_citation",
+   "quote_invented"
+  ]
+ },
+ "usage": {
+  "input_tokens": 386,
+  "output_tokens": 176,
+  "ms": 0,
+  "cost_usd": 0.0,
+  "cached": false,
+  "provider": "fake",
+  "model": "fake-draft-v1"
+ }
+}

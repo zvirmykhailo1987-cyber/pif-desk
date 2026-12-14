@@ -1,0 +1,46 @@
+{
+ "purpose": "draft",
+ "prompt_version": "draft-v1",
+ "cache_id": "P-011:2026-11-01:A3",
+ "answer": {
+  "sentences": [
+   {
+    "text": "L'allegato I, parte A, richiede per questa sezione: «Qualità microbiologica Le specifiche microbiologiche della sostanza o miscela e del prodotto cosmetico.».",
+    "citations": [
+     {
+      "source": "it:annexI.A.3",
+      "quote": "Qualità microbiologica Le specifiche microbiologiche della sostanza o miscela e del prodotto cosmetico."
+     }
+    ]
+   },
+   {
+    "text": "La valutazione dei dati disponibili non evidenzia criticità.",
+    "citations": [
+     {
+      "source": "it:annexI.A.3",
+      "quote": "Qualità microbiologica Le specifiche microbiologiche della sostanza o miscela e del prodotto cosmetico."
+     }
+    ]
+   },
+   {
+    "text": "Il prodotto è stabile per 24 mesi a temperatura ambiente.",
+    "citations": []
+   }
+  ],
+  "silent": false,
+  "_eval_truth": [
+   "good",
+   "claim_without_number",
+   "no_citation"
+  ]
+ },
+ "usage": {
+  "input_tokens": 527,
+  "output_tokens": 196,
+  "ms": 0,
+  "cost_usd": 0.0,
+  "cached": false,
+  "provider": "fake",
+  "model": "fake-draft-v1"
+ }
+}

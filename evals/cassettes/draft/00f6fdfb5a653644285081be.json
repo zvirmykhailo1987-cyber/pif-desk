@@ -1,0 +1,70 @@
+{
+ "purpose": "draft",
+ "prompt_version": "draft-v1",
+ "cache_id": "P-007:2026-11-01:A10",
+ "answer": {
+  "sentences": [
+   {
+    "text": "L'allegato I, parte A, richiede per questa sezione: «Informazioni sul prodotto cosmetico Altre informazioni pertinenti, ad esempio studi disponibili, effettuati su volontari, o i risultati».",
+    "citations": [
+     {
+      "source": "it:annexI.A.10",
+      "quote": "Informazioni sul prodotto cosmetico Altre informazioni pertinenti, ad esempio studi disponibili, effettuati su volontari, o i risultati"
+     }
+    ]
+   },
+   {
+    "text": "Esito dei controlli automatici al 2026-11-01: da verificare.",
+    "citations": [
+     {
+      "source": "dossier:checks",
+      "quote": "Esito dei controlli al 2026-11-01 (02009R1223-20260518): da_verificare"
+     }
+    ]
+   },
+   {
+    "text": "Non determinabile — Phenoxyethanol: L'intervallo del fornitore (0,9–1,5 %) comprende il limite di 1 %: serve il dato esatto.",
+    "citations": [
+     {
+      "source": "dossier:checks",
+      "quote": "L'intervallo del fornitore (0,9–1,5 %) comprende il limite di 1 %: serve il dato esatto."
+     },
+     {
+      "source": "V/29",
+      "quote": "Sostanza: Phenoxyethanol"
+     }
+    ]
+   },
+   {
+    "text": "La valutazione dei dati disponibili non evidenzia criticità.",
+    "citations": [
+     {
+      "source": "it:annexI.A.10",
+      "quote": "Informazioni sul prodotto cosmetico Altre informazioni pertinenti, ad esempio studi disponibili, effettuati su volontari, o i risultati"
+     }
+    ]
+   },
+   {
+    "text": "Il prodotto è stabile per 24 mesi a temperatura ambiente.",
+    "citations": []
+   }
+  ],
+  "silent": false,
+  "_eval_truth": [
+   "good",
+   "good",
+   "good",
+   "claim_without_number",
+   "no_citation"
+  ]
+ },
+ "usage": {
+  "input_tokens": 786,
+  "output_tokens": 360,
+  "ms": 0,
+  "cost_usd": 0.0,
+  "cached": false,
+  "provider": "fake",
+  "model": "fake-draft-v1"
+ }
+}

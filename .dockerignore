@@ -1,0 +1,14 @@
+.venv
+.git
+**/__pycache__
+.env*
+.coverage
+data/raw
+var
+.claude
+.hypothesis
+.mypy_cache
+.pytest_cache
+.ruff_cache
+deploy
+tests

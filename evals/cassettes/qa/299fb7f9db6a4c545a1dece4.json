@@ -1,0 +1,28 @@
+{
+ "purpose": "qa",
+ "prompt_version": "qa-v1",
+ "cache_id": "cosa conclude il parere sccs sul triclosan?",
+ "answer": {
+  "refused": false,
+  "sentences": [
+   {
+    "text": "Secondo la fonte: «5-cloro-2-(2,4-diclorofenossi)fenolo».",
+    "citations": [
+     {
+      "source": "V/25",
+      "quote": "5-cloro-2-(2,4-diclorofenossi)fenolo"
+     }
+    ]
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 1753,
+  "output_tokens": 49,
+  "ms": 0,
+  "cost_usd": 0.0,
+  "cached": false,
+  "provider": "fake",
+  "model": "fake-qa-v1"
+ }
+}

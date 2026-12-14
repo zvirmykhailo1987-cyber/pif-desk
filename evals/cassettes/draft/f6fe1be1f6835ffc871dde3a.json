@@ -1,0 +1,51 @@
+{
+ "purpose": "draft",
+ "prompt_version": "draft-v1",
+ "cache_id": "P-004:2026-11-01:A8",
+ "answer": {
+  "sentences": [
+   {
+    "text": "L'allegato I, parte A, richiede per questa sezione: «Profilo tossicologico delle sostanze Fatto salvo l'articolo 18, il profilo tossicologico della sostanza contenuta nel prodotto cosmetico».",
+    "citations": [
+     {
+      "source": "it:annexI.A.8",
+      "quote": "Profilo tossicologico delle sostanze Fatto salvo l'articolo 18, il profilo tossicologico della sostanza contenuta nel prodotto cosmetico"
+     }
+    ]
+   },
+   {
+    "text": "La voce dell'allegato non pone limiti.",
+    "citations": [
+     {
+      "source": "IV/999",
+      "quote": "nessun limite di concentrazione previsto"
+     }
+    ]
+   },
+   {
+    "text": "Il fascicolo conferma la conformità dell'ingrediente.",
+    "citations": [
+     {
+      "source": "it:annexI.A.8",
+      "quote": "la sostanza è sicura in ogni concentrazione d'uso"
+     }
+    ]
+   }
+  ],
+  "silent": false,
+  "_eval_truth": [
+   "good",
+   "source_not_retrieved",
+   "quote_invented"
+  ]
+ },
+ "usage": {
+  "input_tokens": 553,
+  "output_tokens": 208,
+  "ms": 0,
+  "cost_usd": 0.0,
+  "cached": false,
+  "provider": "fake",
+  "model": "fake-draft-v1"
+ }
+}

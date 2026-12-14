@@ -1,0 +1,84 @@
+{
+ "purpose": "draft",
+ "prompt_version": "draft-v1",
+ "cache_id": "P-009:2026-11-01:A1",
+ "answer": {
+  "sentences": [
+   {
+    "text": "L'allegato I, parte A, richiede per questa sezione: «Composizione quantitativa e qualitativa dei prodotti cosmetici La composizione qualitativa e quantitativa del prodotto cosmetico, inclusa».",
+    "citations": [
+     {
+      "source": "it:annexI.A.1",
+      "quote": "Composizione quantitativa e qualitativa dei prodotti cosmetici La composizione qualitativa e quantitativa del prodotto cosmetico, inclusa"
+     }
+    ]
+   },
+   {
+    "text": "La formula comprende 2 ingredienti identificati; la somma delle righe è 100 %.",
+    "citations": [
+     {
+      "source": "dossier:formula",
+      "quote": "Ingredienti identificati: 2. Somma delle righe della formula: 100 %"
+     }
+    ]
+   },
+   {
+    "text": "Menthol è presente al 0,3 % ed è disciplinato dall'allegato III, voce 338.",
+    "citations": [
+     {
+      "source": "dossier:formula",
+      "quote": "Menthol 0,3 %"
+     },
+     {
+      "source": "III/338",
+      "quote": "Altre condizioni: La presenza di questa sostanza deve essere indicata nell'elenco degli ingredienti di cui all'articolo 19, paragrafo 1"
+     }
+    ]
+   },
+   {
+    "text": "Sodium Fluoride è presente al 0,32 % ed è disciplinato dall'allegato III, voce 31.",
+    "citations": [
+     {
+      "source": "dossier:formula",
+      "quote": "Sodium Fluoride 0,32 %"
+     },
+     {
+      "source": "III/31",
+      "quote": "Concentrazione massima: 0,15 % calculated as F."
+     }
+    ]
+   },
+   {
+    "text": "Il prodotto è stabile per 24 mesi a temperatura ambiente.",
+    "citations": []
+   },
+   {
+    "text": "Il fascicolo conferma la conformità dell'ingrediente.",
+    "citations": [
+     {
+      "source": "it:annexI.A.1",
+      "quote": "la sostanza è sicura in ogni concentrazione d'uso"
+     }
+    ]
+   }
+  ],
+  "silent": false,
+  "_eval_truth": [
+   "good",
+   "good",
+   "good",
+   "good",
+   "no_citation",
+   "quote_invented"
+  ]
+ },
+ "usage": {
+  "input_tokens": 1030,
+  "output_tokens": 408,
+  "ms": 0,
+  "cost_usd": 0.0,
+  "cached": false,
+  "provider": "fake",
+  "model": "fake-draft-v1"
+ }
+}

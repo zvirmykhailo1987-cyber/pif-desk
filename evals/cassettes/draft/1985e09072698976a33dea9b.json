@@ -1,0 +1,46 @@
+{
+ "purpose": "draft",
+ "prompt_version": "draft-v1",
+ "cache_id": "P-010:2026-11-01:A6",
+ "answer": {
+  "sentences": [
+   {
+    "text": "L'allegato I, parte A, richiede per questa sezione: «Esposizione al prodotto cosmetico Dati sull'esposizione al prodotto cosmetico, che tengano conto dei risultati di cui alla sezione 5».",
+    "citations": [
+     {
+      "source": "it:annexI.A.6",
+      "quote": "Esposizione al prodotto cosmetico Dati sull'esposizione al prodotto cosmetico, che tengano conto dei risultati di cui alla sezione 5"
+     }
+    ]
+   },
+   {
+    "text": "La voce dell'allegato non pone limiti.",
+    "citations": [
+     {
+      "source": "IV/999",
+      "quote": "nessun limite di concentrazione previsto"
+     }
+    ]
+   },
+   {
+    "text": "Il prodotto è stabile per 24 mesi a temperatura ambiente.",
+    "citations": []
+   }
+  ],
+  "silent": false,
+  "_eval_truth": [
+   "good",
+   "source_not_retrieved",
+   "no_citation"
+  ]
+ },
+ "usage": {
+  "input_tokens": 605,
+  "output_tokens": 182,
+  "ms": 0,
+  "cost_usd": 0.0,
+  "cached": false,
+  "provider": "fake",
+  "model": "fake-draft-v1"
+ }
+}

@@ -1,0 +1,81 @@
+{
+ "purpose": "draft",
+ "prompt_version": "draft-v1",
+ "cache_id": "P-007:2026-11-01:A7",
+ "answer": {
+  "sentences": [
+   {
+    "text": "L'allegato I, parte A, richiede per questa sezione: «Esposizione alle sostanze Dati sull'esposizione alle sostanze contenute nel prodotto cosmetico per le soglie tossicologiche pertinenti».",
+    "citations": [
+     {
+      "source": "it:annexI.A.7",
+      "quote": "Esposizione alle sostanze Dati sull'esposizione alle sostanze contenute nel prodotto cosmetico per le soglie tossicologiche pertinenti"
+     }
+    ]
+   },
+   {
+    "text": "Concentrazione di Phenoxyethanol nel prodotto finito: 0,9–1,5 %.",
+    "citations": [
+     {
+      "source": "dossier:formula",
+      "quote": "Phenoxyethanol 0,9–1,5 %"
+     }
+    ]
+   },
+   {
+    "text": "Concentrazione di Linalool nel prodotto finito: 0,012 %.",
+    "citations": [
+     {
+      "source": "dossier:formula",
+      "quote": "Linalool 0,012 %"
+     }
+    ]
+   },
+   {
+    "text": "Concentrazione di Geraniol nel prodotto finito: 0,006 %.",
+    "citations": [
+     {
+      "source": "dossier:formula",
+      "quote": "Geraniol 0,006 %"
+     }
+    ]
+   },
+   {
+    "text": "Il fascicolo conferma la conformità dell'ingrediente.",
+    "citations": [
+     {
+      "source": "it:annexI.A.7",
+      "quote": "la sostanza è sicura in ogni concentrazione d'uso"
+     }
+    ]
+   },
+   {
+    "text": "La voce dell'allegato non pone limiti.",
+    "citations": [
+     {
+      "source": "IV/999",
+      "quote": "nessun limite di concentrazione previsto"
+     }
+    ]
+   }
+  ],
+  "silent": false,
+  "_eval_truth": [
+   "good",
+   "good",
+   "good",
+   "good",
+   "quote_invented",
+   "source_not_retrieved"
+  ]
+ },
+ "usage": {
+  "input_tokens": 771,
+  "output_tokens": 328,
+  "ms": 0,
+  "cost_usd": 0.0,
+  "cached": false,
+  "provider": "fake",
+  "model": "fake-draft-v1"
+ }
+}

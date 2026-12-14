@@ -1,0 +1,75 @@
+{
+ "purpose": "draft",
+ "prompt_version": "draft-v1",
+ "cache_id": "P-002:2026-11-01:A10",
+ "answer": {
+  "sentences": [
+   {
+    "text": "L'allegato I, parte A, richiede per questa sezione: «Informazioni sul prodotto cosmetico Altre informazioni pertinenti, ad esempio studi disponibili, effettuati su volontari, o i risultati».",
+    "citations": [
+     {
+      "source": "it:annexI.A.10",
+      "quote": "Informazioni sul prodotto cosmetico Altre informazioni pertinenti, ad esempio studi disponibili, effettuati su volontari, o i risultati"
+     }
+    ]
+   },
+   {
+    "text": "Esito dei controlli automatici al 2026-11-01: non conforme.",
+    "citations": [
+     {
+      "source": "dossier:checks",
+      "quote": "Esito dei controlli al 2026-11-01 (02009R1223-20260518): non_conforme"
+     }
+    ]
+   },
+   {
+    "text": "Condizione d'uso — Salicylic acid: Condizione della voce non rispettata: «Not to be used in preparations for children under 3 years of age.».",
+    "citations": [
+     {
+      "source": "dossier:checks",
+      "quote": "Condizione della voce non rispettata: «Not to be used in preparations for children under 3 years of age.»."
+     },
+     {
+      "source": "III/98",
+      "quote": "Acido 2-idrossi-benzoico"
+     }
+    ]
+   },
+   {
+    "text": "La valutazione dei dati disponibili non evidenzia criticità.",
+    "citations": [
+     {
+      "source": "it:annexI.A.10",
+      "quote": "Informazioni sul prodotto cosmetico Altre informazioni pertinenti, ad esempio studi disponibili, effettuati su volontari, o i risultati"
+     }
+    ]
+   },
+   {
+    "text": "L'allegato I, parte A, richiede per questa sezione: «Informazioni sul prodotto cosmetico Altre informazioni pertinenti, ad esempio studi disponibili, effettuati su volontari, o i risultati». Il valore è 12,5 %.",
+    "citations": [
+     {
+      "source": "it:annexI.A.10",
+      "quote": "Informazioni sul prodotto cosmetico Altre informazioni pertinenti, ad esempio studi disponibili, effettuati su volontari, o i risultati"
+     }
+    ]
+   }
+  ],
+  "silent": false,
+  "_eval_truth": [
+   "good",
+   "good",
+   "good",
+   "claim_without_number",
+   "number_changed"
+  ]
+ },
+ "usage": {
+  "input_tokens": 1891,
+  "output_tokens": 457,
+  "ms": 0,
+  "cost_usd": 0.0,
+  "cached": false,
+  "provider": "fake",
+  "model": "fake-draft-v1"
+ }
+}

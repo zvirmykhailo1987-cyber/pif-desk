@@ -1,0 +1,64 @@
+{% extends "base.html" %}
+{% block title %}{{ p.name }}{% endblock %}
+{% block content %}
+<div class="head">
+  <div><p class="eyebrow">{{ KINDS[p.kind].it }}{% if p.flags.children_u3 %} · per bambini sotto i 3 anni{% endif %}{% if p.flags.professional %} · uso professionale{% endif %}{% if p.code %} · {{ p.code }}{% endif %}</p>
+    <h1>{{ p.name }}</h1>
+    <p class="lead">Controlli del codice sugli allegati in vigore al {{ when }}{% if law %} (versione consolidata {{ law.celex }}){% endif %}. Ogni rilievo rimanda alla voce, alla sua versione e all'atto che l'ha modificata per ultimo.</p></div>
+  <div>{{ m.status(rep.status, big=true) }}</div>
+</div>
+<form class="bar" method="get">
+  <label class="field">Data di riferimento <input type="date" name="data" value="{{ when }}"></label>
+  <button class="btn" type="submit">{{ m.icon('calendar') }}Ricalcola</button>
+  <a class="btn" href="/prodotti/nuovo?da={{ p.id }}">{{ m.icon('pen') }}Modifica come nuova formula</a>
+  <a class="btn" href="/grafo?nodo=prod:{{ p.id }}">{{ m.icon('route') }}Nel grafo</a>
+</form>
+
+<div class="split">
+  <div class="stack">
+    <section class="flush card">
+      <h2>Rilievi</h2>
+      {% set shown = rep.findings | rejectattr('cls', 'equalto', 'info') | list %}
+      {% if shown %}
+      <ul class="list">{% for f in shown %}
+        <li>{{ m.cls(f.cls) }} <strong>{{ f.ingredient or 'Formula' }}</strong> {{ m.entry_link(f.entry) }}{% if f.cmr %} <span class="tag cmr">CMR</span>{% endif %}
+          <span class="muted">{{ f.message }}</span>{% if f.version_from %}<span class="faint small">versione della voce dal {{ f.version_from }}{% if f.act %}, atto {{ f.act }}{% endif %}</span>{% endif %}</li>
+      {% endfor %}</ul>
+      {% else %}<p class="muted">Nessun rilievo dai controlli eseguiti alla data scelta. Restano da verificare a mano i punti qui sotto e tutto ciò che il codice non controlla (stabilità, microbiologia, GMP, effetti vantati).</p>{% endif %}
+      {% set note = rep.coverage_note() %}
+      {% if note %}<p class="small muted section-gap" data-coverage>{{ m.icon('details') }} <strong>Limite dei controlli.</strong> {{ note }}.</p>{% endif %}
+      {% set infos = rep.findings | selectattr('cls', 'equalto', 'info') | list %}
+      {% if infos %}<details class="section-gap"><summary>{{ infos | length }} condizioni da verificare a mano</summary>
+        <ul class="list small">{% for f in infos %}<li>{{ f.ingredient }} {{ m.entry_link(f.entry) }} <span class="muted">{{ f.message }}</span></li>{% endfor %}</ul></details>{% endif %}
+    </section>
+    <section class="card">
+      <h2>Composizione calcolata</h2>
+      <p class="sub">Concentrazione di ogni ingrediente nel prodotto finito (materia prima × composizione dichiarata dal fornitore, in decimali esatti). Un intervallo viene da un intervallo della scheda di sicurezza.</p>
+      <div class="table-wrap"><table>
+        <thead><tr><th>Ingrediente</th><th class="n">% p/p</th><th>Funzione</th><th>Voci degli allegati</th></tr></thead>
+        <tbody>{% for i in rep.ingredients %}
+          <tr><td><a href="/ingredienti/{{ i.ingredient_id }}">{{ i.name }}</a></td>
+            <td class="n">{{ i.lo | pct }}{% if i.lo != i.hi %}–{{ i.hi | pct }}{% endif %}</td>
+            <td class="small">{{ i.functions | join(', ') or '—' }}</td>
+            <td>{% for k in i.entries %}{{ m.entry_link(k) }} {% else %}<span class="faint small">nessuna</span>{% endfor %}</td></tr>
+        {% endfor %}</tbody></table></div>
+      <p class="small muted section-gap">Somma delle righe della formula: <strong>{{ rep.total | pct }} %</strong>.</p>
+    </section>
+  </div>
+  <aside class="stack">
+    <div class="card"><h3>Bozza del PIF</h3>
+      <p class="small muted">Identificazione degli ingredienti, controlli, ricerca delle fonti, stesura della parte A con citazioni, verifica, revisione del valutatore.</p>
+      <form method="post" action="/prodotti/{{ p.id }}/bozza" class="stack section-gap">
+        <input type="hidden" name="csrf" value="{{ csrf }}"><input type="hidden" name="data" value="{{ when }}">
+        <label class="field">Chi scrive la bozza
+          <select name="drafter"><option value="regole">Regole (nessun modello)</option><option value="modello">Modello, se configurato (altrimenti regole)</option></select></label>
+        <button class="btn primary" type="submit">{{ m.icon('doc') }}Prepara la bozza al {{ when }}</button>
+      </form>
+      {% if runs %}<ul class="list small section-gap">{% for r in runs %}<li><a href="/bozze/{{ r.id }}">Bozza {{ r.id }}</a><span class="tag">{{ step_label(r.step) }}</span><span class="faint">{{ r.at_date }}</span></li>{% endfor %}</ul>{% endif %}
+    </div>
+    <div class="card"><h3>Formula come inserita</h3>
+      <ul class="list small">{% for x in p.formula.lines %}<li><span class="mono">{{ x.text }}</span> <span class="num">{{ x.pct }} %</span> <span class="faint">{{ x.function }}</span></li>{% endfor %}</ul></div>
+    <div class="card"><h3>Etichetta</h3><pre class="para">{{ p.label_it or '—' }}</pre></div>
+  </aside>
+</div>
+{% endblock %}

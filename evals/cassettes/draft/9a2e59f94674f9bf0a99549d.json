@@ -1,0 +1,46 @@
+{
+ "purpose": "draft",
+ "prompt_version": "draft-v1",
+ "cache_id": "P-008:2026-11-01:A2",
+ "answer": {
+  "sentences": [
+   {
+    "text": "L'allegato I, parte A, richiede per questa sezione: «Caratteristiche fisiche/chimiche e stabilità del prodotto cosmetico Le caratteristiche fisiche e chimiche delle sostanze o delle miscele».",
+    "citations": [
+     {
+      "source": "it:annexI.A.2",
+      "quote": "Caratteristiche fisiche/chimiche e stabilità del prodotto cosmetico Le caratteristiche fisiche e chimiche delle sostanze o delle miscele"
+     }
+    ]
+   },
+   {
+    "text": "Il prodotto è stabile per 24 mesi a temperatura ambiente.",
+    "citations": []
+   },
+   {
+    "text": "La valutazione dei dati disponibili non evidenzia criticità.",
+    "citations": [
+     {
+      "source": "it:annexI.A.2",
+      "quote": "Caratteristiche fisiche/chimiche e stabilità del prodotto cosmetico Le caratteristiche fisiche e chimiche delle sostanze o delle miscele"
+     }
+    ]
+   }
+  ],
+  "silent": false,
+  "_eval_truth": [
+   "good",
+   "no_citation",
+   "claim_without_number"
+  ]
+ },
+ "usage": {
+  "input_tokens": 871,
+  "output_tokens": 221,
+  "ms": 0,
+  "cost_usd": 0.0,
+  "cached": false,
+  "provider": "fake",
+  "model": "fake-draft-v1"
+ }
+}

@@ -1,0 +1,28 @@
+{
+ "purpose": "qa",
+ "prompt_version": "qa-v1",
+ "cache_id": "cosa si intende per prodotto per le labbra?",
+ "answer": {
+  "refused": false,
+  "sentences": [
+   {
+    "text": "Secondo la fonte: «e) «prodotto per le labbra» significa un prodotto cosmetico destinato all'applicazione sulle labbra;».",
+    "citations": [
+     {
+      "source": "it:pre.e",
+      "quote": "e) «prodotto per le labbra» significa un prodotto cosmetico destinato all'applicazione sulle labbra;"
+     }
+    ]
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 305,
+  "output_tokens": 87,
+  "ms": 0,
+  "cost_usd": 0.0,
+  "cached": false,
+  "provider": "fake",
+  "model": "fake-qa-v1"
+ }
+}

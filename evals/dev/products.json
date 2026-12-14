@@ -1,0 +1,4639 @@
+[
+ {
+  "code": "P-001",
+  "name": "Lozione corpo Aurora",
+  "template": "body_lotion",
+  "kind": "body_lotion",
+  "children_u3": false,
+  "spray": false,
+  "professional": false,
+  "date": "2026-11-01",
+  "lines": [
+   {
+    "text": "Aqua",
+    "pct": "86.07",
+    "function": "solvente"
+   },
+   {
+    "text": "RM-106",
+    "pct": "4",
+    "function": ""
+   },
+   {
+    "text": "Isopropyl Myristate",
+    "pct": "4.50",
+    "function": "emolliente"
+   },
+   {
+    "text": "Glycerin",
+    "pct": "2.83",
+    "function": "umettante"
+   },
+   {
+    "text": "Dimethicone",
+    "pct": "1.60",
+    "function": "emolliente"
+   },
+   {
+    "text": "Allantoin",
+    "pct": "0.2",
+    "function": "lenitivo"
+   },
+   {
+    "text": "RM-101",
+    "pct": "0.8",
+    "function": ""
+   }
+  ],
+  "label_it": "Lozione corpo Aurora\nIngredienti: Aqua, Isopropyl Myristate, Glycerin, Glyceryl Stearate, Cetearyl Alcohol, Dimethicone, Phenoxyethanol, Ethylhexylglycerin, Allantoin",
+  "inci_label": "Aqua, Isopropyl Myristate, Glycerin, Glyceryl Stearate, Cetearyl Alcohol, Dimethicone, Phenoxyethanol, Ethylhexylglycerin, Allantoin",
+  "truth": [],
+  "faults": [],
+  "true_pct": {
+   "Aqua": "86.07",
+   "Glyceryl Stearate": "2.4",
+   "Cetearyl Alcohol": "1.6",
+   "Isopropyl Myristate": "4.50",
+   "Glycerin": "2.83",
+   "Dimethicone": "1.60",
+   "Allantoin": "0.2",
+   "Phenoxyethanol": "0.72",
+   "Ethylhexylglycerin": "0.08"
+  },
+  "unlisted": []
+ },
+ {
+  "code": "P-002",
+  "name": "Lozione corpo bimbi Brezza",
+  "template": "body_lotion_baby",
+  "kind": "body_lotion",
+  "children_u3": true,
+  "spray": false,
+  "professional": false,
+  "date": "2026-11-01",
+  "lines": [
+   {
+    "text": "Aqua",
+    "pct": "88.80",
+    "function": "solvente"
+   },
+   {
+    "text": "RM-106",
+    "pct": "4",
+    "function": ""
+   },
+   {
+    "text": "Glycerin",
+    "pct": "3.04",
+    "function": "umettante"
+   },
+   {
+    "text": "Butyrospermum Parkii Butter",
+    "pct": "2.56",
+    "function": "emolliente"
+   },
+   {
+    "text": "Allantoin",
+    "pct": "0.2",
+    "function": "lenitivo"
+   },
+   {
+    "text": "RM-101",
+    "pct": "0.7",
+    "function": ""
+   },
+   {
+    "text": "Salicylic Acid",
+    "pct": "0.4",
+    "function": "esfoliante"
+   },
+   {
+    "text": "Caprylyl Glycol",
+    "pct": "0.3",
+    "function": ""
+   }
+  ],
+  "label_it": "Lozione corpo bimbi Brezza\nIngredienti: Aqua, Glycerin, Butyrospermum Parkii Butter, Glyceryl Stearate, Cetearyl Alcohol, Caprylyl Glycol, Salicylic Acid, Ethylhexylglycerin, Allantoin, Phenoxyethanol\nNot to be used for children under 3 years of age.",
+  "inci_label": "Aqua, Glycerin, Butyrospermum Parkii Butter, Glyceryl Stearate, Cetearyl Alcohol, Caprylyl Glycol, Salicylic Acid, Ethylhexylglycerin, Allantoin, Phenoxyethanol",
+  "truth": [
+   {
+    "cls": "condition",
+    "text": "Salicylic Acid"
+   }
+  ],
+  "faults": [
+   "condition_children"
+  ],
+  "true_pct": {
+   "Aqua": "88.80",
+   "Glyceryl Stearate": "2.4",
+   "Cetearyl Alcohol": "1.6",
+   "Glycerin": "3.04",
+   "Butyrospermum Parkii Butter": "2.56",
+   "Allantoin": "0.2",
+   "Phenoxyethanol": "0.63",
+   "Ethylhexylglycerin": "0.07",
+   "Salicylic Acid": "0.4",
+   "Caprylyl Glycol": "0.3"
+  },
+  "unlisted": [
+   "Caprylyl Glycol"
+  ]
+ },
+ {
+  "code": "P-003",
+  "name": "Crema viso Corallo",
+  "template": "face_cream",
+  "kind": "face_cream",
+  "children_u3": false,
+  "spray": false,
+  "professional": false,
+  "date": "2026-11-01",
+  "lines": [
+   {
+    "text": "Aqua",
+    "pct": "76.48",
+    "function": "solvente"
+   },
+   {
+    "text": "RM-106",
+    "pct": "5",
+    "function": ""
+   },
+   {
+    "text": "Caprylic/Capric Triglyceride",
+    "pct": "8.45",
+    "function": "emolliente"
+   },
+   {
+    "text": "Glycerin",
+    "pct": "3.77",
+    "function": "umettante"
+   },
+   {
+    "text": "Butyrospermum Parkii Butter",
+    "pct": "2.10",
+    "function": "emolliente"
+   },
+   {
+    "text": "Niacinamide",
+    "pct": "2.00",
+    "function": "condizionante"
+   },
+   {
+    "text": "Tocopherol",
+    "pct": "0.5",
+    "function": "antiossidante"
+   },
+   {
+    "text": "Xanthan Gum",
+    "pct": "0.3",
+    "function": "viscosizzante"
+   },
+   {
+    "text": "RM-101",
+    "pct": "0.9",
+    "function": ""
+   },
+   {
+    "text": "Olio di Stella Marina Blu",
+    "pct": "0.5",
+    "function": ""
+   }
+  ],
+  "label_it": "Crema viso Corallo\nIngredienti: Aqua, Caprylic/Capric Triglyceride, Glycerin, Glyceryl Stearate, Butyrospermum Parkii Butter, Cetearyl Alcohol, Niacinamide, Olio di Stella Marina Blu, Xanthan Gum, Tocopherol, Ethylhexylglycerin, Phenoxyethanol",
+  "inci_label": "Aqua, Caprylic/Capric Triglyceride, Glycerin, Glyceryl Stearate, Butyrospermum Parkii Butter, Cetearyl Alcohol, Niacinamide, Olio di Stella Marina Blu, Xanthan Gum, Tocopherol, Ethylhexylglycerin, Phenoxyethanol",
+  "truth": [],
+  "faults": [
+   "plain_unlisted"
+  ],
+  "true_pct": {
+   "Aqua": "76.48",
+   "Glyceryl Stearate": "3",
+   "Cetearyl Alcohol": "2",
+   "Caprylic/Capric Triglyceride": "8.45",
+   "Glycerin": "3.77",
+   "Butyrospermum Parkii Butter": "2.10",
+   "Niacinamide": "2.00",
+   "Tocopherol": "0.5",
+   "Xanthan Gum": "0.3",
+   "Phenoxyethanol": "0.81",
+   "Ethylhexylglycerin": "0.09",
+   "Olio di Stella Marina Blu": "0.5"
+  },
+  "unlisted": [
+   "Olio di Stella Marina Blu"
+  ]
+ },
+ {
+  "code": "P-004",
+  "name": "Rossetto Duna",
+  "template": "lipstick",
+  "kind": "lipstick",
+  "children_u3": false,
+  "spray": false,
+  "professional": false,
+  "date": "2026-11-01",
+  "lines": [
+   {
+    "text": "Ricinus Communis Seed Oil",
+    "pct": "50.10",
+    "function": "emolliente"
+   },
+   {
+    "text": "Octyldodecanol",
+    "pct": "20.85",
+    "function": "emolliente"
+   },
+   {
+    "text": "Cera Alba",
+    "pct": "13.25",
+    "function": "strutturante"
+   },
+   {
+    "text": "Copernicia Cerifera Cera",
+    "pct": "5.78",
+    "function": "strutturante"
+   },
+   {
+    "text": "Hydrogenated Polyisobutene",
+    "pct": "9.02",
+    "function": "emolliente"
+   },
+   {
+    "text": "Tocopherol",
+    "pct": "0.5",
+    "function": "antiossidante"
+   }
+  ],
+  "label_it": "Rossetto Duna\nIngredienti: Ricinus Communis Seed Oil, Octyldodecanol, Cera Alba, Hydrogenated Polyisobutene, Copernicia Cerifera Cera, Tocopherol",
+  "inci_label": "Ricinus Communis Seed Oil, Octyldodecanol, Cera Alba, Hydrogenated Polyisobutene, Copernicia Cerifera Cera, Tocopherol",
+  "truth": [
+   {
+    "cls": "formula_sum",
+    "text": ""
+   }
+  ],
+  "faults": [
+   "sum_off",
+   "formula_sum"
+  ],
+  "true_pct": {
+   "Ricinus Communis Seed Oil": "50.10",
+   "Octyldodecanol": "20.85",
+   "Cera Alba": "13.25",
+   "Copernicia Cerifera Cera": "5.78",
+   "Hydrogenated Polyisobutene": "9.02",
+   "Tocopherol": "0.5"
+  },
+  "unlisted": []
+ },
+ {
+  "code": "P-005",
+  "name": "Gel unghie UV Estate",
+  "template": "nail_gel",
+  "kind": "nail_gel",
+  "children_u3": false,
+  "spray": false,
+  "professional": true,
+  "date": "2026-11-01",
+  "lines": [
+   {
+    "text": "RM-109",
+    "pct": "92",
+    "function": ""
+   },
+   {
+    "text": "Isododecane",
+    "pct": "4.7",
+    "function": "solvente"
+   },
+   {
+    "text": "RM-108",
+    "pct": "3",
+    "function": ""
+   },
+   {
+    "text": "Sodium Hyaluronate",
+    "pct": "0.3",
+    "function": ""
+   }
+  ],
+  "label_it": "Gel unghie UV Estate\nIngredienti: Di-HEMA Trimethylhexyl Dicarbamate, HEMA, Isododecane, Trimethylbenzoyl Diphenylphosphine Oxide, Sodium Hyaluronate\nSolo per uso professionale.\nPuò causare una reazione allergica.\nSolo per uso professionale.",
+  "inci_label": "Di-HEMA Trimethylhexyl Dicarbamate, HEMA, Isododecane, Trimethylbenzoyl Diphenylphosphine Oxide, Sodium Hyaluronate",
+  "truth": [
+   {
+    "cls": "prohibited",
+    "text": "Trimethylbenzoyl Diphenylphosphine Oxide"
+   }
+  ],
+  "faults": [
+   "prohibited_tpo"
+  ],
+  "true_pct": {
+   "Di-HEMA Trimethylhexyl Dicarbamate": "64.4",
+   "HEMA": "27.6",
+   "Isododecane": "4.7",
+   "Trimethylbenzoyl Diphenylphosphine Oxide": "3",
+   "Sodium Hyaluronate": "0.3"
+  },
+  "unlisted": [
+   "Sodium Hyaluronate"
+  ]
+ },
+ {
+  "code": "P-006",
+  "name": "Shampoo Fiordo",
+  "template": "shampoo",
+  "kind": "shampoo",
+  "children_u3": false,
+  "spray": false,
+  "professional": false,
+  "date": "2026-11-01",
+  "lines": [
+   {
+    "text": "Aqua",
+    "pct": "57.26",
+    "function": "solvente"
+   },
+   {
+    "text": "RM-103",
+    "pct": "30",
+    "function": ""
+   },
+   {
+    "text": "RM-104",
+    "pct": "10",
+    "function": ""
+   },
+   {
+    "text": "Sodium Chloride",
+    "pct": "1.14",
+    "function": "viscosizzante"
+   },
+   {
+    "text": "Citric Acid",
+    "pct": "0.3",
+    "function": "regolatore di pH"
+   },
+   {
+    "text": "RM-101",
+    "pct": "0.8",
+    "function": ""
+   },
+   {
+    "text": "Panthenol",
+    "pct": "0.5",
+    "function": "condizionante"
+   }
+  ],
+  "label_it": "Shampoo Fiordo\nIngredienti: Aqua, Sodium Laureth Sulfate, Cocamidopropyl Betaine, Sodium Chloride, Ethylhexylglycerin, Phenoxyethanol, Panthenol, Citric Acid",
+  "inci_label": "Aqua, Sodium Laureth Sulfate, Cocamidopropyl Betaine, Sodium Chloride, Ethylhexylglycerin, Phenoxyethanol, Panthenol, Citric Acid",
+  "truth": [],
+  "faults": [],
+  "true_pct": {
+   "Aqua": "86.16",
+   "Sodium Laureth Sulfate": "8.1",
+   "Cocamidopropyl Betaine": "3",
+   "Sodium Chloride": "1.14",
+   "Citric Acid": "0.3",
+   "Phenoxyethanol": "0.72",
+   "Ethylhexylglycerin": "0.08",
+   "Panthenol": "0.5"
+  },
+  "unlisted": []
+ },
+ {
+  "code": "P-007",
+  "name": "Doccia crema Giada",
+  "template": "shower_gel",
+  "kind": "shower_gel",
+  "children_u3": false,
+  "spray": false,
+  "professional": false,
+  "date": "2026-11-01",
+  "lines": [
+   {
+    "text": "Aqua",
+    "pct": "51.88",
+    "function": "solvente"
+   },
+   {
+    "text": "RM-103",
+    "pct": "35",
+    "function": ""
+   },
+   {
+    "text": "RM-104",
+    "pct": "8",
+    "function": ""
+   },
+   {
+    "text": "Glycerin",
+    "pct": "1.86",
+    "function": "umettante"
+   },
+   {
+    "text": "Sodium Chloride",
+    "pct": "0.96",
+    "function": "viscosizzante"
+   },
+   {
+    "text": "RM-102",
+    "pct": "1.5",
+    "function": ""
+   },
+   {
+    "text": "Citric Acid",
+    "pct": "0.2",
+    "function": "regolatore di pH"
+   },
+   {
+    "text": "RM-105",
+    "pct": "0.6",
+    "function": ""
+   }
+  ],
+  "label_it": "Doccia crema Giada\nIngredienti: Aqua, Sodium Laureth Sulfate, Cocamidopropyl Betaine, Glycerin, Phenoxyethanol, Sodium Chloride, Parfum, Geraniol, Citric Acid, Linalool",
+  "inci_label": "Aqua, Sodium Laureth Sulfate, Cocamidopropyl Betaine, Glycerin, Phenoxyethanol, Sodium Chloride, Parfum, Geraniol, Citric Acid, Linalool",
+  "truth": [
+   {
+    "cls": "unknown",
+    "text": "Phenoxyethanol"
+   }
+  ],
+  "faults": [
+   "unknown_range",
+   "clean_fragrance_listed"
+  ],
+  "true_pct": {
+   "Aqua": "83.03",
+   "Sodium Laureth Sulfate": "9.45",
+   "Cocamidopropyl Betaine": "2.4",
+   "Glycerin": "1.86",
+   "Sodium Chloride": "0.96",
+   "Phenoxyethanol": "1.2",
+   "Citric Acid": "0.2",
+   "Parfum": "0.582",
+   "Linalool": "0.012",
+   "Geraniol": "0.006"
+  },
+  "unlisted": []
+ },
+ {
+  "code": "P-008",
+  "name": "Latte solare SPF 30 Iris",
+  "template": "sunscreen",
+  "kind": "sunscreen",
+  "children_u3": false,
+  "spray": false,
+  "professional": false,
+  "date": "2026-11-01",
+  "lines": [
+   {
+    "text": "Aqua",
+    "pct": "68.68",
+    "function": "solvente"
+   },
+   {
+    "text": "RM-106",
+    "pct": "4",
+    "function": ""
+   },
+   {
+    "text": "Caprylic/Capric Triglyceride",
+    "pct": "6.51",
+    "function": "emolliente"
+   },
+   {
+    "text": "RM-111",
+    "pct": "8",
+    "function": ""
+   },
+   {
+    "text": "RM-110",
+    "pct": "5",
+    "function": ""
+   },
+   {
+    "text": "Glycerin",
+    "pct": "2.91",
+    "function": "umettante"
+   },
+   {
+    "text": "Xanthan Gum",
+    "pct": "0.3",
+    "function": "viscosizzante"
+   },
+   {
+    "text": "RM-101",
+    "pct": "0.8",
+    "function": ""
+   },
+   {
+    "text": "Phenoxyethanol",
+    "pct": "0.5",
+    "function": "conservante"
+   },
+   {
+    "text": "4-Methylbenzylidene Camphor",
+    "pct": "3",
+    "function": "filtro UV"
+   },
+   {
+    "text": "Sodium Hyaluronate",
+    "pct": "0.3",
+    "function": ""
+   }
+  ],
+  "label_it": "Latte solare SPF 30 Iris\nIngredienti: Aqua, Octocrylene, Caprylic/Capric Triglyceride, Homosalate, 4-Methylbenzylidene Camphor, Glycerin, Glyceryl Stearate, Cetearyl Alcohol, Phenoxyethanol, Ethylhexylglycerin, Xanthan Gum, Sodium Hyaluronate",
+  "inci_label": "Aqua, Octocrylene, Caprylic/Capric Triglyceride, Homosalate, 4-Methylbenzylidene Camphor, Glycerin, Glyceryl Stearate, Cetearyl Alcohol, Phenoxyethanol, Ethylhexylglycerin, Xanthan Gum, Sodium Hyaluronate",
+  "truth": [
+   {
+    "cls": "over_limit",
+    "text": "Phenoxyethanol"
+   },
+   {
+    "cls": "prohibited",
+    "text": "4-Methylbenzylidene Camphor"
+   }
+  ],
+  "faults": [
+   "over_phenoxyethanol",
+   "prohibited_4mbc"
+  ],
+  "true_pct": {
+   "Aqua": "68.68",
+   "Glyceryl Stearate": "2.4",
+   "Cetearyl Alcohol": "1.6",
+   "Caprylic/Capric Triglyceride": "6.51",
+   "Octocrylene": "8",
+   "Homosalate": "5",
+   "Glycerin": "2.91",
+   "Xanthan Gum": "0.3",
+   "Phenoxyethanol": "1.22",
+   "Ethylhexylglycerin": "0.08",
+   "4-Methylbenzylidene Camphor": "3",
+   "Sodium Hyaluronate": "0.3"
+  },
+  "unlisted": [
+   "Sodium Hyaluronate"
+  ]
+ },
+ {
+  "code": "P-009",
+  "name": "Dentifricio Lago",
+  "template": "toothpaste",
+  "kind": "toothpaste",
+  "children_u3": false,
+  "spray": false,
+  "professional": false,
+  "date": "2026-11-01",
+  "lines": [
+   {
+    "text": "Aqua",
+    "pct": "45.03",
+    "function": "solvente"
+   },
+   {
+    "text": "Sorbitol",
+    "pct": "26.50",
+    "function": "umettante"
+   },
+   {
+    "text": "RM-112",
+    "pct": "18",
+    "function": ""
+   },
+   {
+    "text": "Glycerin",
+    "pct": "8.70",
+    "function": "umettante"
+   },
+   {
+    "text": "Cellulose Gum",
+    "pct": "0.95",
+    "function": "viscosizzante"
+   },
+   {
+    "text": "Sodium Saccharin",
+    "pct": "0.2",
+    "function": "aroma"
+   },
+   {
+    "text": "Menthol",
+    "pct": "0.3",
+    "function": "aroma"
+   },
+   {
+    "text": "Sodium Fluoride",
+    "pct": "0.32",
+    "function": "anticarie"
+   }
+  ],
+  "label_it": "Dentifricio Lago\nIngredienti: Aqua, Sorbitol, Hydrated Silica, Glycerin, Sodium Saccharin, Cellulose Gum, Menthol, Sodium Fluoride\nContiene fluoruro di sodio.\nBambini fino a 6 anni: utilizzare una piccola quantità di dentifricio sotto la supervisione di un adulto per ridurre al minimo l’ingerimento. In caso di assunzione di fluoruro da altre fonti consultare il dentista o il medico.",
+  "inci_label": "Aqua, Sorbitol, Hydrated Silica, Glycerin, Sodium Saccharin, Cellulose Gum, Menthol, Sodium Fluoride",
+  "truth": [],
+  "faults": [
+   "clean_fluoride"
+  ],
+  "true_pct": {
+   "Aqua": "45.03",
+   "Sorbitol": "26.50",
+   "Hydrated Silica": "18",
+   "Glycerin": "8.70",
+   "Cellulose Gum": "0.95",
+   "Sodium Saccharin": "0.2",
+   "Menthol": "0.3",
+   "Sodium Fluoride": "0.32"
+  },
+  "unlisted": []
+ },
+ {
+  "code": "P-010",
+  "name": "Rossetto Menta",
+  "template": "lipstick",
+  "kind": "lipstick",
+  "children_u3": false,
+  "spray": false,
+  "professional": false,
+  "date": "2026-11-01",
+  "lines": [
+   {
+    "text": "Ricinus Communis Seed Oil",
+    "pct": "49.97",
+    "function": "emolliente"
+   },
+   {
+    "text": "Octyldodecanol",
+    "pct": "18.97",
+    "function": "emolliente"
+   },
+   {
+    "text": "Cera Alba",
+    "pct": "13.10",
+    "function": "strutturante"
+   },
+   {
+    "text": "Copernicia Cerifera Cera",
+    "pct": "6.68",
+    "function": "strutturante"
+   },
+   {
+    "text": "Hydrogenated Polyisobutene",
+    "pct": "9.78",
+    "function": "emolliente"
+   },
+   {
+    "text": "Tocopherol",
+    "pct": "0.5",
+    "function": "antiossidante"
+   },
+   {
+    "text": "Sodium Hyaluronate",
+    "pct": "0.5",
+    "function": ""
+   }
+  ],
+  "label_it": "Rossetto Menta\nIngredienti: Ricinus Communis Seed Oil, Octyldodecanol, Cera Alba, Hydrogenated Polyisobutene, Copernicia Cerifera Cera, Tocopherol, Sodium Hyaluronate",
+  "inci_label": "Ricinus Communis Seed Oil, Octyldodecanol, Cera Alba, Hydrogenated Polyisobutene, Copernicia Cerifera Cera, Tocopherol, Sodium Hyaluronate",
+  "truth": [
+   {
+    "cls": "formula_sum",
+    "text": ""
+   }
+  ],
+  "faults": [
+   "plain_unlisted",
+   "sum_off",
+   "formula_sum"
+  ],
+  "true_pct": {
+   "Ricinus Communis Seed Oil": "49.97",
+   "Octyldodecanol": "18.97",
+   "Cera Alba": "13.10",
+   "Copernicia Cerifera Cera": "6.68",
+   "Hydrogenated Polyisobutene": "9.78",
+   "Tocopherol": "0.5",
+   "Sodium Hyaluronate": "0.5"
+  },
+  "unlisted": [
+   "Sodium Hyaluronate"
+  ]
+ },
+ {
+  "code": "P-011",
+  "name": "Lozione corpo bimbi Neve",
+  "template": "body_lotion_baby",
+  "kind": "body_lotion",
+  "children_u3": true,
+  "spray": false,
+  "professional": false,
+  "date": "2026-11-01",
+  "lines": [
+   {
+    "text": "Aqua",
+    "pct": "88.61",
+    "function": "solvente"
+   },
+   {
+    "text": "RM-106",
+    "pct": "4",
+    "function": ""
+   },
+   {
+    "text": "Glycerin",
+    "pct": "2.89",
+    "function": "umettante"
+   },
+   {
+    "text": "Butyrospermum Parkii Butter",
+    "pct": "3.30",
+    "function": "emolliente"
+   },
+   {
+    "text": "Allantoin",
+    "pct": "0.2",
+    "function": "lenitivo"
+   },
+   {
+    "text": "RM-101",
+    "pct": "0.7",
+    "function": ""
+   },
+   {
+    "text": "Sodium Hyaluronate",
+    "pct": "0.3",
+    "function": ""
+   }
+  ],
+  "label_it": "Lozione corpo bimbi Neve\nIngredienti: Aqua, Butyrospermum Parkii Butter, Glycerin, Glyceryl Stearate, Cetearyl Alcohol, Phenoxyethanol, Allantoin, Ethylhexylglycerin, Sodium Hyaluronate",
+  "inci_label": "Aqua, Butyrospermum Parkii Butter, Glycerin, Glyceryl Stearate, Cetearyl Alcohol, Phenoxyethanol, Allantoin, Ethylhexylglycerin, Sodium Hyaluronate",
+  "truth": [],
+  "faults": [],
+  "true_pct": {
+   "Aqua": "88.61",
+   "Glyceryl Stearate": "2.4",
+   "Cetearyl Alcohol": "1.6",
+   "Glycerin": "2.89",
+   "Butyrospermum Parkii Butter": "3.30",
+   "Allantoin": "0.2",
+   "Phenoxyethanol": "0.63",
+   "Ethylhexylglycerin": "0.07",
+   "Sodium Hyaluronate": "0.3"
+  },
+  "unlisted": [
+   "Sodium Hyaluronate"
+  ]
+ },
+ {
+  "code": "P-012",
+  "name": "Lozione corpo bimbi Oliva",
+  "template": "body_lotion_baby",
+  "kind": "body_lotion",
+  "children_u3": true,
+  "spray": false,
+  "professional": false,
+  "date": "2026-11-01",
+  "lines": [
+   {
+    "text": "Aqua",
+    "pct": "88.28",
+    "function": "solvente"
+   },
+   {
+    "text": "RM-106",
+    "pct": "4",
+    "function": ""
+   },
+   {
+    "text": "Glycerin",
+    "pct": "3.06",
+    "function": "umettante"
+   },
+   {
+    "text": "Butyrospermum Parkii Butter",
+    "pct": "3.36",
+    "function": "emolliente"
+   },
+   {
+    "text": "Allantoin",
+    "pct": "0.2",
+    "function": "lenitivo"
+   },
+   {
+    "text": "RM-101",
+    "pct": "0.7",
+    "function": ""
+   },
+   {
+    "text": "Salicylic Acid",
+    "pct": "0.4",
+    "function": "esfoliante"
+   }
+  ],
+  "label_it": "Lozione corpo bimbi Oliva\nIngredienti: Aqua, Butyrospermum Parkii Butter, Glycerin, Glyceryl Stearate, Cetearyl Alcohol, Ethylhexylglycerin, Salicylic Acid, Phenoxyethanol, Allantoin\n«Da non usare per bambini al di sotto dei 3 anni»",
+  "inci_label": "Aqua, Butyrospermum Parkii Butter, Glycerin, Glyceryl Stearate, Cetearyl Alcohol, Ethylhexylglycerin, Salicylic Acid, Phenoxyethanol, Allantoin",
+  "truth": [
+   {
+    "cls": "condition",
+    "text": "Salicylic Acid"
+   }
+  ],
+  "faults": [
+   "condition_children"
+  ],
+  "true_pct": {
+   "Aqua": "88.28",
+   "Glyceryl Stearate": "2.4",
+   "Cetearyl Alcohol": "1.6",
+   "Glycerin": "3.06",
+   "Butyrospermum Parkii Butter": "3.36",
+   "Allantoin": "0.2",
+   "Phenoxyethanol": "0.63",
+   "Ethylhexylglycerin": "0.07",
+   "Salicylic Acid": "0.4"
+  },
+  "unlisted": []
+ },
+ {
+  "code": "P-013",
+  "name": "Latte solare SPF 30 Perla",
+  "template": "sunscreen",
+  "kind": "sunscreen",
+  "children_u3": false,
+  "spray": false,
+  "professional": false,
+  "date": "2026-11-01",
+  "lines": [
+   {
+    "text": "Aqua",
+    "pct": "69.44",
+    "function": "solvente"
+   },
+   {
+    "text": "RM-106",
+    "pct": "4",
+    "function": ""
+   },
+   {
+    "text": "Caprylic/Capric Triglyceride",
+    "pct": "5.89",
+    "function": "emolliente"
+   },
+   {
+    "text": "RM-111",
+    "pct": "8",
+    "function": ""
+   },
+   {
+    "text": "RM-110",
+    "pct": "9",
+    "function": ""
+   },
+   {
+    "text": "Glycerin",
+    "pct": "2.57",
+    "function": "umettante"
+   },
+   {
+    "text": "Xanthan Gum",
+    "pct": "0.3",
+    "function": "viscosizzante"
+   },
+   {
+    "text": "RM-101",
+    "pct": "0.8",
+    "function": ""
+   }
+  ],
+  "label_it": "Latte solare SPF 30 Perla\nIngredienti: Aqua, Homosalate, Octocrylene, Caprylic/Capric Triglyceride, Glycerin, Glyceryl Stearate, Cetearyl Alcohol, Xanthan Gum, Ethylhexylglycerin, Phenoxyethanol",
+  "inci_label": "Aqua, Homosalate, Octocrylene, Caprylic/Capric Triglyceride, Glycerin, Glyceryl Stearate, Cetearyl Alcohol, Xanthan Gum, Ethylhexylglycerin, Phenoxyethanol",
+  "truth": [
+   {
+    "cls": "over_limit",
+    "text": "Homosalate"
+   }
+  ],
+  "faults": [
+   "over_homosalate"
+  ],
+  "true_pct": {
+   "Aqua": "69.44",
+   "Glyceryl Stearate": "2.4",
+   "Cetearyl Alcohol": "1.6",
+   "Caprylic/Capric Triglyceride": "5.89",
+   "Octocrylene": "8",
+   "Homosalate": "9",
+   "Glycerin": "2.57",
+   "Xanthan Gum": "0.3",
+   "Phenoxyethanol": "0.72",
+   "Ethylhexylglycerin": "0.08"
+  },
+  "unlisted": []
+ },
+ {
+  "code": "P-014",
+  "name": "Crema viso Quarzo",
+  "template": "face_cream",
+  "kind": "face_cream",
+  "children_u3": false,
+  "spray": false,
+  "professional": false,
+  "date": "2026-11-01",
+  "lines": [
+   {
+    "text": "Aqua",
+    "pct": "76.64",
+    "function": "solvente"
+   },
+   {
+    "text": "RM-106",
+    "pct": "5",
+    "function": ""
+   },
+   {
+    "text": "Caprylic/Capric Triglyceride",
+    "pct": "7.82",
+    "function": "emolliente"
+   },
+   {
+    "text": "Glycerin",
+    "pct": "3.77",
+    "function": "umettante"
+   },
+   {
+    "text": "Butyrospermum Parkii Butter",
+    "pct": "1.94",
+    "function": "emolliente"
+   },
+   {
+    "text": "Niacinamide",
+    "pct": "2.23",
+    "function": "condizionante"
+   },
+   {
+    "text": "Tocopherol",
+    "pct": "0.5",
+    "function": "antiossidante"
+   },
+   {
+    "text": "Xanthan Gum",
+    "pct": "0.3",
+    "function": "viscosizzante"
+   },
+   {
+    "text": "RM-101",
+    "pct": "0.9",
+    "function": ""
+   },
+   {
+    "text": "RM-105",
+    "pct": "0.6",
+    "function": ""
+   },
+   {
+    "text": "Cetyl Alcohol",
+    "pct": "0.3",
+    "function": ""
+   }
+  ],
+  "label_it": "Crema viso Quarzo\nIngredienti: Aqua, Caprylic/Capric Triglyceride, Glycerin, Glyceryl Stearate, Niacinamide, Cetearyl Alcohol, Butyrospermum Parkii Butter, Ethylhexylglycerin, Xanthan Gum, Cetyl Alcohol, Tocopherol, Phenoxyethanol, Geraniol, Parfum",
+  "inci_label": "Aqua, Caprylic/Capric Triglyceride, Glycerin, Glyceryl Stearate, Niacinamide, Cetearyl Alcohol, Butyrospermum Parkii Butter, Ethylhexylglycerin, Xanthan Gum, Cetyl Alcohol, Tocopherol, Phenoxyethanol, Geraniol, Parfum",
+  "truth": [
+   {
+    "cls": "missing_warning",
+    "text": "Linalool"
+   }
+  ],
+  "faults": [
+   "label_omits:Linalool",
+   "warning_allergen"
+  ],
+  "true_pct": {
+   "Aqua": "76.64",
+   "Glyceryl Stearate": "3",
+   "Cetearyl Alcohol": "2",
+   "Caprylic/Capric Triglyceride": "7.82",
+   "Glycerin": "3.77",
+   "Butyrospermum Parkii Butter": "1.94",
+   "Niacinamide": "2.23",
+   "Tocopherol": "0.5",
+   "Xanthan Gum": "0.3",
+   "Phenoxyethanol": "0.81",
+   "Ethylhexylglycerin": "0.09",
+   "Parfum": "0.582",
+   "Linalool": "0.012",
+   "Geraniol": "0.006",
+   "Cetyl Alcohol": "0.3"
+  },
+  "unlisted": [
+   "Cetyl Alcohol"
+  ]
+ },
+ {
+  "code": "P-015",
+  "name": "Lozione corpo Rugiada",
+  "template": "body_lotion",
+  "kind": "body_lotion",
+  "children_u3": false,
+  "spray": true,
+  "professional": false,
+  "date": "2026-11-01",
+  "lines": [
+   {
+    "text": "Aqua",
+    "pct": "85.25",
+    "function": "solvente"
+   },
+   {
+    "text": "RM-106",
+    "pct": "4",
+    "function": ""
+   },
+   {
+    "text": "Isopropyl Myristate",
+    "pct": "4.69",
+    "function": "emolliente"
+   },
+   {
+    "text": "Glycerin",
+    "pct": "2.90",
+    "function": "umettante"
+   },
+   {
+    "text": "Dimethicone",
+    "pct": "1.56",
+    "function": "emolliente"
+   },
+   {
+    "text": "Allantoin",
+    "pct": "0.2",
+    "function": "lenitivo"
+   },
+   {
+    "text": "RM-101",
+    "pct": "0.8",
+    "function": ""
+   },
+   {
+    "text": "Isobutylparaben",
+    "pct": "0.1",
+    "function": "conservante"
+   },
+   {
+    "text": "Salicylic Acid",
+    "pct": "0.5",
+    "function": "esfoliante"
+   }
+  ],
+  "label_it": "Lozione corpo Rugiada\nIngredienti: Aqua, Isopropyl Myristate, Glycerin, Glyceryl Stearate, Cetearyl Alcohol, Dimethicone, Salicylic Acid, Phenoxyethanol, Allantoin, Isobutylparaben, Ethylhexylglycerin\nNot to be used for children under 3 years of age.",
+  "inci_label": "Aqua, Isopropyl Myristate, Glycerin, Glyceryl Stearate, Cetearyl Alcohol, Dimethicone, Salicylic Acid, Phenoxyethanol, Allantoin, Isobutylparaben, Ethylhexylglycerin",
+  "truth": [
+   {
+    "cls": "prohibited",
+    "text": "Isobutylparaben"
+   },
+   {
+    "cls": "condition",
+    "text": "Salicylic Acid"
+   }
+  ],
+  "faults": [
+   "prohibited_isobutylparaben",
+   "condition_spray"
+  ],
+  "true_pct": {
+   "Aqua": "85.25",
+   "Glyceryl Stearate": "2.4",
+   "Cetearyl Alcohol": "1.6",
+   "Isopropyl Myristate": "4.69",
+   "Glycerin": "2.90",
+   "Dimethicone": "1.56",
+   "Allantoin": "0.2",
+   "Phenoxyethanol": "0.72",
+   "Ethylhexylglycerin": "0.08",
+   "Isobutylparaben": "0.1",
+   "Salicylic Acid": "0.5"
+  },
+  "unlisted": []
+ },
+ {
+  "code": "P-016",
+  "name": "Lozione corpo Salvia",
+  "template": "body_lotion",
+  "kind": "body_lotion",
+  "children_u3": false,
+  "spray": false,
+  "professional": false,
+  "date": "2026-11-01",
+  "lines": [
+   {
+    "text": "Aqua",
+    "pct": "85.36",
+    "function": "solvente"
+   },
+   {
+    "text": "RM-106",
+    "pct": "4",
+    "function": ""
+   },
+   {
+    "text": "Isopropyl Myristate",
+    "pct": "5.65",
+    "function": "emolliente"
+   },
+   {
+    "text": "Glycerin",
+    "pct": "2.70",
+    "function": "umettante"
+   },
+   {
+    "text": "Dimethicone",
+    "pct": "1.29",
+    "function": "emolliente"
+   },
+   {
+    "text": "Allantoin",
+    "pct": "0.2",
+    "function": "lenitivo"
+   },
+   {
+    "text": "RM-101",
+    "pct": "0.8",
+    "function": ""
+   }
+  ],
+  "label_it": "Lozione corpo Salvia\nIngredienti: Aqua, Isopropyl Myristate, Glycerin, Glyceryl Stearate, Cetearyl Alcohol, Dimethicone, Ethylhexylglycerin, Allantoin, Phenoxyethanol",
+  "inci_label": "Aqua, Isopropyl Myristate, Glycerin, Glyceryl Stearate, Cetearyl Alcohol, Dimethicone, Ethylhexylglycerin, Allantoin, Phenoxyethanol",
+  "truth": [],
+  "faults": [],
+  "true_pct": {
+   "Aqua": "85.36",
+   "Glyceryl Stearate": "2.4",
+   "Cetearyl Alcohol": "1.6",
+   "Isopropyl Myristate": "5.65",
+   "Glycerin": "2.70",
+   "Dimethicone": "1.29",
+   "Allantoin": "0.2",
+   "Phenoxyethanol": "0.72",
+   "Ethylhexylglycerin": "0.08"
+  },
+  "unlisted": []
+ },
+ {
+  "code": "P-017",
+  "name": "Rossetto Tiglio",
+  "template": "lipstick",
+  "kind": "lipstick",
+  "children_u3": false,
+  "spray": false,
+  "professional": false,
+  "date": "2026-11-01",
+  "lines": [
+   {
+    "text": "Ricinus Communis Seed Oil",
+    "pct": "48.87",
+    "function": "emolliente"
+   },
+   {
+    "text": "Octyldodecanol",
+    "pct": "20.72",
+    "function": "emolliente"
+   },
+   {
+    "text": "Cera Alba",
+    "pct": "11.71",
+    "function": "strutturante"
+   },
+   {
+    "text": "Copernicia Cerifera Cera",
+    "pct": "6.60",
+    "function": "strutturante"
+   },
+   {
+    "text": "Hydrogenated Polyisobutene",
+    "pct": "10.80",
+    "function": "emolliente"
+   },
+   {
+    "text": "Tocopherol",
+    "pct": "0.5",
+    "function": "antiossidante"
+   },
+   {
+    "text": "Sodium Hyaluronate",
+    "pct": "0.3",
+    "function": ""
+   }
+  ],
+  "label_it": "Rossetto Tiglio\nIngredienti: Ricinus Communis Seed Oil, Octyldodecanol, Cera Alba, Hydrogenated Polyisobutene, Copernicia Cerifera Cera, Sodium Hyaluronate, Tocopherol",
+  "inci_label": "Ricinus Communis Seed Oil, Octyldodecanol, Cera Alba, Hydrogenated Polyisobutene, Copernicia Cerifera Cera, Sodium Hyaluronate, Tocopherol",
+  "truth": [
+   {
+    "cls": "formula_sum",
+    "text": ""
+   }
+  ],
+  "faults": [
+   "sum_off",
+   "formula_sum"
+  ],
+  "true_pct": {
+   "Ricinus Communis Seed Oil": "48.87",
+   "Octyldodecanol": "20.72",
+   "Cera Alba": "11.71",
+   "Copernicia Cerifera Cera": "6.60",
+   "Hydrogenated Polyisobutene": "10.80",
+   "Tocopherol": "0.5",
+   "Sodium Hyaluronate": "0.3"
+  },
+  "unlisted": [
+   "Sodium Hyaluronate"
+  ]
+ },
+ {
+  "code": "P-018",
+  "name": "Gel unghie UV Vela",
+  "template": "nail_gel",
+  "kind": "nail_gel",
+  "children_u3": false,
+  "spray": false,
+  "professional": true,
+  "date": "2026-11-01",
+  "lines": [
+   {
+    "text": "RM-109",
+    "pct": "92",
+    "function": ""
+   },
+   {
+    "text": "Isododecane",
+    "pct": "5",
+    "function": "solvente"
+   },
+   {
+    "text": "RM-108",
+    "pct": "3",
+    "function": ""
+   }
+  ],
+  "label_it": "Gel unghie UV Vela\nIngredienti: Di-HEMA Trimethylhexyl Dicarbamate, HEMA, Isododecane, Trimethylbenzoyl Diphenylphosphine Oxide\nSolo per uso professionale.\nPuò causare una reazione allergica.\nSolo per uso professionale.",
+  "inci_label": "Di-HEMA Trimethylhexyl Dicarbamate, HEMA, Isododecane, Trimethylbenzoyl Diphenylphosphine Oxide",
+  "truth": [
+   {
+    "cls": "prohibited",
+    "text": "Trimethylbenzoyl Diphenylphosphine Oxide"
+   }
+  ],
+  "faults": [
+   "prohibited_tpo"
+  ],
+  "true_pct": {
+   "Di-HEMA Trimethylhexyl Dicarbamate": "64.4",
+   "HEMA": "27.6",
+   "Isododecane": "5",
+   "Trimethylbenzoyl Diphenylphosphine Oxide": "3"
+  },
+  "unlisted": []
+ },
+ {
+  "code": "P-019",
+  "name": "Rossetto Zefiro",
+  "template": "lipstick",
+  "kind": "lipstick",
+  "children_u3": false,
+  "spray": false,
+  "professional": false,
+  "date": "2026-11-01",
+  "lines": [
+   {
+    "text": "Ricinus Communis Seed Oil",
+    "pct": "48.48",
+    "function": "emolliente"
+   },
+   {
+    "text": "Octyldodecanol",
+    "pct": "21.87",
+    "function": "emolliente"
+   },
+   {
+    "text": "Cera Alba",
+    "pct": "13.80",
+    "function": "strutturante"
+   },
+   {
+    "text": "Copernicia Cerifera Cera",
+    "pct": "5.32",
+    "function": "strutturante"
+   },
+   {
+    "text": "Hydrogenated Polyisobutene",
+    "pct": "9.53",
+    "function": "emolliente"
+   },
+   {
+    "text": "Tocopherol",
+    "pct": "0.5",
+    "function": "antiossidante"
+   },
+   {
+    "text": "Lactic Acid",
+    "pct": "0.5",
+    "function": ""
+   }
+  ],
+  "label_it": "Rossetto Zefiro\nIngredienti: Ricinus Communis Seed Oil, Octyldodecanol, Cera Alba, Hydrogenated Polyisobutene, Copernicia Cerifera Cera, Lactic Acid, Tocopherol",
+  "inci_label": "Ricinus Communis Seed Oil, Octyldodecanol, Cera Alba, Hydrogenated Polyisobutene, Copernicia Cerifera Cera, Lactic Acid, Tocopherol",
+  "truth": [],
+  "faults": [
+   "plain_unlisted"
+  ],
+  "true_pct": {
+   "Ricinus Communis Seed Oil": "48.48",
+   "Octyldodecanol": "21.87",
+   "Cera Alba": "13.80",
+   "Copernicia Cerifera Cera": "5.32",
+   "Hydrogenated Polyisobutene": "9.53",
+   "Tocopherol": "0.5",
+   "Lactic Acid": "0.5"
+  },
+  "unlisted": [
+   "Lactic Acid"
+  ]
+ },
+ {
+  "code": "P-020",
+  "name": "Latte solare SPF 30 Ambra",
+  "template": "sunscreen",
+  "kind": "sunscreen",
+  "children_u3": false,
+  "spray": false,
+  "professional": false,
+  "date": "2026-11-01",
+  "lines": [
+   {
+    "text": "Aqua",
+    "pct": "72.41",
+    "function": "solvente"
+   },
+   {
+    "text": "RM-106",
+    "pct": "4",
+    "function": ""
+   },
+   {
+    "text": "Caprylic/Capric Triglyceride",
+    "pct": "5.69",
+    "function": "emolliente"
+   },
+   {
+    "text": "RM-111",
+    "pct": "8",
+    "function": ""
+   },
+   {
+    "text": "RM-110",
+    "pct": "5",
+    "function": ""
+   },
+   {
+    "text": "Glycerin",
+    "pct": "3.30",
+    "function": "umettante"
+   },
+   {
+    "text": "Xanthan Gum",
+    "pct": "0.3",
+    "function": "viscosizzante"
+   },
+   {
+    "text": "RM-101",
+    "pct": "0.8",
+    "function": ""
+   },
+   {
+    "text": "Estratto di Radice Lunare",
+    "pct": "0.5",
+    "function": ""
+   }
+  ],
+  "label_it": "Latte solare SPF 30 Ambra\nIngredienti: Aqua, Octocrylene, Caprylic/Capric Triglyceride, Homosalate, Glycerin, Glyceryl Stearate, Cetearyl Alcohol, Xanthan Gum, Ethylhexylglycerin, Phenoxyethanol, Estratto di Radice Lunare",
+  "inci_label": "Aqua, Octocrylene, Caprylic/Capric Triglyceride, Homosalate, Glycerin, Glyceryl Stearate, Cetearyl Alcohol, Xanthan Gum, Ethylhexylglycerin, Phenoxyethanol, Estratto di Radice Lunare",
+  "truth": [],
+  "faults": [
+   "plain_unlisted"
+  ],
+  "true_pct": {
+   "Aqua": "72.41",
+   "Glyceryl Stearate": "2.4",
+   "Cetearyl Alcohol": "1.6",
+   "Caprylic/Capric Triglyceride": "5.69",
+   "Octocrylene": "8",
+   "Homosalate": "5",
+   "Glycerin": "3.30",
+   "Xanthan Gum": "0.3",
+   "Phenoxyethanol": "0.72",
+   "Ethylhexylglycerin": "0.08",
+   "Estratto di Radice Lunare": "0.5"
+  },
+  "unlisted": [
+   "Estratto di Radice Lunare"
+  ]
+ },
+ {
+  "code": "P-021",
+  "name": "Shampoo Aurora",
+  "template": "shampoo",
+  "kind": "shampoo",
+  "children_u3": false,
+  "spray": false,
+  "professional": false,
+  "date": "2026-11-01",
+  "lines": [
+   {
+    "text": "Aqua",
+    "pct": "57.20",
+    "function": "solvente"
+   },
+   {
+    "text": "RM-103",
+    "pct": "30",
+    "function": ""
+   },
+   {
+    "text": "RM-104",
+    "pct": "10",
+    "function": ""
+   },
+   {
+    "text": "Sodium Chloride",
+    "pct": "1.20",
+    "function": "viscosizzante"
+   },
+   {
+    "text": "Citric Acid",
+    "pct": "0.3",
+    "function": "regolatore di pH"
+   },
+   {
+    "text": "RM-101",
+    "pct": "0.8",
+    "function": ""
+   },
+   {
+    "text": "Panthenol",
+    "pct": "0.5",
+    "function": "condizionante"
+   }
+  ],
+  "label_it": "Shampoo Aurora\nIngredienti: Aqua, Sodium Laureth Sulfate, Cocamidopropyl Betaine, Sodium Chloride, Ethylhexylglycerin, Panthenol, Phenoxyethanol, Citric Acid",
+  "inci_label": "Aqua, Sodium Laureth Sulfate, Cocamidopropyl Betaine, Sodium Chloride, Ethylhexylglycerin, Panthenol, Phenoxyethanol, Citric Acid",
+  "truth": [],
+  "faults": [],
+  "true_pct": {
+   "Aqua": "86.10",
+   "Sodium Laureth Sulfate": "8.1",
+   "Cocamidopropyl Betaine": "3",
+   "Sodium Chloride": "1.20",
+   "Citric Acid": "0.3",
+   "Phenoxyethanol": "0.72",
+   "Ethylhexylglycerin": "0.08",
+   "Panthenol": "0.5"
+  },
+  "unlisted": []
+ },
+ {
+  "code": "P-022",
+  "name": "Rossetto Brezza",
+  "template": "lipstick",
+  "kind": "lipstick",
+  "children_u3": false,
+  "spray": false,
+  "professional": false,
+  "date": "2026-11-01",
+  "lines": [
+   {
+    "text": "Ricinus Communis Seed Oil",
+    "pct": "48.56",
+    "function": "emolliente"
+   },
+   {
+    "text": "Octyldodecanol",
+    "pct": "22.34",
+    "function": "emolliente"
+   },
+   {
+    "text": "Cera Alba",
+    "pct": "11.16",
+    "function": "strutturante"
+   },
+   {
+    "text": "Copernicia Cerifera Cera",
+    "pct": "6.54",
+    "function": "strutturante"
+   },
+   {
+    "text": "Hydrogenated Polyisobutene",
+    "pct": "10.40",
+    "function": "emolliente"
+   },
+   {
+    "text": "Tocopherol",
+    "pct": "0.5",
+    "function": "antiossidante"
+   }
+  ],
+  "label_it": "Rossetto Brezza\nIngredienti: Ricinus Communis Seed Oil, Octyldodecanol, Cera Alba, Hydrogenated Polyisobutene, Copernicia Cerifera Cera, Tocopherol",
+  "inci_label": "Ricinus Communis Seed Oil, Octyldodecanol, Cera Alba, Hydrogenated Polyisobutene, Copernicia Cerifera Cera, Tocopherol",
+  "truth": [
+   {
+    "cls": "formula_sum",
+    "text": ""
+   }
+  ],
+  "faults": [
+   "sum_off",
+   "formula_sum"
+  ],
+  "true_pct": {
+   "Ricinus Communis Seed Oil": "48.56",
+   "Octyldodecanol": "22.34",
+   "Cera Alba": "11.16",
+   "Copernicia Cerifera Cera": "6.54",
+   "Hydrogenated Polyisobutene": "10.40",
+   "Tocopherol": "0.5"
+  },
+  "unlisted": []
+ },
+ {
+  "code": "P-023",
+  "name": "Rossetto Corallo",
+  "template": "lipstick",
+  "kind": "lipstick",
+  "children_u3": false,
+  "spray": false,
+  "professional": false,
+  "date": "2026-11-01",
+  "lines": [
+   {
+    "text": "Ricinus Communis Seed Oil",
+    "pct": "51.20",
+    "function": "emolliente"
+   },
+   {
+    "text": "Octyldodecanol",
+    "pct": "19.82",
+    "function": "emolliente"
+   },
+   {
+    "text": "Cera Alba",
+    "pct": "12.36",
+    "function": "strutturante"
+   },
+   {
+    "text": "Copernicia Cerifera Cera",
+    "pct": "5.49",
+    "function": "strutturante"
+   },
+   {
+    "text": "Hydrogenated Polyisobutene",
+    "pct": "9.83",
+    "function": "emolliente"
+   },
+   {
+    "text": "Tocopherol",
+    "pct": "0.5",
+    "function": "antiossidante"
+   },
+   {
+    "text": "Disodium EDTA",
+    "pct": "0.3",
+    "function": ""
+   }
+  ],
+  "label_it": "Rossetto Corallo\nIngredienti: Ricinus Communis Seed Oil, Octyldodecanol, Cera Alba, Hydrogenated Polyisobutene, Copernicia Cerifera Cera, Tocopherol, Disodium EDTA",
+  "inci_label": "Ricinus Communis Seed Oil, Octyldodecanol, Cera Alba, Hydrogenated Polyisobutene, Copernicia Cerifera Cera, Tocopherol, Disodium EDTA",
+  "truth": [
+   {
+    "cls": "formula_sum",
+    "text": ""
+   }
+  ],
+  "faults": [
+   "sum_off",
+   "formula_sum"
+  ],
+  "true_pct": {
+   "Ricinus Communis Seed Oil": "51.20",
+   "Octyldodecanol": "19.82",
+   "Cera Alba": "12.36",
+   "Copernicia Cerifera Cera": "5.49",
+   "Hydrogenated Polyisobutene": "9.83",
+   "Tocopherol": "0.5",
+   "Disodium EDTA": "0.3"
+  },
+  "unlisted": [
+   "Disodium EDTA"
+  ]
+ },
+ {
+  "code": "P-024",
+  "name": "Lozione corpo Duna",
+  "template": "body_lotion",
+  "kind": "body_lotion",
+  "children_u3": false,
+  "spray": false,
+  "professional": false,
+  "date": "2026-11-01",
+  "lines": [
+   {
+    "text": "Aqua",
+    "pct": "83.38",
+    "function": "solvente"
+   },
+   {
+    "text": "RM-106",
+    "pct": "4",
+    "function": ""
+   },
+   {
+    "text": "Isopropyl Myristate",
+    "pct": "4.79",
+    "function": "emolliente"
+   },
+   {
+    "text": "Glycerin",
+    "pct": "3.31",
+    "function": "umettante"
+   },
+   {
+    "text": "Dimethicone",
+    "pct": "1.32",
+    "function": "emolliente"
+   },
+   {
+    "text": "Allantoin",
+    "pct": "0.2",
+    "function": "lenitivo"
+   },
+   {
+    "text": "RM-101",
+    "pct": "0.8",
+    "function": ""
+   },
+   {
+    "text": "Sodium Benzoate",
+    "pct": "0.8",
+    "function": "conservante"
+   },
+   {
+    "text": "Benzyl Alcohol",
+    "pct": "1.4",
+    "function": "conservante"
+   }
+  ],
+  "label_it": "Lozione corpo Duna\nIngredienti: Aqua, Isopropyl Myristate, Glycerin, Glyceryl Stearate, Cetearyl Alcohol, Benzyl Alcohol, Dimethicone, Allantoin, Phenoxyethanol, Ethylhexylglycerin, Sodium Benzoate",
+  "inci_label": "Aqua, Isopropyl Myristate, Glycerin, Glyceryl Stearate, Cetearyl Alcohol, Benzyl Alcohol, Dimethicone, Allantoin, Phenoxyethanol, Ethylhexylglycerin, Sodium Benzoate",
+  "truth": [
+   {
+    "cls": "over_limit",
+    "text": "Sodium Benzoate"
+   },
+   {
+    "cls": "over_limit",
+    "text": "Benzyl Alcohol"
+   }
+  ],
+  "faults": [
+   "over_sodium_benzoate",
+   "over_benzyl_alcohol"
+  ],
+  "true_pct": {
+   "Aqua": "83.38",
+   "Glyceryl Stearate": "2.4",
+   "Cetearyl Alcohol": "1.6",
+   "Isopropyl Myristate": "4.79",
+   "Glycerin": "3.31",
+   "Dimethicone": "1.32",
+   "Allantoin": "0.2",
+   "Phenoxyethanol": "0.72",
+   "Ethylhexylglycerin": "0.08",
+   "Sodium Benzoate": "0.8",
+   "Benzyl Alcohol": "1.4"
+  },
+  "unlisted": []
+ },
+ {
+  "code": "P-025",
+  "name": "Doccia crema Estate",
+  "template": "shower_gel",
+  "kind": "shower_gel",
+  "children_u3": false,
+  "spray": false,
+  "professional": false,
+  "date": "2026-11-01",
+  "lines": [
+   {
+    "text": "Aqua",
+    "pct": "52.92",
+    "function": "solvente"
+   },
+   {
+    "text": "RM-103",
+    "pct": "35",
+    "function": ""
+   },
+   {
+    "text": "RM-104",
+    "pct": "8",
+    "function": ""
+   },
+   {
+    "text": "Glycerin",
+    "pct": "1.77",
+    "function": "umettante"
+   },
+   {
+    "text": "Sodium Chloride",
+    "pct": "1.01",
+    "function": "viscosizzante"
+   },
+   {
+    "text": "RM-101",
+    "pct": "0.9",
+    "function": ""
+   },
+   {
+    "text": "Citric Acid",
+    "pct": "0.2",
+    "function": "regolatore di pH"
+   },
+   {
+    "text": "Chlorfenesin",
+    "pct": "0.2",
+    "function": "conservante"
+   }
+  ],
+  "label_it": "Doccia crema Estate\nIngredienti: Aqua, Sodium Laureth Sulfate, Cocamidopropyl Betaine, Glycerin, Sodium Chloride, Ethylhexylglycerin, Citric Acid, Phenoxyethanol, Chlorfenesin",
+  "inci_label": "Aqua, Sodium Laureth Sulfate, Cocamidopropyl Betaine, Glycerin, Sodium Chloride, Ethylhexylglycerin, Citric Acid, Phenoxyethanol, Chlorfenesin",
+  "truth": [
+   {
+    "cls": "unknown",
+    "text": "Chlorfenesin"
+   }
+  ],
+  "faults": [
+   "unknown_typo"
+  ],
+  "true_pct": {
+   "Aqua": "84.07",
+   "Sodium Laureth Sulfate": "9.45",
+   "Cocamidopropyl Betaine": "2.4",
+   "Glycerin": "1.77",
+   "Sodium Chloride": "1.01",
+   "Phenoxyethanol": "0.81",
+   "Ethylhexylglycerin": "0.09",
+   "Citric Acid": "0.2",
+   "Chlorfenesin": "0.2"
+  },
+  "unlisted": []
+ },
+ {
+  "code": "P-026",
+  "name": "Gel unghie UV Fiordo",
+  "template": "nail_gel",
+  "kind": "nail_gel",
+  "children_u3": false,
+  "spray": false,
+  "professional": true,
+  "date": "2026-11-01",
+  "lines": [
+   {
+    "text": "RM-109",
+    "pct": "92",
+    "function": ""
+   },
+   {
+    "text": "Isododecane",
+    "pct": "7.7",
+    "function": "solvente"
+   },
+   {
+    "text": "Cetyl Alcohol",
+    "pct": "0.3",
+    "function": ""
+   }
+  ],
+  "label_it": "Gel unghie UV Fiordo\nIngredienti: Di-HEMA Trimethylhexyl Dicarbamate, HEMA, Isododecane, Cetyl Alcohol\nSolo per uso professionale.\nPuò causare una reazione allergica.",
+  "inci_label": "Di-HEMA Trimethylhexyl Dicarbamate, HEMA, Isododecane, Cetyl Alcohol",
+  "truth": [],
+  "faults": [],
+  "true_pct": {
+   "Di-HEMA Trimethylhexyl Dicarbamate": "64.4",
+   "HEMA": "27.6",
+   "Isododecane": "7.7",
+   "Cetyl Alcohol": "0.3"
+  },
+  "unlisted": [
+   "Cetyl Alcohol"
+  ]
+ },
+ {
+  "code": "P-027",
+  "name": "Crema viso Giada",
+  "template": "face_cream",
+  "kind": "face_cream",
+  "children_u3": false,
+  "spray": false,
+  "professional": false,
+  "date": "2026-11-01",
+  "lines": [
+   {
+    "text": "Aqua",
+    "pct": "76.39",
+    "function": "solvente"
+   },
+   {
+    "text": "RM-106",
+    "pct": "5",
+    "function": ""
+   },
+   {
+    "text": "Caprylic/Capric Triglyceride",
+    "pct": "8.62",
+    "function": "emolliente"
+   },
+   {
+    "text": "Glycerin",
+    "pct": "3.66",
+    "function": "umettante"
+   },
+   {
+    "text": "Butyrospermum Parkii Butter",
+    "pct": "2.23",
+    "function": "emolliente"
+   },
+   {
+    "text": "Niacinamide",
+    "pct": "2.20",
+    "function": "condizionante"
+   },
+   {
+    "text": "Tocopherol",
+    "pct": "0.5",
+    "function": "antiossidante"
+   },
+   {
+    "text": "Xanthan Gum",
+    "pct": "0.3",
+    "function": "viscosizzante"
+   },
+   {
+    "text": "RM-101",
+    "pct": "0.9",
+    "function": ""
+   },
+   {
+    "text": "Chlorphenesin",
+    "pct": "0.2",
+    "function": ""
+   }
+  ],
+  "label_it": "Crema viso Giada\nIngredienti: Aqua, Caprylic/Capric Triglyceride, Glycerin, Glyceryl Stearate, Butyrospermum Parkii Butter, Niacinamide, Cetearyl Alcohol, Ethylhexylglycerin, Phenoxyethanol, Xanthan Gum, Chlorphenesin, Tocopherol",
+  "inci_label": "Aqua, Caprylic/Capric Triglyceride, Glycerin, Glyceryl Stearate, Butyrospermum Parkii Butter, Niacinamide, Cetearyl Alcohol, Ethylhexylglycerin, Phenoxyethanol, Xanthan Gum, Chlorphenesin, Tocopherol",
+  "truth": [
+   {
+    "cls": "unknown",
+    "text": "Chlorphenesin"
+   }
+  ],
+  "faults": [
+   "unknown_function"
+  ],
+  "true_pct": {
+   "Aqua": "76.39",
+   "Glyceryl Stearate": "3",
+   "Cetearyl Alcohol": "2",
+   "Caprylic/Capric Triglyceride": "8.62",
+   "Glycerin": "3.66",
+   "Butyrospermum Parkii Butter": "2.23",
+   "Niacinamide": "2.20",
+   "Tocopherol": "0.5",
+   "Xanthan Gum": "0.3",
+   "Phenoxyethanol": "0.81",
+   "Ethylhexylglycerin": "0.09",
+   "Chlorphenesin": "0.2"
+  },
+  "unlisted": []
+ },
+ {
+  "code": "P-028",
+  "name": "Crema viso Iris",
+  "template": "face_cream",
+  "kind": "face_cream",
+  "children_u3": false,
+  "spray": false,
+  "professional": false,
+  "date": "2026-11-01",
+  "lines": [
+   {
+    "text": "Aqua",
+    "pct": "75.30",
+    "function": "solvente"
+   },
+   {
+    "text": "RM-106",
+    "pct": "5",
+    "function": ""
+   },
+   {
+    "text": "Caprylic/Capric Triglyceride",
+    "pct": "8.05",
+    "function": "emolliente"
+   },
+   {
+    "text": "Glycerin",
+    "pct": "3.62",
+    "function": "umettante"
+   },
+   {
+    "text": "Butyrospermum Parkii Butter",
+    "pct": "2.08",
+    "function": "emolliente"
+   },
+   {
+    "text": "Niacinamide",
+    "pct": "1.75",
+    "function": "condizionante"
+   },
+   {
+    "text": "Tocopherol",
+    "pct": "0.5",
+    "function": "antiossidante"
+   },
+   {
+    "text": "Xanthan Gum",
+    "pct": "0.3",
+    "function": "viscosizzante"
+   },
+   {
+    "text": "RM-101",
+    "pct": "0.9",
+    "function": ""
+   },
+   {
+    "text": "Salicylic Acid",
+    "pct": "2.5",
+    "function": "esfoliante"
+   }
+  ],
+  "label_it": "Crema viso Iris\nIngredienti: Aqua, Caprylic/Capric Triglyceride, Glycerin, Glyceryl Stearate, Salicylic Acid, Butyrospermum Parkii Butter, Cetearyl Alcohol, Niacinamide, Phenoxyethanol, Xanthan Gum, Ethylhexylglycerin, Tocopherol\nDa non usare per i bambini al di sotto di 3 anni",
+  "inci_label": "Aqua, Caprylic/Capric Triglyceride, Glycerin, Glyceryl Stearate, Salicylic Acid, Butyrospermum Parkii Butter, Cetearyl Alcohol, Niacinamide, Phenoxyethanol, Xanthan Gum, Ethylhexylglycerin, Tocopherol",
+  "truth": [
+   {
+    "cls": "over_limit",
+    "text": "Salicylic Acid"
+   }
+  ],
+  "faults": [
+   "over_salicylic"
+  ],
+  "true_pct": {
+   "Aqua": "75.30",
+   "Glyceryl Stearate": "3",
+   "Cetearyl Alcohol": "2",
+   "Caprylic/Capric Triglyceride": "8.05",
+   "Glycerin": "3.62",
+   "Butyrospermum Parkii Butter": "2.08",
+   "Niacinamide": "1.75",
+   "Tocopherol": "0.5",
+   "Xanthan Gum": "0.3",
+   "Phenoxyethanol": "0.81",
+   "Ethylhexylglycerin": "0.09",
+   "Salicylic Acid": "2.5"
+  },
+  "unlisted": []
+ },
+ {
+  "code": "P-029",
+  "name": "Lozione corpo Lago",
+  "template": "body_lotion",
+  "kind": "body_lotion",
+  "children_u3": false,
+  "spray": false,
+  "professional": false,
+  "date": "2026-11-01",
+  "lines": [
+   {
+    "text": "Aqua",
+    "pct": "85.48",
+    "function": "solvente"
+   },
+   {
+    "text": "RM-106",
+    "pct": "4",
+    "function": ""
+   },
+   {
+    "text": "Isopropyl Myristate",
+    "pct": "4.34",
+    "function": "emolliente"
+   },
+   {
+    "text": "Glycerin",
+    "pct": "3.06",
+    "function": "umettante"
+   },
+   {
+    "text": "Dimethicone",
+    "pct": "1.62",
+    "function": "emolliente"
+   },
+   {
+    "text": "Allantoin",
+    "pct": "0.2",
+    "function": "lenitivo"
+   },
+   {
+    "text": "RM-101",
+    "pct": "0.8",
+    "function": ""
+   },
+   {
+    "text": "Chlorphenesin",
+    "pct": "0.2",
+    "function": ""
+   },
+   {
+    "text": "Sodium Citrate",
+    "pct": "0.3",
+    "function": ""
+   }
+  ],
+  "label_it": "Lozione corpo Lago\nIngredienti: Aqua, Isopropyl Myristate, Glycerin, Glyceryl Stearate, Dimethicone, Cetearyl Alcohol, Sodium Citrate, Ethylhexylglycerin, Allantoin, Phenoxyethanol, Chlorphenesin",
+  "inci_label": "Aqua, Isopropyl Myristate, Glycerin, Glyceryl Stearate, Dimethicone, Cetearyl Alcohol, Sodium Citrate, Ethylhexylglycerin, Allantoin, Phenoxyethanol, Chlorphenesin",
+  "truth": [
+   {
+    "cls": "unknown",
+    "text": "Chlorphenesin"
+   }
+  ],
+  "faults": [
+   "unknown_function"
+  ],
+  "true_pct": {
+   "Aqua": "85.48",
+   "Glyceryl Stearate": "2.4",
+   "Cetearyl Alcohol": "1.6",
+   "Isopropyl Myristate": "4.34",
+   "Glycerin": "3.06",
+   "Dimethicone": "1.62",
+   "Allantoin": "0.2",
+   "Phenoxyethanol": "0.72",
+   "Ethylhexylglycerin": "0.08",
+   "Chlorphenesin": "0.2",
+   "Sodium Citrate": "0.3"
+  },
+  "unlisted": [
+   "Sodium Citrate"
+  ]
+ },
+ {
+  "code": "P-030",
+  "name": "Doccia crema Menta",
+  "template": "shower_gel",
+  "kind": "shower_gel",
+  "children_u3": false,
+  "spray": false,
+  "professional": false,
+  "date": "2026-11-01",
+  "lines": [
+   {
+    "text": "Aqua",
+    "pct": "52.46",
+    "function": "solvente"
+   },
+   {
+    "text": "RM-103",
+    "pct": "35",
+    "function": ""
+   },
+   {
+    "text": "RM-104",
+    "pct": "8",
+    "function": ""
+   },
+   {
+    "text": "Glycerin",
+    "pct": "1.97",
+    "function": "umettante"
+   },
+   {
+    "text": "Sodium Chloride",
+    "pct": "0.87",
+    "function": "viscosizzante"
+   },
+   {
+    "text": "RM-101",
+    "pct": "0.9",
+    "function": ""
+   },
+   {
+    "text": "Citric Acid",
+    "pct": "0.2",
+    "function": "regolatore di pH"
+   },
+   {
+    "text": "RM-105",
+    "pct": "0.6",
+    "function": ""
+   }
+  ],
+  "label_it": "Doccia crema Menta\nIngredienti: Aqua, Sodium Laureth Sulfate, Cocamidopropyl Betaine, Glycerin, Phenoxyethanol, Linalool, Geraniol, Ethylhexylglycerin, Sodium Chloride, Parfum, Citric Acid",
+  "inci_label": "Aqua, Sodium Laureth Sulfate, Cocamidopropyl Betaine, Glycerin, Phenoxyethanol, Linalool, Geraniol, Ethylhexylglycerin, Sodium Chloride, Parfum, Citric Acid",
+  "truth": [],
+  "faults": [
+   "clean_fragrance_listed"
+  ],
+  "true_pct": {
+   "Aqua": "83.61",
+   "Sodium Laureth Sulfate": "9.45",
+   "Cocamidopropyl Betaine": "2.4",
+   "Glycerin": "1.97",
+   "Sodium Chloride": "0.87",
+   "Phenoxyethanol": "0.81",
+   "Ethylhexylglycerin": "0.09",
+   "Citric Acid": "0.2",
+   "Parfum": "0.582",
+   "Linalool": "0.012",
+   "Geraniol": "0.006"
+  },
+  "unlisted": []
+ },
+ {
+  "code": "P-031",
+  "name": "Crema viso Neve",
+  "template": "face_cream",
+  "kind": "face_cream",
+  "children_u3": false,
+  "spray": false,
+  "professional": false,
+  "date": "2026-11-01",
+  "lines": [
+   {
+    "text": "Aqua",
+    "pct": "76.27",
+    "function": "solvente"
+   },
+   {
+    "text": "RM-106",
+    "pct": "5",
+    "function": ""
+   },
+   {
+    "text": "Caprylic/Capric Triglyceride",
+    "pct": "8.38",
+    "function": "emolliente"
+   },
+   {
+    "text": "Glycerin",
+    "pct": "4.34",
+    "function": "umettante"
+   },
+   {
+    "text": "Butyrospermum Parkii Butter",
+    "pct": "2.10",
+    "function": "emolliente"
+   },
+   {
+    "text": "Niacinamide",
+    "pct": "2.21",
+    "function": "condizionante"
+   },
+   {
+    "text": "Tocopherol",
+    "pct": "0.5",
+    "function": "antiossidante"
+   },
+   {
+    "text": "Xanthan Gum",
+    "pct": "0.3",
+    "function": "viscosizzante"
+   },
+   {
+    "text": "RM-101",
+    "pct": "0.9",
+    "function": ""
+   }
+  ],
+  "label_it": "Crema viso Neve\nIngredienti: Aqua, Caprylic/Capric Triglyceride, Glycerin, Glyceryl Stearate, Niacinamide, Butyrospermum Parkii Butter, Cetearyl Alcohol, Ethylhexylglycerin, Phenoxyethanol, Xanthan Gum, Tocopherol",
+  "inci_label": "Aqua, Caprylic/Capric Triglyceride, Glycerin, Glyceryl Stearate, Niacinamide, Butyrospermum Parkii Butter, Cetearyl Alcohol, Ethylhexylglycerin, Phenoxyethanol, Xanthan Gum, Tocopherol",
+  "truth": [],
+  "faults": [],
+  "true_pct": {
+   "Aqua": "76.27",
+   "Glyceryl Stearate": "3",
+   "Cetearyl Alcohol": "2",
+   "Caprylic/Capric Triglyceride": "8.38",
+   "Glycerin": "4.34",
+   "Butyrospermum Parkii Butter": "2.10",
+   "Niacinamide": "2.21",
+   "Tocopherol": "0.5",
+   "Xanthan Gum": "0.3",
+   "Phenoxyethanol": "0.81",
+   "Ethylhexylglycerin": "0.09"
+  },
+  "unlisted": []
+ },
+ {
+  "code": "P-032",
+  "name": "Lozione corpo bimbi Oliva",
+  "template": "body_lotion_baby",
+  "kind": "body_lotion",
+  "children_u3": true,
+  "spray": false,
+  "professional": false,
+  "date": "2026-11-01",
+  "lines": [
+   {
+    "text": "Aqua",
+    "pct": "88.62",
+    "function": "solvente"
+   },
+   {
+    "text": "RM-106",
+    "pct": "4",
+    "function": ""
+   },
+   {
+    "text": "Glycerin",
+    "pct": "2.76",
+    "function": "umettante"
+   },
+   {
+    "text": "Butyrospermum Parkii Butter",
+    "pct": "3.02",
+    "function": "emolliente"
+   },
+   {
+    "text": "Allantoin",
+    "pct": "0.2",
+    "function": "lenitivo"
+   },
+   {
+    "text": "RM-101",
+    "pct": "0.7",
+    "function": ""
+   },
+   {
+    "text": "Salicylic Acid",
+    "pct": "0.4",
+    "function": "esfoliante"
+   },
+   {
+    "text": "Cetyl Alcohol",
+    "pct": "0.3",
+    "function": ""
+   }
+  ],
+  "label_it": "Lozione corpo bimbi Oliva\nIngredienti: Aqua, Butyrospermum Parkii Butter, Glycerin, Glyceryl Stearate, Cetearyl Alcohol, Cetyl Alcohol, Salicylic Acid, Ethylhexylglycerin, Allantoin, Phenoxyethanol\nNot to be used for children under 3 years of age.",
+  "inci_label": "Aqua, Butyrospermum Parkii Butter, Glycerin, Glyceryl Stearate, Cetearyl Alcohol, Cetyl Alcohol, Salicylic Acid, Ethylhexylglycerin, Allantoin, Phenoxyethanol",
+  "truth": [
+   {
+    "cls": "condition",
+    "text": "Salicylic Acid"
+   }
+  ],
+  "faults": [
+   "condition_children"
+  ],
+  "true_pct": {
+   "Aqua": "88.62",
+   "Glyceryl Stearate": "2.4",
+   "Cetearyl Alcohol": "1.6",
+   "Glycerin": "2.76",
+   "Butyrospermum Parkii Butter": "3.02",
+   "Allantoin": "0.2",
+   "Phenoxyethanol": "0.63",
+   "Ethylhexylglycerin": "0.07",
+   "Salicylic Acid": "0.4",
+   "Cetyl Alcohol": "0.3"
+  },
+  "unlisted": [
+   "Cetyl Alcohol"
+  ]
+ },
+ {
+  "code": "P-033",
+  "name": "Lozione corpo Perla",
+  "template": "body_lotion",
+  "kind": "body_lotion",
+  "children_u3": false,
+  "spray": false,
+  "professional": false,
+  "date": "2026-11-01",
+  "lines": [
+   {
+    "text": "Aqua",
+    "pct": "84.58",
+    "function": "solvente"
+   },
+   {
+    "text": "RM-106",
+    "pct": "4",
+    "function": ""
+   },
+   {
+    "text": "Isopropyl Myristate",
+    "pct": "4.78",
+    "function": "emolliente"
+   },
+   {
+    "text": "Glycerin",
+    "pct": "3.36",
+    "function": "umettante"
+   },
+   {
+    "text": "Dimethicone",
+    "pct": "1.58",
+    "function": "emolliente"
+   },
+   {
+    "text": "Allantoin",
+    "pct": "0.2",
+    "function": "lenitivo"
+   },
+   {
+    "text": "RM-102",
+    "pct": "1.5",
+    "function": ""
+   }
+  ],
+  "label_it": "Lozione corpo Perla\nIngredienti: Aqua, Isopropyl Myristate, Glycerin, Glyceryl Stearate, Cetearyl Alcohol, Dimethicone, Phenoxyethanol, Allantoin",
+  "inci_label": "Aqua, Isopropyl Myristate, Glycerin, Glyceryl Stearate, Cetearyl Alcohol, Dimethicone, Phenoxyethanol, Allantoin",
+  "truth": [
+   {
+    "cls": "unknown",
+    "text": "Phenoxyethanol"
+   }
+  ],
+  "faults": [
+   "unknown_range"
+  ],
+  "true_pct": {
+   "Aqua": "84.58",
+   "Glyceryl Stearate": "2.4",
+   "Cetearyl Alcohol": "1.6",
+   "Isopropyl Myristate": "4.78",
+   "Glycerin": "3.36",
+   "Dimethicone": "1.58",
+   "Allantoin": "0.2",
+   "Phenoxyethanol": "1.2"
+  },
+  "unlisted": []
+ },
+ {
+  "code": "P-034",
+  "name": "Gel unghie UV Quarzo",
+  "template": "nail_gel",
+  "kind": "nail_gel",
+  "children_u3": false,
+  "spray": false,
+  "professional": true,
+  "date": "2026-11-01",
+  "lines": [
+   {
+    "text": "RM-109",
+    "pct": "92",
+    "function": ""
+   },
+   {
+    "text": "Isododecane",
+    "pct": "5",
+    "function": "solvente"
+   },
+   {
+    "text": "RM-108",
+    "pct": "3",
+    "function": ""
+   }
+  ],
+  "label_it": "Gel unghie UV Quarzo\nIngredienti: Di-HEMA Trimethylhexyl Dicarbamate, HEMA, Isododecane, Trimethylbenzoyl Diphenylphosphine Oxide\nSolo per uso professionale.\nPuò causare una reazione allergica.\nSolo per uso professionale.",
+  "inci_label": "Di-HEMA Trimethylhexyl Dicarbamate, HEMA, Isododecane, Trimethylbenzoyl Diphenylphosphine Oxide",
+  "truth": [
+   {
+    "cls": "prohibited",
+    "text": "Trimethylbenzoyl Diphenylphosphine Oxide"
+   }
+  ],
+  "faults": [
+   "prohibited_tpo"
+  ],
+  "true_pct": {
+   "Di-HEMA Trimethylhexyl Dicarbamate": "64.4",
+   "HEMA": "27.6",
+   "Isododecane": "5",
+   "Trimethylbenzoyl Diphenylphosphine Oxide": "3"
+  },
+  "unlisted": []
+ },
+ {
+  "code": "P-035",
+  "name": "Gel unghie UV Rugiada",
+  "template": "nail_gel",
+  "kind": "nail_gel",
+  "children_u3": false,
+  "spray": false,
+  "professional": true,
+  "date": "2026-11-01",
+  "lines": [
+   {
+    "text": "RM-109",
+    "pct": "92",
+    "function": ""
+   },
+   {
+    "text": "Isododecane",
+    "pct": "4.7",
+    "function": "solvente"
+   },
+   {
+    "text": "RM-108",
+    "pct": "3",
+    "function": ""
+   },
+   {
+    "text": "Lactic Acid",
+    "pct": "0.3",
+    "function": ""
+   }
+  ],
+  "label_it": "Gel unghie UV Rugiada\nIngredienti: Di-HEMA Trimethylhexyl Dicarbamate, HEMA, Isododecane, Trimethylbenzoyl Diphenylphosphine Oxide, Lactic Acid\nSolo per uso professionale.\nPuò causare una reazione allergica.\nSolo per uso professionale.",
+  "inci_label": "Di-HEMA Trimethylhexyl Dicarbamate, HEMA, Isododecane, Trimethylbenzoyl Diphenylphosphine Oxide, Lactic Acid",
+  "truth": [
+   {
+    "cls": "prohibited",
+    "text": "Trimethylbenzoyl Diphenylphosphine Oxide"
+   }
+  ],
+  "faults": [
+   "prohibited_tpo"
+  ],
+  "true_pct": {
+   "Di-HEMA Trimethylhexyl Dicarbamate": "64.4",
+   "HEMA": "27.6",
+   "Isododecane": "4.7",
+   "Trimethylbenzoyl Diphenylphosphine Oxide": "3",
+   "Lactic Acid": "0.3"
+  },
+  "unlisted": [
+   "Lactic Acid"
+  ]
+ },
+ {
+  "code": "P-036",
+  "name": "Latte solare SPF 30 Salvia",
+  "template": "sunscreen",
+  "kind": "sunscreen",
+  "children_u3": false,
+  "spray": false,
+  "professional": false,
+  "date": "2026-11-01",
+  "lines": [
+   {
+    "text": "Aqua",
+    "pct": "72.99",
+    "function": "solvente"
+   },
+   {
+    "text": "RM-106",
+    "pct": "4",
+    "function": ""
+   },
+   {
+    "text": "Caprylic/Capric Triglyceride",
+    "pct": "6.00",
+    "function": "emolliente"
+   },
+   {
+    "text": "RM-111",
+    "pct": "8",
+    "function": ""
+   },
+   {
+    "text": "RM-110",
+    "pct": "5",
+    "function": ""
+   },
+   {
+    "text": "Glycerin",
+    "pct": "2.91",
+    "function": "umettante"
+   },
+   {
+    "text": "Xanthan Gum",
+    "pct": "0.3",
+    "function": "viscosizzante"
+   },
+   {
+    "text": "RM-101",
+    "pct": "0.8",
+    "function": ""
+   }
+  ],
+  "label_it": "Latte solare SPF 30 Salvia\nIngredienti: Aqua, Octocrylene, Caprylic/Capric Triglyceride, Homosalate, Glycerin, Glyceryl Stearate, Cetearyl Alcohol, Phenoxyethanol, Xanthan Gum, Ethylhexylglycerin",
+  "inci_label": "Aqua, Octocrylene, Caprylic/Capric Triglyceride, Homosalate, Glycerin, Glyceryl Stearate, Cetearyl Alcohol, Phenoxyethanol, Xanthan Gum, Ethylhexylglycerin",
+  "truth": [],
+  "faults": [],
+  "true_pct": {
+   "Aqua": "72.99",
+   "Glyceryl Stearate": "2.4",
+   "Cetearyl Alcohol": "1.6",
+   "Caprylic/Capric Triglyceride": "6.00",
+   "Octocrylene": "8",
+   "Homosalate": "5",
+   "Glycerin": "2.91",
+   "Xanthan Gum": "0.3",
+   "Phenoxyethanol": "0.72",
+   "Ethylhexylglycerin": "0.08"
+  },
+  "unlisted": []
+ },
+ {
+  "code": "P-037",
+  "name": "Doccia crema Tiglio",
+  "template": "shower_gel",
+  "kind": "shower_gel",
+  "children_u3": false,
+  "spray": false,
+  "professional": false,
+  "date": "2026-11-01",
+  "lines": [
+   {
+    "text": "Aqua",
+    "pct": "52.67",
+    "function": "solvente"
+   },
+   {
+    "text": "RM-103",
+    "pct": "35",
+    "function": ""
+   },
+   {
+    "text": "RM-104",
+    "pct": "8",
+    "function": ""
+   },
+   {
+    "text": "Glycerin",
+    "pct": "1.82",
+    "function": "umettante"
+   },
+   {
+    "text": "Sodium Chloride",
+    "pct": "0.91",
+    "function": "viscosizzante"
+   },
+   {
+    "text": "RM-101",
+    "pct": "0.9",
+    "function": ""
+   },
+   {
+    "text": "Citric Acid",
+    "pct": "0.2",
+    "function": "regolatore di pH"
+   },
+   {
+    "text": "Phenoxyethanol",
+    "pct": "0.5",
+    "function": "conservante"
+   }
+  ],
+  "label_it": "Doccia crema Tiglio\nIngredienti: Aqua, Sodium Laureth Sulfate, Cocamidopropyl Betaine, Glycerin, Phenoxyethanol, Ethylhexylglycerin, Sodium Chloride, Citric Acid",
+  "inci_label": "Aqua, Sodium Laureth Sulfate, Cocamidopropyl Betaine, Glycerin, Phenoxyethanol, Ethylhexylglycerin, Sodium Chloride, Citric Acid",
+  "truth": [
+   {
+    "cls": "over_limit",
+    "text": "Phenoxyethanol"
+   }
+  ],
+  "faults": [
+   "over_phenoxyethanol"
+  ],
+  "true_pct": {
+   "Aqua": "83.82",
+   "Sodium Laureth Sulfate": "9.45",
+   "Cocamidopropyl Betaine": "2.4",
+   "Glycerin": "1.82",
+   "Sodium Chloride": "0.91",
+   "Phenoxyethanol": "1.31",
+   "Ethylhexylglycerin": "0.09",
+   "Citric Acid": "0.2"
+  },
+  "unlisted": []
+ },
+ {
+  "code": "P-038",
+  "name": "Lozione corpo bimbi Vela",
+  "template": "body_lotion_baby",
+  "kind": "body_lotion",
+  "children_u3": true,
+  "spray": false,
+  "professional": false,
+  "date": "2026-11-01",
+  "lines": [
+   {
+    "text": "Aqua",
+    "pct": "88.35",
+    "function": "solvente"
+   },
+   {
+    "text": "RM-106",
+    "pct": "4",
+    "function": ""
+   },
+   {
+    "text": "Glycerin",
+    "pct": "3.16",
+    "function": "umettante"
+   },
+   {
+    "text": "Butyrospermum Parkii Butter",
+    "pct": "2.89",
+    "function": "emolliente"
+   },
+   {
+    "text": "Allantoin",
+    "pct": "0.2",
+    "function": "lenitivo"
+   },
+   {
+    "text": "RM-101",
+    "pct": "0.7",
+    "function": ""
+   },
+   {
+    "text": "Salicylic Acid",
+    "pct": "0.4",
+    "function": "esfoliante"
+   },
+   {
+    "text": "Cetyl Alcohol",
+    "pct": "0.3",
+    "function": ""
+   }
+  ],
+  "label_it": "Lozione corpo bimbi Vela\nIngredienti: Aqua, Glycerin, Butyrospermum Parkii Butter, Glyceryl Stearate, Cetearyl Alcohol, Phenoxyethanol, Cetyl Alcohol, Allantoin, Salicylic Acid, Ethylhexylglycerin\nNot to be used for children under 3 years of age.",
+  "inci_label": "Aqua, Glycerin, Butyrospermum Parkii Butter, Glyceryl Stearate, Cetearyl Alcohol, Phenoxyethanol, Cetyl Alcohol, Allantoin, Salicylic Acid, Ethylhexylglycerin",
+  "truth": [
+   {
+    "cls": "condition",
+    "text": "Salicylic Acid"
+   }
+  ],
+  "faults": [
+   "condition_children"
+  ],
+  "true_pct": {
+   "Aqua": "88.35",
+   "Glyceryl Stearate": "2.4",
+   "Cetearyl Alcohol": "1.6",
+   "Glycerin": "3.16",
+   "Butyrospermum Parkii Butter": "2.89",
+   "Allantoin": "0.2",
+   "Phenoxyethanol": "0.63",
+   "Ethylhexylglycerin": "0.07",
+   "Salicylic Acid": "0.4",
+   "Cetyl Alcohol": "0.3"
+  },
+  "unlisted": [
+   "Cetyl Alcohol"
+  ]
+ },
+ {
+  "code": "P-039",
+  "name": "Gel unghie UV Zefiro",
+  "template": "nail_gel",
+  "kind": "nail_gel",
+  "children_u3": false,
+  "spray": false,
+  "professional": true,
+  "date": "2026-11-01",
+  "lines": [
+   {
+    "text": "RM-109",
+    "pct": "92",
+    "function": ""
+   },
+   {
+    "text": "Isododecane",
+    "pct": "5",
+    "function": "solvente"
+   },
+   {
+    "text": "RM-108",
+    "pct": "3",
+    "function": ""
+   }
+  ],
+  "label_it": "Gel unghie UV Zefiro\nIngredienti: Di-HEMA Trimethylhexyl Dicarbamate, HEMA, Isododecane, Trimethylbenzoyl Diphenylphosphine Oxide\nSolo per uso professionale.\nPuò causare una reazione allergica.\nSolo per uso professionale.",
+  "inci_label": "Di-HEMA Trimethylhexyl Dicarbamate, HEMA, Isododecane, Trimethylbenzoyl Diphenylphosphine Oxide",
+  "truth": [
+   {
+    "cls": "prohibited",
+    "text": "Trimethylbenzoyl Diphenylphosphine Oxide"
+   }
+  ],
+  "faults": [
+   "prohibited_tpo"
+  ],
+  "true_pct": {
+   "Di-HEMA Trimethylhexyl Dicarbamate": "64.4",
+   "HEMA": "27.6",
+   "Isododecane": "5",
+   "Trimethylbenzoyl Diphenylphosphine Oxide": "3"
+  },
+  "unlisted": []
+ },
+ {
+  "code": "P-040",
+  "name": "Shampoo Ambra",
+  "template": "shampoo",
+  "kind": "shampoo",
+  "children_u3": false,
+  "spray": false,
+  "professional": false,
+  "date": "2026-11-01",
+  "lines": [
+   {
+    "text": "Aqua",
+    "pct": "54.85",
+    "function": "solvente"
+   },
+   {
+    "text": "RM-103",
+    "pct": "30",
+    "function": ""
+   },
+   {
+    "text": "RM-104",
+    "pct": "10",
+    "function": ""
+   },
+   {
+    "text": "Sodium Chloride",
+    "pct": "1.05",
+    "function": "viscosizzante"
+   },
+   {
+    "text": "Citric Acid",
+    "pct": "0.3",
+    "function": "regolatore di pH"
+   },
+   {
+    "text": "RM-101",
+    "pct": "0.8",
+    "function": ""
+   },
+   {
+    "text": "Panthenol",
+    "pct": "0.5",
+    "function": "condizionante"
+   },
+   {
+    "text": "Salicylic Acid",
+    "pct": "1.5",
+    "function": "antiforfora"
+   },
+   {
+    "text": "RM-107",
+    "pct": "1",
+    "function": ""
+   }
+  ],
+  "label_it": "Shampoo Ambra\nIngredienti: Aqua, Sodium Laureth Sulfate, Cocamidopropyl Betaine, Salicylic Acid, Sodium Chloride, Citric Acid, Phenoxyethanol, Ethylhexylglycerin, Panthenol, Zinc Pyrithione\nDa non usare per i bambini al di sotto di 3 anni",
+  "inci_label": "Aqua, Sodium Laureth Sulfate, Cocamidopropyl Betaine, Salicylic Acid, Sodium Chloride, Citric Acid, Phenoxyethanol, Ethylhexylglycerin, Panthenol, Zinc Pyrithione",
+  "truth": [
+   {
+    "cls": "prohibited",
+    "text": "Zinc Pyrithione"
+   }
+  ],
+  "faults": [
+   "clean_salicylic_warning",
+   "prohibited_zinc_pyrithione"
+  ],
+  "true_pct": {
+   "Aqua": "84.27",
+   "Sodium Laureth Sulfate": "8.1",
+   "Cocamidopropyl Betaine": "3",
+   "Sodium Chloride": "1.05",
+   "Citric Acid": "0.3",
+   "Phenoxyethanol": "0.72",
+   "Ethylhexylglycerin": "0.08",
+   "Panthenol": "0.5",
+   "Salicylic Acid": "1.5",
+   "Zinc Pyrithione": "0.48"
+  },
+  "unlisted": []
+ },
+ {
+  "code": "P-041",
+  "name": "Lozione corpo bimbi Aurora",
+  "template": "body_lotion_baby",
+  "kind": "body_lotion",
+  "children_u3": true,
+  "spray": false,
+  "professional": false,
+  "date": "2026-11-01",
+  "lines": [
+   {
+    "text": "Aqua",
+    "pct": "89.23",
+    "function": "solvente"
+   },
+   {
+    "text": "RM-106",
+    "pct": "4",
+    "function": ""
+   },
+   {
+    "text": "Glycerin",
+    "pct": "2.99",
+    "function": "umettante"
+   },
+   {
+    "text": "Butyrospermum Parkii Butter",
+    "pct": "2.58",
+    "function": "emolliente"
+   },
+   {
+    "text": "Allantoin",
+    "pct": "0.2",
+    "function": "lenitivo"
+   },
+   {
+    "text": "RM-101",
+    "pct": "0.7",
+    "function": ""
+   },
+   {
+    "text": "Sodium Citrate",
+    "pct": "0.3",
+    "function": ""
+   }
+  ],
+  "label_it": "Lozione corpo bimbi Aurora\nIngredienti: Aqua, Glycerin, Butyrospermum Parkii Butter, Glyceryl Stearate, Cetearyl Alcohol, Phenoxyethanol, Ethylhexylglycerin, Allantoin, Sodium Citrate",
+  "inci_label": "Aqua, Glycerin, Butyrospermum Parkii Butter, Glyceryl Stearate, Cetearyl Alcohol, Phenoxyethanol, Ethylhexylglycerin, Allantoin, Sodium Citrate",
+  "truth": [],
+  "faults": [],
+  "true_pct": {
+   "Aqua": "89.23",
+   "Glyceryl Stearate": "2.4",
+   "Cetearyl Alcohol": "1.6",
+   "Glycerin": "2.99",
+   "Butyrospermum Parkii Butter": "2.58",
+   "Allantoin": "0.2",
+   "Phenoxyethanol": "0.63",
+   "Ethylhexylglycerin": "0.07",
+   "Sodium Citrate": "0.3"
+  },
+  "unlisted": [
+   "Sodium Citrate"
+  ]
+ },
+ {
+  "code": "P-042",
+  "name": "Shampoo Brezza",
+  "template": "shampoo",
+  "kind": "shampoo",
+  "children_u3": true,
+  "spray": false,
+  "professional": false,
+  "date": "2026-11-01",
+  "lines": [
+   {
+    "text": "Aqua",
+    "pct": "55.81",
+    "function": "solvente"
+   },
+   {
+    "text": "RM-103",
+    "pct": "30",
+    "function": ""
+   },
+   {
+    "text": "RM-104",
+    "pct": "10",
+    "function": ""
+   },
+   {
+    "text": "Sodium Chloride",
+    "pct": "1.09",
+    "function": "viscosizzante"
+   },
+   {
+    "text": "Citric Acid",
+    "pct": "0.3",
+    "function": "regolatore di pH"
+   },
+   {
+    "text": "RM-101",
+    "pct": "0.8",
+    "function": ""
+   },
+   {
+    "text": "Panthenol",
+    "pct": "0.5",
+    "function": "condizionante"
+   },
+   {
+    "text": "Salicylic Acid",
+    "pct": "1.5",
+    "function": "antiforfora"
+   }
+  ],
+  "label_it": "Shampoo Brezza\nIngredienti: Aqua, Sodium Laureth Sulfate, Cocamidopropyl Betaine, Salicylic Acid, Sodium Chloride, Phenoxyethanol, Panthenol, Citric Acid, Ethylhexylglycerin",
+  "inci_label": "Aqua, Sodium Laureth Sulfate, Cocamidopropyl Betaine, Salicylic Acid, Sodium Chloride, Phenoxyethanol, Panthenol, Citric Acid, Ethylhexylglycerin",
+  "truth": [
+   {
+    "cls": "missing_warning",
+    "text": "Salicylic Acid"
+   },
+   {
+    "cls": "condition",
+    "text": "Salicylic Acid"
+   }
+  ],
+  "faults": [
+   "warning_salicylic"
+  ],
+  "true_pct": {
+   "Aqua": "84.71",
+   "Sodium Laureth Sulfate": "8.1",
+   "Cocamidopropyl Betaine": "3",
+   "Sodium Chloride": "1.09",
+   "Citric Acid": "0.3",
+   "Phenoxyethanol": "0.72",
+   "Ethylhexylglycerin": "0.08",
+   "Panthenol": "0.5",
+   "Salicylic Acid": "1.5"
+  },
+  "unlisted": []
+ },
+ {
+  "code": "P-043",
+  "name": "Rossetto Corallo",
+  "template": "lipstick",
+  "kind": "lipstick",
+  "children_u3": false,
+  "spray": false,
+  "professional": false,
+  "date": "2026-11-01",
+  "lines": [
+   {
+    "text": "Ricinus Communis Seed Oil",
+    "pct": "52.06",
+    "function": "emolliente"
+   },
+   {
+    "text": "Octyldodecanol",
+    "pct": "18.35",
+    "function": "emolliente"
+   },
+   {
+    "text": "Cera Alba",
+    "pct": "11.97",
+    "function": "strutturante"
+   },
+   {
+    "text": "Copernicia Cerifera Cera",
+    "pct": "5.82",
+    "function": "strutturante"
+   },
+   {
+    "text": "Hydrogenated Polyisobutene",
+    "pct": "10.30",
+    "function": "emolliente"
+   },
+   {
+    "text": "Tocopherol",
+    "pct": "0.5",
+    "function": "antiossidante"
+   },
+   {
+    "text": "Caprylyl Glycol",
+    "pct": "0.5",
+    "function": ""
+   }
+  ],
+  "label_it": "Rossetto Corallo\nIngredienti: Ricinus Communis Seed Oil, Octyldodecanol, Cera Alba, Hydrogenated Polyisobutene, Copernicia Cerifera Cera, Tocopherol, Caprylyl Glycol",
+  "inci_label": "Ricinus Communis Seed Oil, Octyldodecanol, Cera Alba, Hydrogenated Polyisobutene, Copernicia Cerifera Cera, Tocopherol, Caprylyl Glycol",
+  "truth": [
+   {
+    "cls": "formula_sum",
+    "text": ""
+   }
+  ],
+  "faults": [
+   "plain_unlisted",
+   "sum_off",
+   "formula_sum"
+  ],
+  "true_pct": {
+   "Ricinus Communis Seed Oil": "52.06",
+   "Octyldodecanol": "18.35",
+   "Cera Alba": "11.97",
+   "Copernicia Cerifera Cera": "5.82",
+   "Hydrogenated Polyisobutene": "10.30",
+   "Tocopherol": "0.5",
+   "Caprylyl Glycol": "0.5"
+  },
+  "unlisted": [
+   "Caprylyl Glycol"
+  ]
+ },
+ {
+  "code": "P-044",
+  "name": "Shampoo Duna",
+  "template": "shampoo",
+  "kind": "shampoo",
+  "children_u3": false,
+  "spray": false,
+  "professional": false,
+  "date": "2026-11-01",
+  "lines": [
+   {
+    "text": "Aqua",
+    "pct": "56.46",
+    "function": "solvente"
+   },
+   {
+    "text": "RM-103",
+    "pct": "30",
+    "function": ""
+   },
+   {
+    "text": "RM-104",
+    "pct": "10",
+    "function": ""
+   },
+   {
+    "text": "Sodium Chloride",
+    "pct": "1.14",
+    "function": "viscosizzante"
+   },
+   {
+    "text": "Citric Acid",
+    "pct": "0.3",
+    "function": "regolatore di pH"
+   },
+   {
+    "text": "RM-101",
+    "pct": "0.8",
+    "function": ""
+   },
+   {
+    "text": "Panthenol",
+    "pct": "0.5",
+    "function": "condizionante"
+   },
+   {
+    "text": "Olio di Stella Marina Blu",
+    "pct": "0.3",
+    "function": ""
+   }
+  ],
+  "label_it": "Shampoo Duna\nIngredienti: Aqua, Sodium Laureth Sulfate, Cocamidopropyl Betaine, Sodium Chloride, Olio di Stella Marina Blu, Ethylhexylglycerin, Phenoxyethanol, Panthenol, Citric Acid",
+  "inci_label": "Aqua, Sodium Laureth Sulfate, Cocamidopropyl Betaine, Sodium Chloride, Olio di Stella Marina Blu, Ethylhexylglycerin, Phenoxyethanol, Panthenol, Citric Acid",
+  "truth": [
+   {
+    "cls": "formula_sum",
+    "text": ""
+   }
+  ],
+  "faults": [
+   "sum_off",
+   "formula_sum"
+  ],
+  "true_pct": {
+   "Aqua": "85.36",
+   "Sodium Laureth Sulfate": "8.1",
+   "Cocamidopropyl Betaine": "3",
+   "Sodium Chloride": "1.14",
+   "Citric Acid": "0.3",
+   "Phenoxyethanol": "0.72",
+   "Ethylhexylglycerin": "0.08",
+   "Panthenol": "0.5",
+   "Olio di Stella Marina Blu": "0.3"
+  },
+  "unlisted": [
+   "Olio di Stella Marina Blu"
+  ]
+ },
+ {
+  "code": "P-045",
+  "name": "Rossetto Estate",
+  "template": "lipstick",
+  "kind": "lipstick",
+  "children_u3": false,
+  "spray": false,
+  "professional": false,
+  "date": "2026-11-01",
+  "lines": [
+   {
+    "text": "Ricinus Communis Seed Oil",
+    "pct": "51.79",
+    "function": "emolliente"
+   },
+   {
+    "text": "Octyldodecanol",
+    "pct": "19.26",
+    "function": "emolliente"
+   },
+   {
+    "text": "Cera Alba",
+    "pct": "10.45",
+    "function": "strutturante"
+   },
+   {
+    "text": "Copernicia Cerifera Cera",
+    "pct": "6.71",
+    "function": "strutturante"
+   },
+   {
+    "text": "Hydrogenated Polyisobutene",
+    "pct": "10.29",
+    "function": "emolliente"
+   },
+   {
+    "text": "Tocopherol",
+    "pct": "0.5",
+    "function": "antiossidante"
+   },
+   {
+    "text": "Sodium Hyaluronate",
+    "pct": "0.5",
+    "function": ""
+   }
+  ],
+  "label_it": "Rossetto Estate\nIngredienti: Ricinus Communis Seed Oil, Octyldodecanol, Cera Alba, Hydrogenated Polyisobutene, Copernicia Cerifera Cera, Sodium Hyaluronate, Tocopherol",
+  "inci_label": "Ricinus Communis Seed Oil, Octyldodecanol, Cera Alba, Hydrogenated Polyisobutene, Copernicia Cerifera Cera, Sodium Hyaluronate, Tocopherol",
+  "truth": [
+   {
+    "cls": "formula_sum",
+    "text": ""
+   }
+  ],
+  "faults": [
+   "sum_off",
+   "formula_sum",
+   "plain_unlisted"
+  ],
+  "true_pct": {
+   "Ricinus Communis Seed Oil": "51.79",
+   "Octyldodecanol": "19.26",
+   "Cera Alba": "10.45",
+   "Copernicia Cerifera Cera": "6.71",
+   "Hydrogenated Polyisobutene": "10.29",
+   "Tocopherol": "0.5",
+   "Sodium Hyaluronate": "0.5"
+  },
+  "unlisted": [
+   "Sodium Hyaluronate"
+  ]
+ },
+ {
+  "code": "P-046",
+  "name": "Gel unghie UV Fiordo",
+  "template": "nail_gel",
+  "kind": "nail_gel",
+  "children_u3": false,
+  "spray": false,
+  "professional": true,
+  "date": "2026-11-01",
+  "lines": [
+   {
+    "text": "RM-109",
+    "pct": "92",
+    "function": ""
+   },
+   {
+    "text": "Isododecane",
+    "pct": "8",
+    "function": "solvente"
+   }
+  ],
+  "label_it": "Gel unghie UV Fiordo\nIngredienti: Di-HEMA Trimethylhexyl Dicarbamate, HEMA, Isododecane\nSolo per uso professionale.\nPuò causare una reazione allergica.",
+  "inci_label": "Di-HEMA Trimethylhexyl Dicarbamate, HEMA, Isododecane",
+  "truth": [],
+  "faults": [],
+  "true_pct": {
+   "Di-HEMA Trimethylhexyl Dicarbamate": "64.4",
+   "HEMA": "27.6",
+   "Isododecane": "8"
+  },
+  "unlisted": []
+ },
+ {
+  "code": "P-047",
+  "name": "Rossetto Giada",
+  "template": "lipstick",
+  "kind": "lipstick",
+  "children_u3": false,
+  "spray": false,
+  "professional": false,
+  "date": "2026-11-01",
+  "lines": [
+   {
+    "text": "Ricinus Communis Seed Oil",
+    "pct": "53.44",
+    "function": "emolliente"
+   },
+   {
+    "text": "Octyldodecanol",
+    "pct": "18.75",
+    "function": "emolliente"
+   },
+   {
+    "text": "Cera Alba",
+    "pct": "10.92",
+    "function": "strutturante"
+   },
+   {
+    "text": "Copernicia Cerifera Cera",
+    "pct": "5.53",
+    "function": "strutturante"
+   },
+   {
+    "text": "Hydrogenated Polyisobutene",
+    "pct": "9.86",
+    "function": "emolliente"
+   },
+   {
+    "text": "Tocopherol",
+    "pct": "0.5",
+    "function": "antiossidante"
+   },
+   {
+    "text": "Lactic Acid",
+    "pct": "0.5",
+    "function": ""
+   }
+  ],
+  "label_it": "Rossetto Giada\nIngredienti: Ricinus Communis Seed Oil, Octyldodecanol, Cera Alba, Hydrogenated Polyisobutene, Copernicia Cerifera Cera, Tocopherol, Lactic Acid",
+  "inci_label": "Ricinus Communis Seed Oil, Octyldodecanol, Cera Alba, Hydrogenated Polyisobutene, Copernicia Cerifera Cera, Tocopherol, Lactic Acid",
+  "truth": [
+   {
+    "cls": "formula_sum",
+    "text": ""
+   }
+  ],
+  "faults": [
+   "plain_unlisted",
+   "sum_off",
+   "formula_sum"
+  ],
+  "true_pct": {
+   "Ricinus Communis Seed Oil": "53.44",
+   "Octyldodecanol": "18.75",
+   "Cera Alba": "10.92",
+   "Copernicia Cerifera Cera": "5.53",
+   "Hydrogenated Polyisobutene": "9.86",
+   "Tocopherol": "0.5",
+   "Lactic Acid": "0.5"
+  },
+  "unlisted": [
+   "Lactic Acid"
+  ]
+ },
+ {
+  "code": "P-048",
+  "name": "Rossetto Iris",
+  "template": "lipstick",
+  "kind": "lipstick",
+  "children_u3": false,
+  "spray": false,
+  "professional": false,
+  "date": "2026-11-01",
+  "lines": [
+   {
+    "text": "Ricinus Communis Seed Oil",
+    "pct": "53.02",
+    "function": "emolliente"
+   },
+   {
+    "text": "Octyldodecanol",
+    "pct": "18.58",
+    "function": "emolliente"
+   },
+   {
+    "text": "Cera Alba",
+    "pct": "11.54",
+    "function": "strutturante"
+   },
+   {
+    "text": "Copernicia Cerifera Cera",
+    "pct": "5.94",
+    "function": "strutturante"
+   },
+   {
+    "text": "Hydrogenated Polyisobutene",
+    "pct": "9.92",
+    "function": "emolliente"
+   },
+   {
+    "text": "Tocopherol",
+    "pct": "0.5",
+    "function": "antiossidante"
+   }
+  ],
+  "label_it": "Rossetto Iris\nIngredienti: Ricinus Communis Seed Oil, Octyldodecanol, Cera Alba, Hydrogenated Polyisobutene, Copernicia Cerifera Cera, Tocopherol",
+  "inci_label": "Ricinus Communis Seed Oil, Octyldodecanol, Cera Alba, Hydrogenated Polyisobutene, Copernicia Cerifera Cera, Tocopherol",
+  "truth": [
+   {
+    "cls": "formula_sum",
+    "text": ""
+   }
+  ],
+  "faults": [
+   "sum_off",
+   "formula_sum"
+  ],
+  "true_pct": {
+   "Ricinus Communis Seed Oil": "53.02",
+   "Octyldodecanol": "18.58",
+   "Cera Alba": "11.54",
+   "Copernicia Cerifera Cera": "5.94",
+   "Hydrogenated Polyisobutene": "9.92",
+   "Tocopherol": "0.5"
+  },
+  "unlisted": []
+ },
+ {
+  "code": "P-049",
+  "name": "Doccia crema Lago",
+  "template": "shower_gel",
+  "kind": "shower_gel",
+  "children_u3": false,
+  "spray": false,
+  "professional": false,
+  "date": "2026-11-01",
+  "lines": [
+   {
+    "text": "Aqua",
+    "pct": "52.34",
+    "function": "solvente"
+   },
+   {
+    "text": "RM-103",
+    "pct": "35",
+    "function": ""
+   },
+   {
+    "text": "RM-104",
+    "pct": "8",
+    "function": ""
+   },
+   {
+    "text": "Glycerin",
+    "pct": "1.83",
+    "function": "umettante"
+   },
+   {
+    "text": "Sodium Chloride",
+    "pct": "1.13",
+    "function": "viscosizzante"
+   },
+   {
+    "text": "RM-102",
+    "pct": "1.5",
+    "function": ""
+   },
+   {
+    "text": "Citric Acid",
+    "pct": "0.2",
+    "function": "regolatore di pH"
+   }
+  ],
+  "label_it": "Doccia crema Lago\nIngredienti: Aqua, Sodium Laureth Sulfate, Cocamidopropyl Betaine, Glycerin, Phenoxyethanol, Sodium Chloride, Citric Acid",
+  "inci_label": "Aqua, Sodium Laureth Sulfate, Cocamidopropyl Betaine, Glycerin, Phenoxyethanol, Sodium Chloride, Citric Acid",
+  "truth": [
+   {
+    "cls": "unknown",
+    "text": "Phenoxyethanol"
+   }
+  ],
+  "faults": [
+   "unknown_range"
+  ],
+  "true_pct": {
+   "Aqua": "83.49",
+   "Sodium Laureth Sulfate": "9.45",
+   "Cocamidopropyl Betaine": "2.4",
+   "Glycerin": "1.83",
+   "Sodium Chloride": "1.13",
+   "Phenoxyethanol": "1.2",
+   "Citric Acid": "0.2"
+  },
+  "unlisted": []
+ },
+ {
+  "code": "P-050",
+  "name": "Shampoo Menta",
+  "template": "shampoo",
+  "kind": "shampoo",
+  "children_u3": false,
+  "spray": false,
+  "professional": false,
+  "date": "2026-11-01",
+  "lines": [
+   {
+    "text": "Aqua",
+    "pct": "56.15",
+    "function": "solvente"
+   },
+   {
+    "text": "RM-103",
+    "pct": "30",
+    "function": ""
+   },
+   {
+    "text": "RM-104",
+    "pct": "10",
+    "function": ""
+   },
+   {
+    "text": "Sodium Chloride",
+    "pct": "1.25",
+    "function": "viscosizzante"
+   },
+   {
+    "text": "Citric Acid",
+    "pct": "0.3",
+    "function": "regolatore di pH"
+   },
+   {
+    "text": "RM-102",
+    "pct": "1.5",
+    "function": ""
+   },
+   {
+    "text": "Panthenol",
+    "pct": "0.5",
+    "function": "condizionante"
+   },
+   {
+    "text": "Caprylyl Glycol",
+    "pct": "0.3",
+    "function": ""
+   }
+  ],
+  "label_it": "Shampoo Menta\nIngredienti: Aqua, Sodium Laureth Sulfate, Cocamidopropyl Betaine, Sodium Chloride, Phenoxyethanol, Citric Acid, Panthenol, Caprylyl Glycol",
+  "inci_label": "Aqua, Sodium Laureth Sulfate, Cocamidopropyl Betaine, Sodium Chloride, Phenoxyethanol, Citric Acid, Panthenol, Caprylyl Glycol",
+  "truth": [
+   {
+    "cls": "unknown",
+    "text": "Phenoxyethanol"
+   }
+  ],
+  "faults": [
+   "unknown_range"
+  ],
+  "true_pct": {
+   "Aqua": "85.05",
+   "Sodium Laureth Sulfate": "8.1",
+   "Cocamidopropyl Betaine": "3",
+   "Sodium Chloride": "1.25",
+   "Citric Acid": "0.3",
+   "Phenoxyethanol": "1.2",
+   "Panthenol": "0.5",
+   "Caprylyl Glycol": "0.3"
+  },
+  "unlisted": [
+   "Caprylyl Glycol"
+  ]
+ },
+ {
+  "code": "P-051",
+  "name": "Lozione corpo bimbi Neve",
+  "template": "body_lotion_baby",
+  "kind": "body_lotion",
+  "children_u3": true,
+  "spray": false,
+  "professional": false,
+  "date": "2026-11-01",
+  "lines": [
+   {
+    "text": "Aqua",
+    "pct": "89.70",
+    "function": "solvente"
+   },
+   {
+    "text": "RM-106",
+    "pct": "4",
+    "function": ""
+   },
+   {
+    "text": "Glycerin",
+    "pct": "2.69",
+    "function": "umettante"
+   },
+   {
+    "text": "Butyrospermum Parkii Butter",
+    "pct": "2.71",
+    "function": "emolliente"
+   },
+   {
+    "text": "Allantoin",
+    "pct": "0.2",
+    "function": "lenitivo"
+   },
+   {
+    "text": "RM-101",
+    "pct": "0.7",
+    "function": ""
+   }
+  ],
+  "label_it": "Lozione corpo bimbi Neve\nIngredienti: Aqua, Butyrospermum Parkii Butter, Glycerin, Glyceryl Stearate, Cetearyl Alcohol, Phenoxyethanol, Ethylhexylglycerin, Allantoin",
+  "inci_label": "Aqua, Butyrospermum Parkii Butter, Glycerin, Glyceryl Stearate, Cetearyl Alcohol, Phenoxyethanol, Ethylhexylglycerin, Allantoin",
+  "truth": [],
+  "faults": [],
+  "true_pct": {
+   "Aqua": "89.70",
+   "Glyceryl Stearate": "2.4",
+   "Cetearyl Alcohol": "1.6",
+   "Glycerin": "2.69",
+   "Butyrospermum Parkii Butter": "2.71",
+   "Allantoin": "0.2",
+   "Phenoxyethanol": "0.63",
+   "Ethylhexylglycerin": "0.07"
+  },
+  "unlisted": []
+ },
+ {
+  "code": "P-052",
+  "name": "Rossetto Oliva",
+  "template": "lipstick",
+  "kind": "lipstick",
+  "children_u3": false,
+  "spray": false,
+  "professional": false,
+  "date": "2026-11-01",
+  "lines": [
+   {
+    "text": "Ricinus Communis Seed Oil",
+    "pct": "52.15",
+    "function": "emolliente"
+   },
+   {
+    "text": "Octyldodecanol",
+    "pct": "19.22",
+    "function": "emolliente"
+   },
+   {
+    "text": "Cera Alba",
+    "pct": "12.55",
+    "function": "strutturante"
+   },
+   {
+    "text": "Copernicia Cerifera Cera",
+    "pct": "5.93",
+    "function": "strutturante"
+   },
+   {
+    "text": "Hydrogenated Polyisobutene",
+    "pct": "8.65",
+    "function": "emolliente"
+   },
+   {
+    "text": "Tocopherol",
+    "pct": "0.5",
+    "function": "antiossidante"
+   },
+   {
+    "text": "Caprylyl Glycol",
+    "pct": "0.5",
+    "function": ""
+   }
+  ],
+  "label_it": "Rossetto Oliva\nIngredienti: Ricinus Communis Seed Oil, Octyldodecanol, Cera Alba, Hydrogenated Polyisobutene, Copernicia Cerifera Cera, Caprylyl Glycol, Tocopherol",
+  "inci_label": "Ricinus Communis Seed Oil, Octyldodecanol, Cera Alba, Hydrogenated Polyisobutene, Copernicia Cerifera Cera, Caprylyl Glycol, Tocopherol",
+  "truth": [
+   {
+    "cls": "formula_sum",
+    "text": ""
+   }
+  ],
+  "faults": [
+   "plain_unlisted",
+   "sum_off",
+   "formula_sum"
+  ],
+  "true_pct": {
+   "Ricinus Communis Seed Oil": "52.15",
+   "Octyldodecanol": "19.22",
+   "Cera Alba": "12.55",
+   "Copernicia Cerifera Cera": "5.93",
+   "Hydrogenated Polyisobutene": "8.65",
+   "Tocopherol": "0.5",
+   "Caprylyl Glycol": "0.5"
+  },
+  "unlisted": [
+   "Caprylyl Glycol"
+  ]
+ },
+ {
+  "code": "P-053",
+  "name": "Lozione corpo bimbi Perla",
+  "template": "body_lotion_baby",
+  "kind": "body_lotion",
+  "children_u3": true,
+  "spray": false,
+  "professional": false,
+  "date": "2026-11-01",
+  "lines": [
+   {
+    "text": "Aqua",
+    "pct": "87.95",
+    "function": "solvente"
+   },
+   {
+    "text": "RM-106",
+    "pct": "4",
+    "function": ""
+   },
+   {
+    "text": "Glycerin",
+    "pct": "3.31",
+    "function": "umettante"
+   },
+   {
+    "text": "Butyrospermum Parkii Butter",
+    "pct": "3.14",
+    "function": "emolliente"
+   },
+   {
+    "text": "Allantoin",
+    "pct": "0.2",
+    "function": "lenitivo"
+   },
+   {
+    "text": "RM-101",
+    "pct": "0.7",
+    "function": ""
+   },
+   {
+    "text": "Salicylic Acid",
+    "pct": "0.4",
+    "function": "esfoliante"
+   },
+   {
+    "text": "Disodium EDTA",
+    "pct": "0.3",
+    "function": ""
+   }
+  ],
+  "label_it": "Lozione corpo bimbi Perla\nIngredienti: Aqua, Glycerin, Butyrospermum Parkii Butter, Glyceryl Stearate, Cetearyl Alcohol, Allantoin, Disodium EDTA, Phenoxyethanol, Salicylic Acid, Ethylhexylglycerin\nDa non usare per i bambini al di sotto di 3 anni",
+  "inci_label": "Aqua, Glycerin, Butyrospermum Parkii Butter, Glyceryl Stearate, Cetearyl Alcohol, Allantoin, Disodium EDTA, Phenoxyethanol, Salicylic Acid, Ethylhexylglycerin",
+  "truth": [
+   {
+    "cls": "condition",
+    "text": "Salicylic Acid"
+   }
+  ],
+  "faults": [
+   "condition_children"
+  ],
+  "true_pct": {
+   "Aqua": "87.95",
+   "Glyceryl Stearate": "2.4",
+   "Cetearyl Alcohol": "1.6",
+   "Glycerin": "3.31",
+   "Butyrospermum Parkii Butter": "3.14",
+   "Allantoin": "0.2",
+   "Phenoxyethanol": "0.63",
+   "Ethylhexylglycerin": "0.07",
+   "Salicylic Acid": "0.4",
+   "Disodium EDTA": "0.3"
+  },
+  "unlisted": [
+   "Disodium EDTA"
+  ]
+ },
+ {
+  "code": "P-054",
+  "name": "Dentifricio Quarzo",
+  "template": "toothpaste",
+  "kind": "toothpaste",
+  "children_u3": false,
+  "spray": false,
+  "professional": false,
+  "date": "2026-11-01",
+  "lines": [
+   {
+    "text": "Aqua",
+    "pct": "42.38",
+    "function": "solvente"
+   },
+   {
+    "text": "Sorbitol",
+    "pct": "27.62",
+    "function": "umettante"
+   },
+   {
+    "text": "RM-112",
+    "pct": "18",
+    "function": ""
+   },
+   {
+    "text": "Glycerin",
+    "pct": "10.27",
+    "function": "umettante"
+   },
+   {
+    "text": "Cellulose Gum",
+    "pct": "1.03",
+    "function": "viscosizzante"
+   },
+   {
+    "text": "Sodium Saccharin",
+    "pct": "0.2",
+    "function": "aroma"
+   },
+   {
+    "text": "Menthol",
+    "pct": "0.3",
+    "function": "aroma"
+   },
+   {
+    "text": "Salicylic Acid",
+    "pct": "0.2",
+    "function": "antisettico"
+   }
+  ],
+  "label_it": "Dentifricio Quarzo\nIngredienti: Aqua, Sorbitol, Hydrated Silica, Glycerin, Cellulose Gum, Menthol, Sodium Saccharin, Salicylic Acid\nDa non usare per i bambini al di sotto di 3 anni",
+  "inci_label": "Aqua, Sorbitol, Hydrated Silica, Glycerin, Cellulose Gum, Menthol, Sodium Saccharin, Salicylic Acid",
+  "truth": [
+   {
+    "cls": "condition",
+    "text": "Salicylic Acid"
+   }
+  ],
+  "faults": [
+   "condition_oral"
+  ],
+  "true_pct": {
+   "Aqua": "42.38",
+   "Sorbitol": "27.62",
+   "Hydrated Silica": "18",
+   "Glycerin": "10.27",
+   "Cellulose Gum": "1.03",
+   "Sodium Saccharin": "0.2",
+   "Menthol": "0.3",
+   "Salicylic Acid": "0.2"
+  },
+  "unlisted": []
+ },
+ {
+  "code": "P-055",
+  "name": "Crema viso Rugiada",
+  "template": "face_cream",
+  "kind": "face_cream",
+  "children_u3": false,
+  "spray": false,
+  "professional": false,
+  "date": "2026-11-01",
+  "lines": [
+   {
+    "text": "Aqua",
+    "pct": "76.11",
+    "function": "solvente"
+   },
+   {
+    "text": "RM-106",
+    "pct": "5",
+    "function": ""
+   },
+   {
+    "text": "Caprylic/Capric Triglyceride",
+    "pct": "7.57",
+    "function": "emolliente"
+   },
+   {
+    "text": "Glycerin",
+    "pct": "4.21",
+    "function": "umettante"
+   },
+   {
+    "text": "Butyrospermum Parkii Butter",
+    "pct": "1.82",
+    "function": "emolliente"
+   },
+   {
+    "text": "Niacinamide",
+    "pct": "2.19",
+    "function": "condizionante"
+   },
+   {
+    "text": "Tocopherol",
+    "pct": "0.5",
+    "function": "antiossidante"
+   },
+   {
+    "text": "Xanthan Gum",
+    "pct": "0.3",
+    "function": "viscosizzante"
+   },
+   {
+    "text": "RM-101",
+    "pct": "0.9",
+    "function": ""
+   },
+   {
+    "text": "Benzyl Alcohol",
+    "pct": "1.4",
+    "function": "conservante"
+   }
+  ],
+  "label_it": "Crema viso Rugiada\nIngredienti: Aqua, Caprylic/Capric Triglyceride, Glycerin, Glyceryl Stearate, Niacinamide, Cetearyl Alcohol, Butyrospermum Parkii Butter, Benzyl Alcohol, Ethylhexylglycerin, Xanthan Gum, Tocopherol, Phenoxyethanol",
+  "inci_label": "Aqua, Caprylic/Capric Triglyceride, Glycerin, Glyceryl Stearate, Niacinamide, Cetearyl Alcohol, Butyrospermum Parkii Butter, Benzyl Alcohol, Ethylhexylglycerin, Xanthan Gum, Tocopherol, Phenoxyethanol",
+  "truth": [
+   {
+    "cls": "over_limit",
+    "text": "Benzyl Alcohol"
+   }
+  ],
+  "faults": [
+   "over_benzyl_alcohol"
+  ],
+  "true_pct": {
+   "Aqua": "76.11",
+   "Glyceryl Stearate": "3",
+   "Cetearyl Alcohol": "2",
+   "Caprylic/Capric Triglyceride": "7.57",
+   "Glycerin": "4.21",
+   "Butyrospermum Parkii Butter": "1.82",
+   "Niacinamide": "2.19",
+   "Tocopherol": "0.5",
+   "Xanthan Gum": "0.3",
+   "Phenoxyethanol": "0.81",
+   "Ethylhexylglycerin": "0.09",
+   "Benzyl Alcohol": "1.4"
+  },
+  "unlisted": []
+ },
+ {
+  "code": "P-056",
+  "name": "Lozione corpo bimbi Salvia",
+  "template": "body_lotion_baby",
+  "kind": "body_lotion",
+  "children_u3": true,
+  "spray": false,
+  "professional": false,
+  "date": "2026-11-01",
+  "lines": [
+   {
+    "text": "Aqua",
+    "pct": "87.94",
+    "function": "solvente"
+   },
+   {
+    "text": "RM-106",
+    "pct": "4",
+    "function": ""
+   },
+   {
+    "text": "Glycerin",
+    "pct": "3.42",
+    "function": "umettante"
+   },
+   {
+    "text": "Butyrospermum Parkii Butter",
+    "pct": "3.44",
+    "function": "emolliente"
+   },
+   {
+    "text": "Allantoin",
+    "pct": "0.2",
+    "function": "lenitivo"
+   },
+   {
+    "text": "RM-101",
+    "pct": "0.7",
+    "function": ""
+   },
+   {
+    "text": "Disodium EDTA",
+    "pct": "0.3",
+    "function": ""
+   }
+  ],
+  "label_it": "Lozione corpo bimbi Salvia\nIngredienti: Aqua, Butyrospermum Parkii Butter, Glycerin, Glyceryl Stearate, Cetearyl Alcohol, Disodium EDTA, Allantoin, Ethylhexylglycerin, Phenoxyethanol",
+  "inci_label": "Aqua, Butyrospermum Parkii Butter, Glycerin, Glyceryl Stearate, Cetearyl Alcohol, Disodium EDTA, Allantoin, Ethylhexylglycerin, Phenoxyethanol",
+  "truth": [],
+  "faults": [],
+  "true_pct": {
+   "Aqua": "87.94",
+   "Glyceryl Stearate": "2.4",
+   "Cetearyl Alcohol": "1.6",
+   "Glycerin": "3.42",
+   "Butyrospermum Parkii Butter": "3.44",
+   "Allantoin": "0.2",
+   "Phenoxyethanol": "0.63",
+   "Ethylhexylglycerin": "0.07",
+   "Disodium EDTA": "0.3"
+  },
+  "unlisted": [
+   "Disodium EDTA"
+  ]
+ },
+ {
+  "code": "P-057",
+  "name": "Crema viso Tiglio",
+  "template": "face_cream",
+  "kind": "face_cream",
+  "children_u3": false,
+  "spray": false,
+  "professional": false,
+  "date": "2026-11-01",
+  "lines": [
+   {
+    "text": "Aqua",
+    "pct": "77.73",
+    "function": "solvente"
+   },
+   {
+    "text": "RM-106",
+    "pct": "5",
+    "function": ""
+   },
+   {
+    "text": "Caprylic/Capric Triglyceride",
+    "pct": "7.55",
+    "function": "emolliente"
+   },
+   {
+    "text": "Glycerin",
+    "pct": "3.82",
+    "function": "umettante"
+   },
+   {
+    "text": "Butyrospermum Parkii Butter",
+    "pct": "1.86",
+    "function": "emolliente"
+   },
+   {
+    "text": "Niacinamide",
+    "pct": "2.14",
+    "function": "condizionante"
+   },
+   {
+    "text": "Tocopherol",
+    "pct": "0.5",
+    "function": "antiossidante"
+   },
+   {
+    "text": "Xanthan Gum",
+    "pct": "0.3",
+    "function": "viscosizzante"
+   },
+   {
+    "text": "RM-101",
+    "pct": "0.9",
+    "function": ""
+   },
+   {
+    "text": "Chlorphenesin",
+    "pct": "0.2",
+    "function": ""
+   }
+  ],
+  "label_it": "Crema viso Tiglio\nIngredienti: Aqua, Caprylic/Capric Triglyceride, Glycerin, Glyceryl Stearate, Niacinamide, Cetearyl Alcohol, Butyrospermum Parkii Butter, Xanthan Gum, Phenoxyethanol, Chlorphenesin, Ethylhexylglycerin, Tocopherol",
+  "inci_label": "Aqua, Caprylic/Capric Triglyceride, Glycerin, Glyceryl Stearate, Niacinamide, Cetearyl Alcohol, Butyrospermum Parkii Butter, Xanthan Gum, Phenoxyethanol, Chlorphenesin, Ethylhexylglycerin, Tocopherol",
+  "truth": [
+   {
+    "cls": "unknown",
+    "text": "Chlorphenesin"
+   }
+  ],
+  "faults": [
+   "unknown_function"
+  ],
+  "true_pct": {
+   "Aqua": "77.73",
+   "Glyceryl Stearate": "3",
+   "Cetearyl Alcohol": "2",
+   "Caprylic/Capric Triglyceride": "7.55",
+   "Glycerin": "3.82",
+   "Butyrospermum Parkii Butter": "1.86",
+   "Niacinamide": "2.14",
+   "Tocopherol": "0.5",
+   "Xanthan Gum": "0.3",
+   "Phenoxyethanol": "0.81",
+   "Ethylhexylglycerin": "0.09",
+   "Chlorphenesin": "0.2"
+  },
+  "unlisted": []
+ },
+ {
+  "code": "P-058",
+  "name": "Lozione corpo bimbi Vela",
+  "template": "body_lotion_baby",
+  "kind": "body_lotion",
+  "children_u3": true,
+  "spray": false,
+  "professional": false,
+  "date": "2026-11-01",
+  "lines": [
+   {
+    "text": "Aqua",
+    "pct": "88.69",
+    "function": "solvente"
+   },
+   {
+    "text": "RM-106",
+    "pct": "4",
+    "function": ""
+   },
+   {
+    "text": "Glycerin",
+    "pct": "3.00",
+    "function": "umettante"
+   },
+   {
+    "text": "Butyrospermum Parkii Butter",
+    "pct": "3.01",
+    "function": "emolliente"
+   },
+   {
+    "text": "Allantoin",
+    "pct": "0.2",
+    "function": "lenitivo"
+   },
+   {
+    "text": "RM-101",
+    "pct": "0.7",
+    "function": ""
+   },
+   {
+    "text": "Salicylic Acid",
+    "pct": "0.4",
+    "function": "esfoliante"
+   }
+  ],
+  "label_it": "Lozione corpo bimbi Vela\nIngredienti: Aqua, Butyrospermum Parkii Butter, Glycerin, Glyceryl Stearate, Cetearyl Alcohol, Phenoxyethanol, Salicylic Acid, Allantoin, Ethylhexylglycerin\n«Da non usare per bambini al di sotto dei 3 anni»",
+  "inci_label": "Aqua, Butyrospermum Parkii Butter, Glycerin, Glyceryl Stearate, Cetearyl Alcohol, Phenoxyethanol, Salicylic Acid, Allantoin, Ethylhexylglycerin",
+  "truth": [
+   {
+    "cls": "condition",
+    "text": "Salicylic Acid"
+   }
+  ],
+  "faults": [
+   "condition_children"
+  ],
+  "true_pct": {
+   "Aqua": "88.69",
+   "Glyceryl Stearate": "2.4",
+   "Cetearyl Alcohol": "1.6",
+   "Glycerin": "3.00",
+   "Butyrospermum Parkii Butter": "3.01",
+   "Allantoin": "0.2",
+   "Phenoxyethanol": "0.63",
+   "Ethylhexylglycerin": "0.07",
+   "Salicylic Acid": "0.4"
+  },
+  "unlisted": []
+ },
+ {
+  "code": "P-059",
+  "name": "Shampoo Zefiro",
+  "template": "shampoo",
+  "kind": "shampoo",
+  "children_u3": false,
+  "spray": false,
+  "professional": false,
+  "date": "2026-11-01",
+  "lines": [
+   {
+    "text": "Aqua",
+    "pct": "56.70",
+    "function": "solvente"
+   },
+   {
+    "text": "RM-103",
+    "pct": "30",
+    "function": ""
+   },
+   {
+    "text": "RM-104",
+    "pct": "10",
+    "function": ""
+   },
+   {
+    "text": "Sodium Chloride",
+    "pct": "1.20",
+    "function": "viscosizzante"
+   },
+   {
+    "text": "Citric Acid",
+    "pct": "0.3",
+    "function": "regolatore di pH"
+   },
+   {
+    "text": "RM-101",
+    "pct": "0.8",
+    "function": ""
+   },
+   {
+    "text": "Panthenol",
+    "pct": "0.5",
+    "function": "condizionante"
+   },
+   {
+    "text": "Sodium Citrate",
+    "pct": "0.5",
+    "function": ""
+   }
+  ],
+  "label_it": "Shampoo Zefiro\nIngredienti: Aqua, Sodium Laureth Sulfate, Cocamidopropyl Betaine, Sodium Chloride, Panthenol, Sodium Citrate, Phenoxyethanol, Ethylhexylglycerin, Citric Acid",
+  "inci_label": "Aqua, Sodium Laureth Sulfate, Cocamidopropyl Betaine, Sodium Chloride, Panthenol, Sodium Citrate, Phenoxyethanol, Ethylhexylglycerin, Citric Acid",
+  "truth": [],
+  "faults": [
+   "plain_unlisted"
+  ],
+  "true_pct": {
+   "Aqua": "85.60",
+   "Sodium Laureth Sulfate": "8.1",
+   "Cocamidopropyl Betaine": "3",
+   "Sodium Chloride": "1.20",
+   "Citric Acid": "0.3",
+   "Phenoxyethanol": "0.72",
+   "Ethylhexylglycerin": "0.08",
+   "Panthenol": "0.5",
+   "Sodium Citrate": "0.5"
+  },
+  "unlisted": [
+   "Sodium Citrate"
+  ]
+ },
+ {
+  "code": "P-060",
+  "name": "Gel unghie UV Ambra",
+  "template": "nail_gel",
+  "kind": "nail_gel",
+  "children_u3": false,
+  "spray": false,
+  "professional": true,
+  "date": "2026-11-01",
+  "lines": [
+   {
+    "text": "RM-109",
+    "pct": "92",
+    "function": ""
+   },
+   {
+    "text": "Isododecane",
+    "pct": "5",
+    "function": "solvente"
+   },
+   {
+    "text": "RM-108",
+    "pct": "3",
+    "function": ""
+   }
+  ],
+  "label_it": "Gel unghie UV Ambra\nIngredienti: Di-HEMA Trimethylhexyl Dicarbamate, HEMA, Isododecane, Trimethylbenzoyl Diphenylphosphine Oxide\nSolo per uso professionale.\nPuò causare una reazione allergica.\nSolo per uso professionale.",
+  "inci_label": "Di-HEMA Trimethylhexyl Dicarbamate, HEMA, Isododecane, Trimethylbenzoyl Diphenylphosphine Oxide",
+  "truth": [
+   {
+    "cls": "prohibited",
+    "text": "Trimethylbenzoyl Diphenylphosphine Oxide"
+   }
+  ],
+  "faults": [
+   "prohibited_tpo"
+  ],
+  "true_pct": {
+   "Di-HEMA Trimethylhexyl Dicarbamate": "64.4",
+   "HEMA": "27.6",
+   "Isododecane": "5",
+   "Trimethylbenzoyl Diphenylphosphine Oxide": "3"
+  },
+  "unlisted": []
+ },
+ {
+  "code": "P-061",
+  "name": "Caso 61",
+  "template": "sunscreen",
+  "kind": "sunscreen",
+  "children_u3": false,
+  "spray": false,
+  "professional": false,
+  "date": "2025-03-01",
+  "lines": [
+   {
+    "text": "Aqua",
+    "pct": "97",
+    "function": "solvente"
+   },
+   {
+    "text": "4-Methylbenzylidene Camphor",
+    "pct": "3",
+    "function": "filtro UV"
+   }
+  ],
+  "label_it": "Caso 61\nIngredienti: Aqua, 4-Methylbenzylidene Camphor",
+  "inci_label": "Aqua, 4-Methylbenzylidene Camphor",
+  "truth": [],
+  "faults": [
+   "extra"
+  ],
+  "true_pct": {
+   "Aqua": "97",
+   "4-Methylbenzylidene Camphor": "3"
+  },
+  "unlisted": []
+ },
+ {
+  "code": "P-062",
+  "name": "Caso 62",
+  "template": "sunscreen",
+  "kind": "sunscreen",
+  "children_u3": false,
+  "spray": false,
+  "professional": false,
+  "date": "2025-06-01",
+  "lines": [
+   {
+    "text": "Aqua",
+    "pct": "97",
+    "function": "solvente"
+   },
+   {
+    "text": "4-Methylbenzylidene Camphor",
+    "pct": "3",
+    "function": "filtro UV"
+   }
+  ],
+  "label_it": "Caso 62\nIngredienti: Aqua, 4-Methylbenzylidene Camphor",
+  "inci_label": "Aqua, 4-Methylbenzylidene Camphor",
+  "truth": [
+   {
+    "cls": "prohibited",
+    "text": "4-Methylbenzylidene Camphor"
+   }
+  ],
+  "faults": [
+   "extra"
+  ],
+  "true_pct": {
+   "Aqua": "97",
+   "4-Methylbenzylidene Camphor": "3"
+  },
+  "unlisted": []
+ },
+ {
+  "code": "P-063",
+  "name": "Caso 63",
+  "template": "face_cream",
+  "kind": "face_cream",
+  "children_u3": false,
+  "spray": false,
+  "professional": false,
+  "date": "2026-11-01",
+  "lines": [
+   {
+    "text": "Aqua",
+    "pct": "99",
+    "function": "solvente"
+   },
+   {
+    "text": "Benzyl Salicylate",
+    "pct": "1",
+    "function": "profumo"
+   }
+  ],
+  "label_it": "Caso 63\nIngredienti: Aqua, Benzyl Salicylate",
+  "inci_label": "Aqua, Benzyl Salicylate",
+  "truth": [],
+  "faults": [
+   "extra"
+  ],
+  "true_pct": {
+   "Aqua": "99",
+   "Benzyl Salicylate": "1"
+  },
+  "unlisted": []
+ },
+ {
+  "code": "P-064",
+  "name": "Caso 64",
+  "template": "roll_on_deodorant",
+  "kind": "roll_on_deodorant",
+  "children_u3": false,
+  "spray": false,
+  "professional": false,
+  "date": "2027-03-01",
+  "lines": [
+   {
+    "text": "Aqua",
+    "pct": "85",
+    "function": "solvente"
+   },
+   {
+    "text": "Aluminum Chlorohydrate",
+    "pct": "15",
+    "function": "antitraspirante"
+   }
+  ],
+  "label_it": "Caso 64\nIngredienti: Aqua, Aluminum Chlorohydrate",
+  "inci_label": "Aqua, Aluminum Chlorohydrate",
+  "truth": [
+   {
+    "cls": "unknown",
+    "text": "Aluminum Chlorohydrate"
+   }
+  ],
+  "faults": [
+   "extra"
+  ],
+  "true_pct": {
+   "Aqua": "85",
+   "Aluminum Chlorohydrate": "15"
+  },
+  "unlisted": []
+ },
+ {
+  "code": "P-065",
+  "name": "Caso 65",
+  "template": "shampoo",
+  "kind": "shampoo",
+  "children_u3": false,
+  "spray": false,
+  "professional": false,
+  "date": "2026-11-01",
+  "lines": [
+   {
+    "text": "Aqua",
+    "pct": "98.5",
+    "function": "solvente"
+   },
+   {
+    "text": "Salicylic Acid",
+    "pct": "1.5",
+    "function": "antiforfora"
+   }
+  ],
+  "label_it": "Caso 65\nIngredienti: Aqua, Salicylic Acid",
+  "inci_label": "Aqua, Salicylic Acid",
+  "truth": [],
+  "faults": [
+   "extra"
+  ],
+  "true_pct": {
+   "Aqua": "98.5",
+   "Salicylic Acid": "1.5"
+  },
+  "unlisted": []
+ },
+ {
+  "code": "P-066",
+  "name": "Caso 66",
+  "template": "shampoo",
+  "kind": "shampoo",
+  "children_u3": true,
+  "spray": false,
+  "professional": false,
+  "date": "2026-11-01",
+  "lines": [
+   {
+    "text": "Aqua",
+    "pct": "99.6",
+    "function": "solvente"
+   },
+   {
+    "text": "Sodium Salicylate",
+    "pct": "0.4",
+    "function": "conservante"
+   }
+  ],
+  "label_it": "Caso 66\nIngredienti: Aqua, Sodium Salicylate",
+  "inci_label": "Aqua, Sodium Salicylate",
+  "truth": [
+   {
+    "cls": "unknown",
+    "text": "Sodium Salicylate"
+   }
+  ],
+  "faults": [
+   "extra"
+  ],
+  "true_pct": {
+   "Aqua": "99.6",
+   "Sodium Salicylate": "0.4"
+  },
+  "unlisted": []
+ },
+ {
+  "code": "P-067",
+  "name": "Caso 67",
+  "template": "toothpaste",
+  "kind": "toothpaste",
+  "children_u3": false,
+  "spray": false,
+  "professional": false,
+  "date": "2026-11-01",
+  "lines": [
+   {
+    "text": "Aqua",
+    "pct": "98",
+    "function": "solvente"
+   },
+   {
+    "text": "Ethoxydiglycol",
+    "pct": "2",
+    "function": "solvente"
+   }
+  ],
+  "label_it": "Caso 67\nIngredienti: Aqua, Ethoxydiglycol",
+  "inci_label": "Aqua, Ethoxydiglycol",
+  "truth": [
+   {
+    "cls": "condition",
+    "text": "Ethoxydiglycol"
+   }
+  ],
+  "faults": [
+   "extra"
+  ],
+  "true_pct": {
+   "Aqua": "98",
+   "Ethoxydiglycol": "2"
+  },
+  "unlisted": []
+ },
+ {
+  "code": "P-068",
+  "name": "Caso 68",
+  "template": "body_lotion",
+  "kind": "body_lotion",
+  "children_u3": false,
+  "spray": false,
+  "professional": false,
+  "date": "2026-11-01",
+  "lines": [
+   {
+    "text": "Aqua",
+    "pct": "99.9",
+    "function": "solvente"
+   },
+   {
+    "text": "Retinyl Palmitate",
+    "pct": "0.1",
+    "function": ""
+   }
+  ],
+  "label_it": "Caso 68\nIngredienti: Aqua, Retinyl Palmitate",
+  "inci_label": "Aqua, Retinyl Palmitate",
+  "truth": [
+   {
+    "cls": "unknown",
+    "text": "Retinyl Palmitate"
+   },
+   {
+    "cls": "missing_warning",
+    "text": "Retinyl Palmitate"
+   }
+  ],
+  "faults": [
+   "extra"
+  ],
+  "true_pct": {
+   "Aqua": "99.9",
+   "Retinyl Palmitate": "0.1"
+  },
+  "unlisted": []
+ },
+ {
+  "code": "P-069",
+  "name": "Caso 69",
+  "template": "hair_dye",
+  "kind": "hair_dye",
+  "children_u3": false,
+  "spray": false,
+  "professional": false,
+  "date": "2026-11-01",
+  "lines": [
+   {
+    "text": "Aqua",
+    "pct": "97",
+    "function": "solvente"
+   },
+   {
+    "text": "p-Phenylenediamine",
+    "pct": "3",
+    "function": "colorante"
+   }
+  ],
+  "label_it": "Caso 69\nIngredienti: Aqua, p-Phenylenediamine\nRapporto di miscelazione 1:1",
+  "inci_label": "Aqua, p-Phenylenediamine",
+  "truth": [
+   {
+    "cls": "missing_warning",
+    "text": "p-Phenylenediamine"
+   }
+  ],
+  "faults": [
+   "extra"
+  ],
+  "true_pct": {
+   "Aqua": "97",
+   "p-Phenylenediamine": "3"
+  },
+  "unlisted": []
+ },
+ {
+  "code": "P-070",
+  "name": "Caso 70",
+  "template": "hair_dye",
+  "kind": "hair_dye",
+  "children_u3": false,
+  "spray": false,
+  "professional": false,
+  "date": "2026-11-01",
+  "lines": [
+   {
+    "text": "Aqua",
+    "pct": "95",
+    "function": "solvente"
+   },
+   {
+    "text": "p-Phenylenediamine",
+    "pct": "5",
+    "function": "colorante"
+   }
+  ],
+  "label_it": "Caso 70\nIngredienti: Aqua, p-Phenylenediamine\nRapporto di miscelazione 1:1",
+  "inci_label": "Aqua, p-Phenylenediamine",
+  "truth": [
+   {
+    "cls": "over_limit",
+    "text": "p-Phenylenediamine"
+   },
+   {
+    "cls": "missing_warning",
+    "text": "p-Phenylenediamine"
+   }
+  ],
+  "faults": [
+   "extra"
+  ],
+  "true_pct": {
+   "Aqua": "95",
+   "p-Phenylenediamine": "5"
+  },
+  "unlisted": []
+ },
+ {
+  "code": "P-071",
+  "name": "Caso 71",
+  "template": "body_lotion",
+  "kind": "body_lotion",
+  "children_u3": false,
+  "spray": false,
+  "professional": false,
+  "date": "2026-11-01",
+  "lines": [
+   {
+    "text": "Aqua",
+    "pct": "97",
+    "function": "solvente"
+   },
+   {
+    "text": "Triethanolamine",
+    "pct": "3",
+    "function": ""
+   }
+  ],
+  "label_it": "Caso 71\nIngredienti: Aqua, Triethanolamine",
+  "inci_label": "Aqua, Triethanolamine",
+  "truth": [
+   {
+    "cls": "over_limit",
+    "text": "Triethanolamine"
+   }
+  ],
+  "faults": [
+   "extra"
+  ],
+  "true_pct": {
+   "Aqua": "97",
+   "Triethanolamine": "3"
+  },
+  "unlisted": []
+ }
+]

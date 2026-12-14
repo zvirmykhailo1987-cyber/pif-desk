@@ -1,0 +1,875 @@
+{
+ "folder": "round-3 dev set (products, names, questions of this round), scored with the code of round 2",
+ "checks": {
+  "products": 87,
+  "truth_findings": 66,
+  "per_class": {
+   "prohibited": {
+    "rules": {
+     "tp": 10,
+     "fp": 0,
+     "fn": 2,
+     "precision": 1.0,
+     "precision_ci": [
+      0.7225,
+      1.0
+     ],
+     "recall": 0.8333,
+     "recall_ci": [
+      0.552,
+      0.953
+     ]
+    },
+    "naive": {
+     "tp": 10,
+     "fp": 0,
+     "fn": 2,
+     "precision": 1.0,
+     "precision_ci": [
+      0.7225,
+      1.0
+     ],
+     "recall": 0.8333,
+     "recall_ci": [
+      0.552,
+      0.953
+     ]
+    }
+   },
+   "over_limit": {
+    "rules": {
+     "tp": 10,
+     "fp": 0,
+     "fn": 4,
+     "precision": 1.0,
+     "precision_ci": [
+      0.7225,
+      1.0
+     ],
+     "recall": 0.7143,
+     "recall_ci": [
+      0.4535,
+      0.8828
+     ]
+    },
+    "naive": {
+     "tp": 9,
+     "fp": 12,
+     "fn": 5,
+     "precision": 0.4286,
+     "precision_ci": [
+      0.2447,
+      0.6345
+     ],
+     "recall": 0.6429,
+     "recall_ci": [
+      0.3876,
+      0.8366
+     ]
+    }
+   },
+   "condition": {
+    "rules": {
+     "tp": 10,
+     "fp": 2,
+     "fn": 0,
+     "precision": 0.8333,
+     "precision_ci": [
+      0.552,
+      0.953
+     ],
+     "recall": 1.0,
+     "recall_ci": [
+      0.7225,
+      1.0
+     ]
+    },
+    "naive": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 10,
+     "precision": null,
+     "precision_ci": null,
+     "recall": 0.0,
+     "recall_ci": [
+      0.0,
+      0.2775
+     ]
+    }
+   },
+   "missing_warning": {
+    "rules": {
+     "tp": 6,
+     "fp": 3,
+     "fn": 1,
+     "precision": 0.6667,
+     "precision_ci": [
+      0.3542,
+      0.8794
+     ],
+     "recall": 0.8571,
+     "recall_ci": [
+      0.4869,
+      0.9743
+     ]
+    },
+    "naive": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 7,
+     "precision": null,
+     "precision_ci": null,
+     "recall": 0.0,
+     "recall_ci": [
+      0.0,
+      0.3543
+     ]
+    }
+   },
+   "unknown": {
+    "rules": {
+     "tp": 11,
+     "fp": 3,
+     "fn": 1,
+     "precision": 0.7857,
+     "precision_ci": [
+      0.5241,
+      0.9243
+     ],
+     "recall": 0.9167,
+     "recall_ci": [
+      0.6461,
+      0.9851
+     ]
+    },
+    "naive": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 12,
+     "precision": null,
+     "precision_ci": null,
+     "recall": 0.0,
+     "recall_ci": [
+      0.0,
+      0.2425
+     ]
+    }
+   },
+   "formula_sum": {
+    "rules": {
+     "tp": 11,
+     "fp": 0,
+     "fn": 0,
+     "precision": 1.0,
+     "precision_ci": [
+      0.7412,
+      1.0
+     ],
+     "recall": 1.0,
+     "recall_ci": [
+      0.7412,
+      1.0
+     ]
+    },
+    "naive": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 11,
+     "precision": null,
+     "precision_ci": null,
+     "recall": 0.0,
+     "recall_ci": [
+      0.0,
+      0.2588
+     ]
+    }
+   }
+  },
+  "micro": {
+   "rules": {
+    "tp": 58,
+    "fp": 8,
+    "fn": 8,
+    "precision": 0.8788,
+    "precision_ci": [
+     0.7786,
+     0.9373
+    ],
+    "recall": 0.8788,
+    "recall_ci": [
+     0.7786,
+     0.9373
+    ]
+   },
+   "naive": {
+    "tp": 19,
+    "fp": 12,
+    "fn": 47,
+    "precision": 0.6129,
+    "precision_ci": [
+     0.4382,
+     0.7627
+    ],
+    "recall": 0.2879,
+    "recall_ci": [
+     0.1927,
+     0.4064
+    ]
+   }
+  },
+  "statuses": {
+   "nessun_problema_rilevato": 27,
+   "non_conforme": 47,
+   "da_verificare": 13
+  },
+  "unlisted": {
+   "expected": 26,
+   "named_in_note": 26,
+   "flagged_unknown": 0
+  },
+  "disagreements": [
+   {
+    "product": "P-072",
+    "cls": "prohibited",
+    "extra": [],
+    "missed": [
+     "hydroquinone"
+    ]
+   },
+   {
+    "product": "P-072",
+    "cls": "condition",
+    "extra": [
+     "hydroquinone"
+    ],
+    "missed": []
+   },
+   {
+    "product": "P-073",
+    "cls": "over_limit",
+    "extra": [],
+    "missed": [
+     "alpha-arbutin"
+    ]
+   },
+   {
+    "product": "P-073",
+    "cls": "unknown",
+    "extra": [
+     "alpha-arbutin"
+    ],
+    "missed": []
+   },
+   {
+    "product": "P-074",
+    "cls": "over_limit",
+    "extra": [],
+    "missed": [
+     "kojic acid"
+    ]
+   },
+   {
+    "product": "P-074",
+    "cls": "unknown",
+    "extra": [
+     "kojic acid"
+    ],
+    "missed": []
+   },
+   {
+    "product": "P-076",
+    "cls": "over_limit",
+    "extra": [],
+    "missed": [
+     "cetrimonium chloride"
+    ]
+   },
+   {
+    "product": "P-076",
+    "cls": "condition",
+    "extra": [
+     "cetrimonium chloride"
+    ],
+    "missed": []
+   },
+   {
+    "product": "P-078",
+    "cls": "over_limit",
+    "extra": [],
+    "missed": [
+     "methyl salicylate"
+    ]
+   },
+   {
+    "product": "P-078",
+    "cls": "unknown",
+    "extra": [
+     "methyl salicylate"
+    ],
+    "missed": []
+   },
+   {
+    "product": "P-080",
+    "cls": "missing_warning",
+    "extra": [
+     "sodium fluoride"
+    ],
+    "missed": []
+   },
+   {
+    "product": "P-082",
+    "cls": "missing_warning",
+    "extra": [
+     "sodium fluoride"
+    ],
+    "missed": []
+   },
+   {
+    "product": "P-083",
+    "cls": "missing_warning",
+    "extra": [
+     "retinol"
+    ],
+    "missed": []
+   },
+   {
+    "product": "P-085",
+    "cls": "missing_warning",
+    "extra": [],
+    "missed": [
+     "talc"
+    ]
+   },
+   {
+    "product": "P-086",
+    "cls": "unknown",
+    "extra": [],
+    "missed": [
+     "butylphenyl methylpropional"
+    ]
+   },
+   {
+    "product": "P-087",
+    "cls": "prohibited",
+    "extra": [],
+    "missed": [
+     "2-(4-tert-butylbenzyl)propionaldehyde"
+    ]
+   }
+  ],
+  "latency": {
+   "median_ms": 2.21,
+   "p95_ms": 4.01
+  }
+ },
+ "label": {
+  "ingredients": 440,
+  "contained": 440,
+  "witness_ok": 880,
+  "skipped_sum_not_100": 15,
+  "skipped_label_omits": 1,
+  "contained_ci": [
+   0.9913,
+   1.0
+  ],
+  "mean_width_pp": 32.617,
+  "naive_mean_width_pp": 100.0,
+  "label_flags_on_true_over_limit": {
+   "over_limit_truth": 14,
+   "flag:potrebbe superare": 10,
+   "flag:none": 4
+  },
+  "latency": {
+   "median_ms": 3.03
+  }
+ },
+ "resolution": {
+  "rules": {
+   "items": 111,
+   "with_truth": 75,
+   "auto": 70,
+   "auto_right": 56,
+   "auto_wrong": 14,
+   "to_person": 20,
+   "to_person_top_right": 12,
+   "to_person_any_right": 12,
+   "none_right": 16,
+   "none_missed": 5,
+   "auto_precision": 0.8,
+   "auto_precision_ci": [
+    0.6918,
+    0.877
+   ],
+   "auto_recall": 0.7467,
+   "auto_recall_ci": [
+    0.6379,
+    0.8314
+   ],
+   "recall_after_person": 0.9067,
+   "by_variant": {
+    "annex_alias": {
+     "n": 12,
+     "certain": 12,
+     "auto_right": 12
+    },
+    "bad_cas": {
+     "n": 6,
+     "certain": 6,
+     "auto_right": 6
+    },
+    "cas_only": {
+     "n": 1,
+     "certain": 1,
+     "auto_right": 1
+    },
+    "case": {
+     "n": 14,
+     "certain": 14,
+     "auto_right": 14
+    },
+    "chemical_name": {
+     "n": 2,
+     "none": 1,
+     "none_right": 1,
+     "certain": 1,
+     "auto_right": 1
+    },
+    "exact": {
+     "n": 4,
+     "certain": 4,
+     "auto_right": 4
+    },
+    "generic": {
+     "n": 6,
+     "none": 4,
+     "none_right": 4,
+     "doubtful": 2,
+     "person_top_wrong": 2
+    },
+    "inci_by_cas": {
+     "n": 2,
+     "none": 2,
+     "none_right": 1,
+     "none_missed": 1
+    },
+    "invented": {
+     "n": 8,
+     "none": 8,
+     "none_right": 8
+    },
+    "italian": {
+     "n": 17,
+     "certain": 10,
+     "auto_right": 10,
+     "doubtful": 4,
+     "person_top_right": 4,
+     "none": 3,
+     "none_right": 1,
+     "none_missed": 2
+    },
+    "less_specific": {
+     "n": 4,
+     "doubtful": 4,
+     "person_top_wrong": 4
+    },
+    "name_cas": {
+     "n": 7,
+     "certain": 7,
+     "auto_right": 7
+    },
+    "ordinary": {
+     "n": 17,
+     "certain": 14,
+     "auto_wrong": 14,
+     "doubtful": 2,
+     "person_top_wrong": 2,
+     "none": 1,
+     "none_right": 1
+    },
+    "typo1": {
+     "n": 7,
+     "doubtful": 6,
+     "person_top_right": 6,
+     "certain": 1,
+     "auto_right": 1
+    },
+    "typo2": {
+     "n": 4,
+     "doubtful": 2,
+     "person_top_right": 2,
+     "none": 2,
+     "none_missed": 2
+    }
+   }
+  },
+  "naive": {
+   "items": 111,
+   "with_truth": 75,
+   "auto": 33,
+   "auto_right": 24,
+   "auto_wrong": 9,
+   "to_person": 0,
+   "to_person_top_right": 0,
+   "to_person_any_right": 0,
+   "none_right": 29,
+   "none_missed": 49,
+   "auto_precision": 0.7273,
+   "auto_precision_ci": [
+    0.5578,
+    0.8493
+   ],
+   "auto_recall": 0.32,
+   "auto_recall_ci": [
+    0.2254,
+    0.4321
+   ],
+   "recall_after_person": 0.32
+  }
+ },
+ "qa": {
+  "questions": 48,
+  "answerable": 30,
+  "recall@5_bm25": 0.9333,
+  "recall@5_bm25_ci": [
+   0.7868,
+   0.9815
+  ],
+  "recall@5_ngram": 0.9333,
+  "recall@5_ngram_ci": [
+   0.7868,
+   0.9815
+  ],
+  "recall@5_hybrid": 0.9667,
+  "recall@5_hybrid_ci": [
+   0.8333,
+   0.9941
+  ],
+  "systems": {
+   "rules": {
+    "sentences": 31,
+    "kept": 31,
+    "answered_right_source": 21,
+    "kept_citations": 31,
+    "kept_citations_expected": 21,
+    "answered_other_source": 6,
+    "silent": 18,
+    "refused_right": 14,
+    "refused_wrong": 3,
+    "answered_silent": 4,
+    "right_source_rate": 0.7,
+    "right_source_ci": [
+     0.5212,
+     0.8334
+    ],
+    "refusal_precision": 0.8235,
+    "refusal_recall": 0.7778,
+    "groundedness": 1.0,
+    "citation_accuracy": 0.6774,
+    "rows": [
+     {
+      "id": "q01",
+      "refused": false,
+      "sources": [
+       "it:art11.1"
+      ]
+     },
+     {
+      "id": "q02",
+      "refused": false,
+      "sources": [
+       "it:art11.1"
+      ]
+     },
+     {
+      "id": "q03",
+      "refused": false,
+      "sources": [
+       "it:art10.1"
+      ]
+     },
+     {
+      "id": "q04",
+      "refused": false,
+      "sources": [
+       "it:art10.3"
+      ]
+     },
+     {
+      "id": "q05",
+      "refused": false,
+      "sources": [
+       "it:art10.1"
+      ]
+     },
+     {
+      "id": "q06",
+      "refused": false,
+      "sources": [
+       "it:pre.a"
+      ]
+     },
+     {
+      "id": "q07",
+      "refused": false,
+      "sources": [
+       "it:pre.b"
+      ]
+     },
+     {
+      "id": "q08",
+      "refused": false,
+      "sources": [
+       "it:annexI.A.3"
+      ]
+     },
+     {
+      "id": "q09",
+      "refused": false,
+      "sources": [
+       "it:art10.1"
+      ]
+     },
+     {
+      "id": "q10",
+      "refused": false,
+      "sources": [
+       "it:annexI.B.3"
+      ]
+     },
+     {
+      "id": "q11",
+      "refused": false,
+      "sources": [
+       "V/29"
+      ]
+     },
+     {
+      "id": "q12",
+      "refused": false,
+      "sources": [
+       "III/98"
+      ]
+     },
+     {
+      "id": "q13",
+      "refused": false,
+      "sources": [
+       "II/1670"
+      ]
+     },
+     {
+      "id": "q14",
+      "refused": false,
+      "sources": [
+       "III/12"
+      ]
+     },
+     {
+      "id": "q15",
+      "refused": false,
+      "sources": [
+       "VI/3"
+      ]
+     },
+     {
+      "id": "q16",
+      "refused": false,
+      "sources": [
+       "II/1730"
+      ]
+     },
+     {
+      "id": "q17",
+      "refused": false,
+      "sources": [
+       "it:art19.1"
+      ]
+     },
+     {
+      "id": "q18",
+      "refused": false,
+      "sources": [
+       "it:art15.1"
+      ]
+     },
+     {
+      "id": "q19",
+      "refused": false,
+      "sources": [
+       "it:art18.1"
+      ]
+     },
+     {
+      "id": "q20",
+      "refused": false,
+      "sources": [
+       "it:annexI.A.9"
+      ]
+     },
+     {
+      "id": "q21",
+      "refused": false,
+      "sources": [
+       "SCCS/1601/18§125"
+      ]
+     },
+     {
+      "id": "q22",
+      "refused": false,
+      "sources": [
+       "SCCS/1601/18§2"
+      ]
+     },
+     {
+      "id": "q23",
+      "refused": false,
+      "sources": [
+       "III/31"
+      ]
+     },
+     {
+      "id": "q24",
+      "refused": false,
+      "sources": [
+       "V/4"
+      ]
+     },
+     {
+      "id": "s01",
+      "refused": true,
+      "sources": []
+     },
+     {
+      "id": "s02",
+      "refused": true,
+      "sources": []
+     },
+     {
+      "id": "s03",
+      "refused": true,
+      "sources": []
+     },
+     {
+      "id": "s04",
+      "refused": true,
+      "sources": []
+     },
+     {
+      "id": "s05",
+      "refused": true,
+      "sources": []
+     },
+     {
+      "id": "s06",
+      "refused": true,
+      "sources": []
+     },
+     {
+      "id": "s07",
+      "refused": true,
+      "sources": []
+     },
+     {
+      "id": "s08",
+      "refused": true,
+      "sources": []
+     },
+     {
+      "id": "s09",
+      "refused": true,
+      "sources": []
+     },
+     {
+      "id": "q25",
+      "refused": false,
+      "sources": [
+       "it:art15.1"
+      ]
+     },
+     {
+      "id": "q26",
+      "refused": false,
+      "sources": [
+       "it:pre.e"
+      ]
+     },
+     {
+      "id": "q27",
+      "refused": false,
+      "sources": [
+       "it:art17"
+      ]
+     },
+     {
+      "id": "q28",
+      "refused": true,
+      "sources": []
+     },
+     {
+      "id": "q29",
+      "refused": true,
+      "sources": []
+     },
+     {
+      "id": "q30",
+      "refused": true,
+      "sources": []
+     },
+     {
+      "id": "s10",
+      "refused": false,
+      "sources": [
+       "it:art11.2"
+      ]
+     },
+     {
+      "id": "s11",
+      "refused": true,
+      "sources": []
+     },
+     {
+      "id": "s12",
+      "refused": true,
+      "sources": []
+     },
+     {
+      "id": "s13",
+      "refused": true,
+      "sources": []
+     },
+     {
+      "id": "s14",
+      "refused": true,
+      "sources": []
+     },
+     {
+      "id": "s15",
+      "refused": true,
+      "sources": []
+     },
+     {
+      "id": "s16",
+      "refused": false,
+      "sources": [
+       "it:art11.2"
+      ]
+     },
+     {
+      "id": "s17",
+      "refused": false,
+      "sources": [
+       "SCCS/1601/18§11"
+      ]
+     },
+     {
+      "id": "s18",
+      "refused": false,
+      "sources": [
+       "VI/27a"
+      ]
+     }
+    ]
+   }
+  }
+ }
+}

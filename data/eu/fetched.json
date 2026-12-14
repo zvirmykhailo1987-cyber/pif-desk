@@ -1,0 +1,245 @@
+{
+ "fetched_at": "2026-12-02T13:05:31+00:00",
+ "files": {
+  "02009R1223-20260518.xhtml": {
+   "source": "http://publications.europa.eu/resource/cellar/9382f98e-9b27-11f1-b25c-01aa75ed71a1",
+   "bytes": 3890782,
+   "sha256": "b17993ae2a05962e1746145bd7c61d55f950af7afc0d434785d279f526c2256b",
+   "cached": true
+  },
+  "02009R1223-20240424.xhtml": {
+   "source": "http://publications.europa.eu/resource/cellar/9113aba6-2425-11ef-a195-01aa75ed71a1",
+   "bytes": 3801844,
+   "sha256": "d8a789edc6e29867e72501be2ae088f9e607f2e16269ea3cafdaad2aa2b8f817",
+   "cached": true
+  },
+  "02009R1223-20260518.ita.xhtml": {
+   "source": "http://publications.europa.eu/resource/cellar/9382f98e-9b27-11f1-b25c-01aa75ed71a1",
+   "bytes": 3942242,
+   "sha256": "c5564296b7579b0cd1c6e23663e1fad41e0fe6f11a79d7ca2bad914dfdd5d85b",
+   "cached": false
+  },
+  "SCCS_1601_18.pdf": {
+   "source": "https://ec.europa.eu/health/system/files/2021-08/sccs_o_223_0.pdf",
+   "bytes": 1617137,
+   "sha256": "11babfd98e1665508d4192692fec334b64eab6655f65bcb4571587a860dc4760",
+   "cached": true
+  },
+  "SCCS_1575_16.pdf": {
+   "source": "https://ec.europa.eu/health/system/files/2021-08/sccs_o_195.pdf",
+   "error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://health.ec.europa.eu/system/files/2021-08/sccs_o_195.pdf'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web"
+  }
+ },
+ "versions": [
+  {
+   "celex": "02009R1223-20100111",
+   "date": "2010-01-11",
+   "cellar": "ed58c849-1e0a-4622-9951-1ca1948ec118"
+  },
+  {
+   "celex": "02009R1223-20130711",
+   "date": "2013-07-11",
+   "cellar": "4917bd05-050e-4722-9da5-ec81185ead1f"
+  },
+  {
+   "celex": "02009R1223-20130901",
+   "date": "2013-09-01",
+   "cellar": "15a48940-9f20-4c37-8425-6ff822b141c2"
+  },
+  {
+   "celex": "02009R1223-20140401",
+   "date": "2014-04-01",
+   "cellar": "f1324ff0-b022-4d38-adf9-c4d25ce8afd0"
+  },
+  {
+   "celex": "02009R1223-20140701",
+   "date": "2014-07-01",
+   "cellar": "83f1e317-e7a8-4d6c-8a34-aa58739aebb2"
+  },
+  {
+   "celex": "02009R1223-20140829",
+   "date": "2014-08-29",
+   "cellar": "ac988f5a-25d5-4c62-8d65-07dbb69c9283"
+  },
+  {
+   "celex": "02009R1223-20150416",
+   "date": "2015-04-16",
+   "cellar": "ab38cac2-477b-42cb-ad15-4bdf93ff4e16"
+  },
+  {
+   "celex": "02009R1223-20150716",
+   "date": "2015-07-16",
+   "cellar": "369b5af4-297d-4479-9ca3-ae70d828e968"
+  },
+  {
+   "celex": "02009R1223-20150810",
+   "date": "2015-08-10",
+   "cellar": "c88d6ec5-728a-4eec-bb88-cd40711fc3eb"
+  },
+  {
+   "celex": "02009R1223-20150818",
+   "date": "2015-08-18",
+   "cellar": "49792cd1-0b41-4b1a-81b0-1e91771287dd"
+  },
+  {
+   "celex": "02009R1223-20160325",
+   "date": "2016-03-25",
+   "cellar": "2abbb366-bd9b-4d13-ab14-b8e0aeb39110"
+  },
+  {
+   "celex": "02009R1223-20160512",
+   "date": "2016-05-12",
+   "cellar": "47c0d872-fc9e-4d3a-bff8-6fc5dffaec4e"
+  },
+  {
+   "celex": "02009R1223-20160810",
+   "date": "2016-08-10",
+   "cellar": "a64ecb6f-5086-4f6d-9989-e660a3cc1cc6"
+  },
+  {
+   "celex": "02009R1223-20160812",
+   "date": "2016-08-12",
+   "cellar": "32fa2735-8f2e-44ec-96a2-c6ca11e962e1"
+  },
+  {
+   "celex": "02009R1223-20170303",
+   "date": "2017-03-03",
+   "cellar": "e2b241fc-7fa4-43e0-98dc-e2ce44f7e43e"
+  },
+  {
+   "celex": "02009R1223-20170727",
+   "date": "2017-07-27",
+   "cellar": "51b34337-b503-4315-8c33-3119fdb3b681"
+  },
+  {
+   "celex": "02009R1223-20170903",
+   "date": "2017-09-03",
+   "cellar": "f6e46b3f-682f-40d6-9fde-00bc68ff1b1a"
+  },
+  {
+   "celex": "02009R1223-20171225",
+   "date": "2017-12-25",
+   "cellar": "1828937e-d586-4ebc-830b-a707a3021d52"
+  },
+  {
+   "celex": "02009R1223-20180711",
+   "date": "2018-07-11",
+   "cellar": "abefdb31-7c48-4e39-a65a-be8cec36e7a0"
+  },
+  {
+   "celex": "02009R1223-20180801",
+   "date": "2018-08-01",
+   "cellar": "3a4635da-e999-4ea2-8e2a-8f367e28fccf"
+  },
+  {
+   "celex": "02009R1223-20190617",
+   "date": "2019-06-17",
+   "cellar": "94445d5f-b8aa-11e9-9d01-01aa75ed71a1"
+  },
+  {
+   "celex": "02009R1223-20190813",
+   "date": "2019-08-13",
+   "cellar": "ef2c2359-e5fb-11e9-9c4e-01aa75ed71a1"
+  },
+  {
+   "celex": "02009R1223-20191127",
+   "date": "2019-11-27",
+   "cellar": "db78762d-1206-11ea-8c1f-01aa75ed71a1"
+  },
+  {
+   "celex": "02009R1223-20191218",
+   "date": "2019-12-18",
+   "cellar": "f59cb92a-64d2-11ea-b735-01aa75ed71a1"
+  },
+  {
+   "celex": "02009R1223-20200501",
+   "date": "2020-05-01",
+   "cellar": "eeac61ad-a66a-11ea-bb7a-01aa75ed71a1"
+  },
+  {
+   "celex": "02009R1223-20201203",
+   "date": "2020-12-03",
+   "cellar": "1988348b-566e-11eb-b59f-01aa75ed71a1"
+  },
+  {
+   "celex": "02009R1223-20210526",
+   "date": "2021-05-26",
+   "cellar": "e7188c75-b7c8-11eb-8aca-01aa75ed71a1"
+  },
+  {
+   "celex": "02009R1223-20210617",
+   "date": "2021-06-17",
+   "cellar": "2f321b47-de68-11eb-895a-01aa75ed71a1"
+  },
+  {
+   "celex": "02009R1223-20210823",
+   "date": "2021-08-23",
+   "cellar": "1b159542-0529-11ec-b5d3-01aa75ed71a1"
+  },
+  {
+   "celex": "02009R1223-20211001",
+   "date": "2021-10-01",
+   "cellar": "14293a4b-3c02-11ec-89db-01aa75ed71a1"
+  },
+  {
+   "celex": "02009R1223-20220301",
+   "date": "2022-03-01",
+   "cellar": "26a0a576-88d0-11ec-8c40-01aa75ed71a1"
+  },
+  {
+   "celex": "02009R1223-20220731",
+   "date": "2022-07-31",
+   "cellar": "5e4f64c5-0d41-11ed-b11c-01aa75ed71a1"
+  },
+  {
+   "celex": "02009R1223-20221006",
+   "date": "2022-10-06",
+   "cellar": "fc816f72-43eb-11ed-92ed-01aa75ed71a1"
+  },
+  {
+   "celex": "02009R1223-20221217",
+   "date": "2022-12-17",
+   "cellar": "3c4acaa1-6a6c-11ed-b14f-01aa75ed71a1"
+  },
+  {
+   "celex": "02009R1223-20230816",
+   "date": "2023-08-16",
+   "cellar": "ade14bc2-4126-11ee-b2f2-01aa75ed71a1"
+  },
+  {
+   "celex": "02009R1223-20231201",
+   "date": "2023-12-01",
+   "cellar": "109a421b-9912-11ee-b164-01aa75ed71a1"
+  },
+  {
+   "celex": "02009R1223-20240404",
+   "date": "2024-04-04",
+   "cellar": "6e327011-f6a5-11ee-a251-01aa75ed71a1"
+  },
+  {
+   "celex": "02009R1223-20240424",
+   "date": "2024-04-24",
+   "cellar": "9113aba6-2425-11ef-a195-01aa75ed71a1"
+  },
+  {
+   "celex": "02009R1223-20250501",
+   "date": "2025-05-01",
+   "cellar": "bb517d56-2a9c-11f0-8a44-01aa75ed71a1"
+  },
+  {
+   "celex": "02009R1223-20250901",
+   "date": "2025-09-01",
+   "cellar": "ae5a2381-9368-11f0-97c8-01aa75ed71a1"
+  },
+  {
+   "celex": "02009R1223-20260501",
+   "date": "2026-05-01",
+   "cellar": "c27f93f3-279f-11f1-a7dd-01aa75ed71a1"
+  },
+  {
+   "celex": "02009R1223-20260518",
+   "date": "2026-05-18",
+   "cellar": "9382f98e-9b27-11f1-b25c-01aa75ed71a1"
+  }
+ ]
+}

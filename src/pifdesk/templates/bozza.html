@@ -1,0 +1,82 @@
+{% extends "base.html" %}
+{% block title %}Bozza {{ run.id }}{% endblock %}
+{% block content %}
+<div class="head">
+  <div><p class="eyebrow">Bozza {{ run.id }} · normativa al {{ st.date }}{% if st.report %} · {{ st.report.law }}{% endif %} · stesura: {{ st.drafter }}</p>
+    <h1>{{ st.product.name }}</h1>
+    <p class="lead">Ogni frase porta la sua fonte e la citazione testuale. Le frasi che il verificatore non ha potuto confermare sono barrate, con il motivo, e non entrano nell'esportazione.</p></div>
+  <div class="head-actions">
+    {% if st.sections %}<a class="btn" href="/bozze/{{ run.id }}/bozza.html">{{ m.icon('doc') }}Esporta HTML</a><a class="btn" href="/bozze/{{ run.id }}/bozza.docx">{{ m.icon('print') }}Esporta DOCX</a>{% endif %}
+  </div>
+</div>
+<ol class="steps" aria-label="Avanzamento">
+  {% for s in STEPS %}<li class="{{ 'done' if loop.index0 < step_i else ('now' if loop.index0 == step_i else '') }}">{{ step_label(s) }}</li>{% endfor %}
+</ol>
+
+{% if run.step == 'resolve' %}
+<section class="card">
+  <h2>Ingredienti da confermare</h2>
+  <p class="sub">Il codice non li ha identificati con certezza. Scegli l'ingrediente giusto o dichiara che non è identificabile: in quel caso resterà «non determinabile» nei controlli, mai «conforme».</p>
+  {% for pnd in st.pending %}
+  <form method="post" action="/bozze/{{ run.id }}/ingrediente" class="bar">
+    <input type="hidden" name="csrf" value="{{ csrf }}"><input type="hidden" name="text" value="{{ pnd.text }}">
+    <div><strong class="mono">{{ pnd.text }}</strong><p class="small muted">{{ pnd.reason }}</p></div>
+    <label class="field">Ingrediente
+      <select name="choice">{% for c in pnd.candidates %}<option value="{{ c.ingredient_id }}">{{ c.name }} ({{ c.why }})</option>{% endfor %}<option value="">Non identificabile</option></select></label>
+    <button class="btn primary" type="submit">Conferma</button>
+  </form>
+  {% endfor %}
+</section>
+{% endif %}
+
+{% if st.report %}
+<section class="card">
+  <h2>Controlli</h2>
+  <p>{{ m.status(st.report.status) }} <span class="small muted">{{ st.report.findings | length }} rilievi; frasi verificate: {{ kept }}, scartate: {{ dropped }}.</span></p>
+  {% if st.usage %}<p class="small muted section-gap">Modello: {% for u in st.usage %}{{ u.section }} {{ u.error or (u.provider ~ ' ' ~ u.model ~ (' (cassetta)' if u.cached else '')) }}{{ '; ' if not loop.last }}{% endfor %}</p>{% endif %}
+</section>
+{% endif %}
+
+{% if st.checklist %}
+<section>
+  <h2>Elenco di controllo del PIF</h2>
+  <p class="sub">Art. 11, par. 2: cosa deve contenere il fascicolo e cosa c'è in questa bozza.</p>
+  <div class="table-wrap"><table><thead><tr><th>Voce</th><th>Contenuto</th><th>Stato</th><th>Testo dell'articolo</th></tr></thead><tbody>
+  {% for c in st.checklist %}<tr><td class="mono">{{ c.item }})</td><td>{{ c.label }}</td><td>{% if c.status == 'presente' %}<span class="status ok">presente</span>{% elif c.status == 'mancante' %}<span class="status stop">mancante</span>{% else %}<span class="status warn">{{ c.status }}</span>{% endif %}</td><td class="small muted">«{{ c.quote }}»</td></tr>{% endfor %}
+  </tbody></table></div>
+</section>
+{% endif %}
+
+{% if st.sections %}
+<section>
+  <h2>Relazione sulla sicurezza — parte A (bozza)</h2>
+  <p class="sub">Per ogni sezione il valutatore accetta, modifica o respinge. La parte B (valutazione) e la firma restano sue.</p>
+  {% for s in st.sections %}
+  {% set rv = st.reviews.get(s.id) %}
+  <article class="section-card" id="{{ s.id }}">
+    <div class="section-head"><h3>{{ s.id }}. {{ s.title }}</h3>
+      <span>{% if s.silent %}<span class="tag">fonti silenti</span> {% endif %}<span class="tag{{ ' model' if s.drafter == 'modello' }}">{{ s.drafter }}</span>
+        {% if rv %}<span class="status {{ {'accepted': 'ok', 'edited': 'warn', 'rejected': 'stop'}[rv.status] }}">{{ {'accepted': 'accettata', 'edited': 'modificata', 'rejected': 'respinta'}[rv.status] }}</span>{% endif %}</span></div>
+    <div class="section-body">
+      {% if rv and rv.status == 'edited' %}<pre class="para">{{ rv.text }}</pre><details><summary>Testo proposto</summary>{% for x in s.sentences %}{{ m.sentence(x) }}{% endfor %}</details>
+      {% else %}{% for x in s.sentences %}{{ m.sentence(x) }}{% else %}<p class="muted">Nessuna frase.</p>{% endfor %}{% endif %}
+    </div>
+    {% if run.step in ('review', 'done') %}
+    <form class="review" method="post" action="/bozze/{{ run.id }}/sezione/{{ s.id }}">
+      <input type="hidden" name="csrf" value="{{ csrf }}">
+      <label class="field">Testo del valutatore (solo per «Modifica»)<textarea name="text">{{ rv.text if rv else '' }}</textarea></label>
+      <label class="field">Nota <input type="text" name="note" maxlength="500" value="{{ rv.note if rv else '' }}"></label>
+      <div class="actions">
+        <button class="btn small" name="decision" value="accepted" type="submit">{{ m.icon('check') }}Accetta</button>
+        <button class="btn small" name="decision" value="edited" type="submit">{{ m.icon('pen') }}Modifica</button>
+        <button class="btn small danger" name="decision" value="rejected" type="submit">{{ m.icon('x') }}Respingi</button>
+      </div>
+    </form>
+    {% endif %}
+  </article>
+  {% endfor %}
+</section>
+{% elif run.step != 'resolve' %}
+{{ m.empty("La bozza non è stata ancora scritta.", 'clock', '/prodotti/' ~ run.product_id, 'Torna al prodotto') }}
+{% endif %}
+{% endblock %}

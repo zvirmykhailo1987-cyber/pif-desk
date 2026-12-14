@@ -1,0 +1,37 @@
+{
+ "purpose": "qa",
+ "prompt_version": "qa-v1",
+ "cache_id": "qual e l'indirizzo email dell'autorita competente italiana?",
+ "answer": {
+  "refused": false,
+  "sentences": [
+   {
+    "text": "Secondo la fonte: «Documentazione informativa sul prodotto.».",
+    "citations": [
+     {
+      "source": "it:art11.3",
+      "quote": "Documentazione informativa sul prodotto."
+     }
+    ]
+   },
+   {
+    "text": "Il limite è del 7,5 % per tutti i prodotti.",
+    "citations": [
+     {
+      "source": "it:art11.3",
+      "quote": "Documentazione informativa sul prodotto."
+     }
+    ]
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 719,
+  "output_tokens": 92,
+  "ms": 0,
+  "cost_usd": 0.0,
+  "cached": false,
+  "provider": "fake",
+  "model": "fake-qa-v1"
+ }
+}

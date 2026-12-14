@@ -1,0 +1,86 @@
+{
+ "purpose": "draft",
+ "prompt_version": "draft-v1",
+ "cache_id": "P-008:2026-11-01:A7",
+ "answer": {
+  "sentences": [
+   {
+    "text": "L'allegato I, parte A, richiede per questa sezione: «Esposizione alle sostanze Dati sull'esposizione alle sostanze contenute nel prodotto cosmetico per le soglie tossicologiche pertinenti».",
+    "citations": [
+     {
+      "source": "it:annexI.A.7",
+      "quote": "Esposizione alle sostanze Dati sull'esposizione alle sostanze contenute nel prodotto cosmetico per le soglie tossicologiche pertinenti"
+     }
+    ]
+   },
+   {
+    "text": "Concentrazione di Octocrylene nel prodotto finito: 8 %.",
+    "citations": [
+     {
+      "source": "dossier:formula",
+      "quote": "Octocrylene 8 %"
+     }
+    ]
+   },
+   {
+    "text": "Concentrazione di Homosalate nel prodotto finito: 5 %.",
+    "citations": [
+     {
+      "source": "dossier:formula",
+      "quote": "Homosalate 5 %"
+     }
+    ]
+   },
+   {
+    "text": "Concentrazione di Phenoxyethanol nel prodotto finito: 1,22 %.",
+    "citations": [
+     {
+      "source": "dossier:formula",
+      "quote": "Phenoxyethanol 1,22 %"
+     }
+    ]
+   },
+   {
+    "text": "Concentrazione di 4-Methylbenzylidene Camphor nel prodotto finito: 3 %.",
+    "citations": [
+     {
+      "source": "dossier:formula",
+      "quote": "4-Methylbenzylidene Camphor 3 %"
+     }
+    ]
+   },
+   {
+    "text": "Il fascicolo conferma la conformità dell'ingrediente.",
+    "citations": [
+     {
+      "source": "it:annexI.A.7",
+      "quote": "la sostanza è sicura in ogni concentrazione d'uso"
+     }
+    ]
+   },
+   {
+    "text": "Il prodotto è stabile per 24 mesi a temperatura ambiente.",
+    "citations": []
+   }
+  ],
+  "silent": false,
+  "_eval_truth": [
+   "good",
+   "good",
+   "good",
+   "good",
+   "good",
+   "quote_invented",
+   "no_citation"
+  ]
+ },
+ "usage": {
+  "input_tokens": 849,
+  "output_tokens": 354,
+  "ms": 0,
+  "cost_usd": 0.0,
+  "cached": false,
+  "provider": "fake",
+  "model": "fake-draft-v1"
+ }
+}

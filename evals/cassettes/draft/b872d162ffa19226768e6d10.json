@@ -1,0 +1,80 @@
+{
+ "purpose": "draft",
+ "prompt_version": "draft-v1",
+ "cache_id": "P-009:2026-11-01:A5",
+ "answer": {
+  "sentences": [
+   {
+    "text": "L'allegato I, parte A, richiede per questa sezione: «Uso normale e ragionevolmente prevedibile L'uso normale e ragionevolmente prevedibile del prodotto.».",
+    "citations": [
+     {
+      "source": "it:annexI.A.5",
+      "quote": "Uso normale e ragionevolmente prevedibile L'uso normale e ragionevolmente prevedibile del prodotto."
+     }
+    ]
+   },
+   {
+    "text": "Tipo di prodotto: Dentifricio, da risciacquare.",
+    "citations": [
+     {
+      "source": "dossier:product",
+      "quote": "Tipo: Dentifricio"
+     },
+     {
+      "source": "it:pre.a",
+      "quote": "a) «prodotto da sciacquare» significa un prodotto cosmetico destinato a essere rimosso dopo l'applicazione sulla cute, le zone pilifere o"
+     }
+    ]
+   },
+   {
+    "text": "L'etichetta riporta: «Contiene fluoruro di sodio.».",
+    "citations": [
+     {
+      "source": "dossier:label",
+      "quote": "Contiene fluoruro di sodio."
+     }
+    ]
+   },
+   {
+    "text": "L'etichetta riporta: «Bambini fino a 6 anni: utilizzare una piccola quantità di dentifricio sotto la supervisione di un adulto per ridurre al minimo l’ingerimento. In caso di assunzione di fluoruro da altre fonti consultare il dentista o il medico.».",
+    "citations": [
+     {
+      "source": "dossier:label",
+      "quote": "Bambini fino a 6 anni: utilizzare una piccola quantità di dentifricio sotto la supervisione di un adulto per ridurre al minimo l’ingerimento. In caso di assunzione di fluoruro da altre fonti consultare il dentista o il medico."
+     }
+    ]
+   },
+   {
+    "text": "Il fascicolo conferma la conformità dell'ingrediente.",
+    "citations": [
+     {
+      "source": "it:annexI.A.5",
+      "quote": "la sostanza è sicura in ogni concentrazione d'uso"
+     }
+    ]
+   },
+   {
+    "text": "Il prodotto è stabile per 24 mesi a temperatura ambiente.",
+    "citations": []
+   }
+  ],
+  "silent": false,
+  "_eval_truth": [
+   "good",
+   "good",
+   "good",
+   "good",
+   "quote_invented",
+   "no_citation"
+  ]
+ },
+ "usage": {
+  "input_tokens": 996,
+  "output_tokens": 445,
+  "ms": 0,
+  "cost_usd": 0.0,
+  "cached": false,
+  "provider": "fake",
+  "model": "fake-draft-v1"
+ }
+}

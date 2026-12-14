@@ -1,0 +1,37 @@
+{
+ "purpose": "qa",
+ "prompt_version": "qa-v1",
+ "cache_id": "what noael did the sccs use for salicylic acid?",
+ "answer": {
+  "refused": false,
+  "sentences": [
+   {
+    "text": "Secondo la fonte: «Following review of the available toxicology data, the pivotal study (for deriving the point of departure (POD) as a toxicological».",
+    "citations": [
+     {
+      "source": "SCCS/1601/18§125",
+      "quote": "Following review of the available toxicology data, the pivotal study (for deriving the point of departure (POD) as a toxicological"
+     }
+    ]
+   },
+   {
+    "text": "Il limite è del 7,5 % per tutti i prodotti.",
+    "citations": [
+     {
+      "source": "SCCS/1601/18§125",
+      "quote": "Following review of the available toxicology data, the pivotal study (for deriving the point of departure (POD) as a toxicological"
+     }
+    ]
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 1815,
+  "output_tokens": 165,
+  "ms": 0,
+  "cost_usd": 0.0,
+  "cached": false,
+  "provider": "fake",
+  "model": "fake-qa-v1"
+ }
+}

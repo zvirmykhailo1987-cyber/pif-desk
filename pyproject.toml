@@ -1,0 +1,75 @@
+[project]
+name = "pif-desk"
+version = "0.1.0"
+description = "Drafts the EU cosmetic Product Information File on open EU data: annex checks in code, label reverse-engineering, cited CPSR Part A drafts verified sentence by sentence; a qualified safety assessor decides."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Mykhailo Zvir" }]
+requires-python = ">=3.12"
+dependencies = [
+  "fastapi>=0.115",
+  "uvicorn>=0.30",
+  "jinja2>=3.1",
+  "python-multipart>=0.0.20",
+  "httpx>=0.27",
+  "mcp>=1.2",
+  "pypdf>=5.0",
+  "defusedxml>=0.7",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "pytest-cov>=6", "hypothesis>=6.120,<=6.170.17", "ruff>=0.8", "mypy>=1.13", "pip-audit>=2.7", "bandit>=1.8",
+       "scipy>=1.14", "python-hcl2>=5.1"]
+
+[project.scripts]
+pif-desk = "pifdesk.cli:main"
+pif-desk-web = "pifdesk.web:main"
+pif-desk-mcp = "pifdesk.mcp_server:main"
+
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+pifdesk = ["templates/*.html", "static/*", "static/fonts/*", "data/*.json"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src", "tests"]
+
+[tool.coverage.run]
+branch = true
+source = ["pifdesk"]
+
+[tool.coverage.report]
+fail_under = 90
+show_missing = true
+exclude_also = ['if __name__ == .__main__.:', 'def main\(\)', 'if TYPE_CHECKING:', '\.\.\.$']
+
+[tool.ruff]
+line-length = 130
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP", "S", "SIM", "RUF"]
+ignore = ["S101", "E501", "RUF001", "RUF002", "RUF003"]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/*" = ["S", "B", "RUF012", "E501"]
+"scripts/*" = ["S", "E501", "E402"]
+"src/pifdesk/synth/*" = ["S311"]
+"src/pifdesk/evals.py" = ["S311"]
+
+[tool.mypy]
+python_version = "3.12"
+strict = true
+ignore_missing_imports = true
+mypy_path = "src"
+packages = ["pifdesk"]
+
+[tool.bandit]
+skips = ["B101", "B311"]

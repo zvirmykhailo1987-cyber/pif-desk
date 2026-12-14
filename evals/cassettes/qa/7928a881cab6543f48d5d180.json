@@ -1,0 +1,37 @@
+{
+ "purpose": "qa",
+ "prompt_version": "qa-v1",
+ "cache_id": "qual e il limite dell'omosalato nei prodotti per il viso?",
+ "answer": {
+  "refused": false,
+  "sentences": [
+   {
+    "text": "Secondo la fonte: «Acido benzoico, 2-idrossi-, 3,3,5-trimetilcicloesil estere/Homosalato».",
+    "citations": [
+     {
+      "source": "VI/3",
+      "quote": "Acido benzoico, 2-idrossi-, 3,3,5-trimetilcicloesil estere/Homosalato"
+     }
+    ]
+   },
+   {
+    "text": "Il limite è del 7,5 % per tutti i prodotti.",
+    "citations": [
+     {
+      "source": "VI/3",
+      "quote": "Acido benzoico, 2-idrossi-, 3,3,5-trimetilcicloesil estere/Homosalato"
+     }
+    ]
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 1452,
+  "output_tokens": 110,
+  "ms": 0,
+  "cost_usd": 0.0,
+  "cached": false,
+  "provider": "fake",
+  "model": "fake-qa-v1"
+ }
+}

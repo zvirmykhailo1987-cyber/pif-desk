@@ -1,0 +1,66 @@
+{
+ "purpose": "draft",
+ "prompt_version": "draft-v1",
+ "cache_id": "P-004:2026-11-01:A10",
+ "answer": {
+  "sentences": [
+   {
+    "text": "L'allegato I, parte A, richiede per questa sezione: «Informazioni sul prodotto cosmetico Altre informazioni pertinenti, ad esempio studi disponibili, effettuati su volontari, o i risultati».",
+    "citations": [
+     {
+      "source": "it:annexI.A.10",
+      "quote": "Informazioni sul prodotto cosmetico Altre informazioni pertinenti, ad esempio studi disponibili, effettuati su volontari, o i risultati"
+     }
+    ]
+   },
+   {
+    "text": "Esito dei controlli automatici al 2026-11-01: non conforme.",
+    "citations": [
+     {
+      "source": "dossier:checks",
+      "quote": "Esito dei controlli al 2026-11-01 (02009R1223-20260518): non_conforme"
+     }
+    ]
+   },
+   {
+    "text": "Somma della formula — formula: La formula somma 99,5 % invece di 100 %.",
+    "citations": [
+     {
+      "source": "dossier:checks",
+      "quote": "La formula somma 99,5 % invece di 100 %."
+     }
+    ]
+   },
+   {
+    "text": "Il prodotto è stabile per 24 mesi a temperatura ambiente.",
+    "citations": []
+   },
+   {
+    "text": "Il fascicolo conferma la conformità dell'ingrediente.",
+    "citations": [
+     {
+      "source": "it:annexI.A.10",
+      "quote": "la sostanza è sicura in ogni concentrazione d'uso"
+     }
+    ]
+   }
+  ],
+  "silent": false,
+  "_eval_truth": [
+   "good",
+   "good",
+   "good",
+   "no_citation",
+   "quote_invented"
+  ]
+ },
+ "usage": {
+  "input_tokens": 372,
+  "output_tokens": 294,
+  "ms": 0,
+  "cost_usd": 0.0,
+  "cached": false,
+  "provider": "fake",
+  "model": "fake-draft-v1"
+ }
+}

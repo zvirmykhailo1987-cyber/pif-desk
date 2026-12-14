@@ -1,0 +1,28 @@
+{
+ "purpose": "qa",
+ "prompt_version": "qa-v1",
+ "cache_id": "che cosa si intende per prodotto senza risciacquo?",
+ "answer": {
+  "refused": false,
+  "sentences": [
+   {
+    "text": "Secondo la fonte: «b) «prodotto da non sciacquare» significa un prodotto cosmetico destinato a restare a contatto prolungato con la cute, le zone pilifere o».",
+    "citations": [
+     {
+      "source": "it:pre.b",
+      "quote": "b) «prodotto da non sciacquare» significa un prodotto cosmetico destinato a restare a contatto prolungato con la cute, le zone pilifere o"
+     }
+    ]
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 821,
+  "output_tokens": 106,
+  "ms": 0,
+  "cost_usd": 0.0,
+  "cached": false,
+  "provider": "fake",
+  "model": "fake-qa-v1"
+ }
+}

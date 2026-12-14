@@ -1,0 +1,51 @@
+{
+ "purpose": "draft",
+ "prompt_version": "draft-v1",
+ "cache_id": "P-009:2026-11-01:A2",
+ "answer": {
+  "sentences": [
+   {
+    "text": "L'allegato I, parte A, richiede per questa sezione: «Caratteristiche fisiche/chimiche e stabilità del prodotto cosmetico Le caratteristiche fisiche e chimiche delle sostanze o delle miscele».",
+    "citations": [
+     {
+      "source": "it:annexI.A.2",
+      "quote": "Caratteristiche fisiche/chimiche e stabilità del prodotto cosmetico Le caratteristiche fisiche e chimiche delle sostanze o delle miscele"
+     }
+    ]
+   },
+   {
+    "text": "L'allegato I, parte A, richiede per questa sezione: «Caratteristiche fisiche/chimiche e stabilità del prodotto cosmetico Le caratteristiche fisiche e chimiche delle sostanze o delle miscele». Il valore è 12,5 %.",
+    "citations": [
+     {
+      "source": "it:annexI.A.2",
+      "quote": "Caratteristiche fisiche/chimiche e stabilità del prodotto cosmetico Le caratteristiche fisiche e chimiche delle sostanze o delle miscele"
+     }
+    ]
+   },
+   {
+    "text": "La voce dell'allegato non pone limiti.",
+    "citations": [
+     {
+      "source": "IV/999",
+      "quote": "nessun limite di concentrazione previsto"
+     }
+    ]
+   }
+  ],
+  "silent": false,
+  "_eval_truth": [
+   "good",
+   "number_changed",
+   "source_not_retrieved"
+  ]
+ },
+ "usage": {
+  "input_tokens": 1002,
+  "output_tokens": 275,
+  "ms": 0,
+  "cost_usd": 0.0,
+  "cached": false,
+  "provider": "fake",
+  "model": "fake-draft-v1"
+ }
+}

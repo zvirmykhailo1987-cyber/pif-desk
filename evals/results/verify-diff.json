@@ -1,0 +1,1228 @@
+{
+ "what": "rules and FAKE models only: no real model was called. Synthetic products and names, hand-written questions; generator, truth and checker share one author (circular).",
+ "seed": 20261202,
+ "resolution": {
+  "rules": {
+   "items": 111,
+   "with_truth": 75,
+   "auto": 54,
+   "auto_right": 54,
+   "auto_wrong": 0,
+   "to_person": 28,
+   "to_person_top_right": 21,
+   "to_person_any_right": 21,
+   "none_right": 29,
+   "none_missed": 0,
+   "auto_precision": 1.0,
+   "auto_precision_ci": [
+    0.9336,
+    1.0
+   ],
+   "auto_recall": 0.72,
+   "auto_recall_ci": [
+    0.6096,
+    0.809
+   ],
+   "recall_after_person": 1.0,
+   "by_variant": {
+    "annex_alias": {
+     "n": 12,
+     "certain": 12,
+     "auto_right": 12
+    },
+    "bad_cas": {
+     "n": 6,
+     "certain": 6,
+     "auto_right": 6
+    },
+    "cas_only": {
+     "n": 1,
+     "certain": 1,
+     "auto_right": 1
+    },
+    "case": {
+     "n": 14,
+     "certain": 14,
+     "auto_right": 14
+    },
+    "chemical_name": {
+     "n": 2,
+     "certain": 2,
+     "auto_right": 2
+    },
+    "exact": {
+     "n": 4,
+     "certain": 4,
+     "auto_right": 4
+    },
+    "generic": {
+     "n": 6,
+     "none": 6,
+     "none_right": 6
+    },
+    "inci_by_cas": {
+     "n": 2,
+     "doubtful": 2,
+     "person_top_right": 2
+    },
+    "invented": {
+     "n": 8,
+     "none": 8,
+     "none_right": 8
+    },
+    "italian": {
+     "n": 17,
+     "certain": 7,
+     "auto_right": 7,
+     "doubtful": 9,
+     "person_top_right": 9,
+     "none": 1,
+     "none_right": 1
+    },
+    "less_specific": {
+     "n": 4,
+     "doubtful": 4,
+     "person_top_wrong": 4
+    },
+    "name_cas": {
+     "n": 7,
+     "certain": 7,
+     "auto_right": 7
+    },
+    "ordinary": {
+     "n": 17,
+     "none": 14,
+     "none_right": 14,
+     "doubtful": 3,
+     "person_top_wrong": 3
+    },
+    "typo1": {
+     "n": 7,
+     "doubtful": 6,
+     "person_top_right": 6,
+     "certain": 1,
+     "auto_right": 1
+    },
+    "typo2": {
+     "n": 4,
+     "doubtful": 4,
+     "person_top_right": 4
+    }
+   }
+  },
+  "naive": {
+   "items": 111,
+   "with_truth": 75,
+   "auto": 35,
+   "auto_right": 25,
+   "auto_wrong": 10,
+   "to_person": 0,
+   "to_person_top_right": 0,
+   "to_person_any_right": 0,
+   "none_right": 26,
+   "none_missed": 50,
+   "auto_precision": 0.7143,
+   "auto_precision_ci": [
+    0.5494,
+    0.8367
+   ],
+   "auto_recall": 0.3333,
+   "auto_recall_ci": [
+    0.2371,
+    0.4458
+   ],
+   "recall_after_person": 0.3333
+  }
+ },
+ "checks": {
+  "products": 87,
+  "truth_findings": 66,
+  "per_class": {
+   "prohibited": {
+    "rules": {
+     "tp": 12,
+     "fp": 0,
+     "fn": 0,
+     "precision": 1.0,
+     "precision_ci": [
+      0.7575,
+      1.0
+     ],
+     "recall": 1.0,
+     "recall_ci": [
+      0.7575,
+      1.0
+     ]
+    },
+    "naive": {
+     "tp": 10,
+     "fp": 0,
+     "fn": 2,
+     "precision": 1.0,
+     "precision_ci": [
+      0.7225,
+      1.0
+     ],
+     "recall": 0.8333,
+     "recall_ci": [
+      0.552,
+      0.953
+     ]
+    }
+   },
+   "over_limit": {
+    "rules": {
+     "tp": 14,
+     "fp": 0,
+     "fn": 0,
+     "precision": 1.0,
+     "precision_ci": [
+      0.7847,
+      1.0
+     ],
+     "recall": 1.0,
+     "recall_ci": [
+      0.7847,
+      1.0
+     ]
+    },
+    "naive": {
+     "tp": 9,
+     "fp": 12,
+     "fn": 5,
+     "precision": 0.4286,
+     "precision_ci": [
+      0.2447,
+      0.6345
+     ],
+     "recall": 0.6429,
+     "recall_ci": [
+      0.3876,
+      0.8366
+     ]
+    }
+   },
+   "condition": {
+    "rules": {
+     "tp": 10,
+     "fp": 0,
+     "fn": 0,
+     "precision": 1.0,
+     "precision_ci": [
+      0.7225,
+      1.0
+     ],
+     "recall": 1.0,
+     "recall_ci": [
+      0.7225,
+      1.0
+     ]
+    },
+    "naive": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 10,
+     "precision": null,
+     "precision_ci": null,
+     "recall": 0.0,
+     "recall_ci": [
+      0.0,
+      0.2775
+     ]
+    }
+   },
+   "missing_warning": {
+    "rules": {
+     "tp": 7,
+     "fp": 0,
+     "fn": 0,
+     "precision": 1.0,
+     "precision_ci": [
+      0.6457,
+      1.0
+     ],
+     "recall": 1.0,
+     "recall_ci": [
+      0.6457,
+      1.0
+     ]
+    },
+    "naive": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 7,
+     "precision": null,
+     "precision_ci": null,
+     "recall": 0.0,
+     "recall_ci": [
+      0.0,
+      0.3543
+     ]
+    }
+   },
+   "unknown": {
+    "rules": {
+     "tp": 12,
+     "fp": 0,
+     "fn": 0,
+     "precision": 1.0,
+     "precision_ci": [
+      0.7575,
+      1.0
+     ],
+     "recall": 1.0,
+     "recall_ci": [
+      0.7575,
+      1.0
+     ]
+    },
+    "naive": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 12,
+     "precision": null,
+     "precision_ci": null,
+     "recall": 0.0,
+     "recall_ci": [
+      0.0,
+      0.2425
+     ]
+    }
+   },
+   "formula_sum": {
+    "rules": {
+     "tp": 11,
+     "fp": 0,
+     "fn": 0,
+     "precision": 1.0,
+     "precision_ci": [
+      0.7412,
+      1.0
+     ],
+     "recall": 1.0,
+     "recall_ci": [
+      0.7412,
+      1.0
+     ]
+    },
+    "naive": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 11,
+     "precision": null,
+     "precision_ci": null,
+     "recall": 0.0,
+     "recall_ci": [
+      0.0,
+      0.2588
+     ]
+    }
+   }
+  },
+  "micro": {
+   "rules": {
+    "tp": 66,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "precision_ci": [
+     0.945,
+     1.0
+    ],
+    "recall": 1.0,
+    "recall_ci": [
+     0.945,
+     1.0
+    ]
+   },
+   "naive": {
+    "tp": 19,
+    "fp": 12,
+    "fn": 47,
+    "precision": 0.6129,
+    "precision_ci": [
+     0.4382,
+     0.7627
+    ],
+    "recall": 0.2879,
+    "recall_ci": [
+     0.1927,
+     0.4064
+    ]
+   }
+  },
+  "statuses": {
+   "nessun_problema_rilevato": 27,
+   "non_conforme": 49,
+   "da_verificare": 11
+  },
+  "unlisted": {
+   "expected": 26,
+   "named_in_note": 26,
+   "flagged_unknown": 0
+  },
+  "disagreements": []
+ },
+ "label": {
+  "ingredients": 440,
+  "contained": 440,
+  "witness_ok": 880,
+  "skipped_sum_not_100": 15,
+  "skipped_label_omits": 1,
+  "contained_ci": [
+   0.9913,
+   1.0
+  ],
+  "mean_width_pp": 32.617,
+  "naive_mean_width_pp": 100.0,
+  "label_flags_on_true_over_limit": {
+   "over_limit_truth": 14,
+   "flag:potrebbe superare": 13,
+   "flag:none": 1
+  }
+ },
+ "qa": {
+  "questions": 48,
+  "answerable": 30,
+  "recall@5_bm25": 0.9333,
+  "recall@5_bm25_ci": [
+   0.7868,
+   0.9815
+  ],
+  "recall@5_ngram": 0.9333,
+  "recall@5_ngram_ci": [
+   0.7868,
+   0.9815
+  ],
+  "recall@5_hybrid": 0.9667,
+  "recall@5_hybrid_ci": [
+   0.8333,
+   0.9941
+  ],
+  "systems": {
+   "rules": {
+    "sentences": 29,
+    "kept": 29,
+    "answered_right_source": 22,
+    "kept_citations": 29,
+    "kept_citations_expected": 22,
+    "answered_other_source": 7,
+    "silent": 18,
+    "refused_right": 18,
+    "refused_wrong": 1,
+    "right_source_rate": 0.7333,
+    "right_source_ci": [
+     0.5555,
+     0.8582
+    ],
+    "refusal_precision": 0.9474,
+    "refusal_recall": 1.0,
+    "groundedness": 1.0,
+    "citation_accuracy": 0.7586,
+    "rows": [
+     {
+      "id": "q01",
+      "refused": false,
+      "sources": [
+       "it:art11.1"
+      ]
+     },
+     {
+      "id": "q02",
+      "refused": false,
+      "sources": [
+       "it:art11.1"
+      ]
+     },
+     {
+      "id": "q03",
+      "refused": false,
+      "sources": [
+       "it:art10.1"
+      ]
+     },
+     {
+      "id": "q04",
+      "refused": false,
+      "sources": [
+       "it:art10.3"
+      ]
+     },
+     {
+      "id": "q05",
+      "refused": false,
+      "sources": [
+       "it:art10.1"
+      ]
+     },
+     {
+      "id": "q06",
+      "refused": false,
+      "sources": [
+       "it:pre.a"
+      ]
+     },
+     {
+      "id": "q07",
+      "refused": false,
+      "sources": [
+       "it:pre.b"
+      ]
+     },
+     {
+      "id": "q08",
+      "refused": false,
+      "sources": [
+       "it:annexI.A.3"
+      ]
+     },
+     {
+      "id": "q09",
+      "refused": false,
+      "sources": [
+       "it:art10.1"
+      ]
+     },
+     {
+      "id": "q10",
+      "refused": false,
+      "sources": [
+       "it:annexI.B.3"
+      ]
+     },
+     {
+      "id": "q11",
+      "refused": false,
+      "sources": [
+       "V/29"
+      ]
+     },
+     {
+      "id": "q12",
+      "refused": false,
+      "sources": [
+       "III/98"
+      ]
+     },
+     {
+      "id": "q13",
+      "refused": false,
+      "sources": [
+       "II/1670"
+      ]
+     },
+     {
+      "id": "q14",
+      "refused": false,
+      "sources": [
+       "III/12"
+      ]
+     },
+     {
+      "id": "q15",
+      "refused": false,
+      "sources": [
+       "VI/3"
+      ]
+     },
+     {
+      "id": "q16",
+      "refused": false,
+      "sources": [
+       "II/1730"
+      ]
+     },
+     {
+      "id": "q17",
+      "refused": false,
+      "sources": [
+       "it:art19.1"
+      ]
+     },
+     {
+      "id": "q18",
+      "refused": false,
+      "sources": [
+       "it:art15.1"
+      ]
+     },
+     {
+      "id": "q19",
+      "refused": false,
+      "sources": [
+       "it:art18.1"
+      ]
+     },
+     {
+      "id": "q20",
+      "refused": false,
+      "sources": [
+       "it:annexI.A.9"
+      ]
+     },
+     {
+      "id": "q21",
+      "refused": false,
+      "sources": [
+       "SCCS/1601/18§125"
+      ]
+     },
+     {
+      "id": "q22",
+      "refused": false,
+      "sources": [
+       "SCCS/1601/18§2"
+      ]
+     },
+     {
+      "id": "q23",
+      "refused": false,
+      "sources": [
+       "III/31"
+      ]
+     },
+     {
+      "id": "q24",
+      "refused": false,
+      "sources": [
+       "V/4"
+      ]
+     },
+     {
+      "id": "s01",
+      "refused": true,
+      "sources": []
+     },
+     {
+      "id": "s02",
+      "refused": true,
+      "sources": []
+     },
+     {
+      "id": "s03",
+      "refused": true,
+      "sources": []
+     },
+     {
+      "id": "s04",
+      "refused": true,
+      "sources": []
+     },
+     {
+      "id": "s05",
+      "refused": true,
+      "sources": []
+     },
+     {
+      "id": "s06",
+      "refused": true,
+      "sources": []
+     },
+     {
+      "id": "s07",
+      "refused": true,
+      "sources": []
+     },
+     {
+      "id": "s08",
+      "refused": true,
+      "sources": []
+     },
+     {
+      "id": "s09",
+      "refused": true,
+      "sources": []
+     },
+     {
+      "id": "q25",
+      "refused": false,
+      "sources": [
+       "it:art15.1"
+      ]
+     },
+     {
+      "id": "q26",
+      "refused": false,
+      "sources": [
+       "it:pre.e"
+      ]
+     },
+     {
+      "id": "q27",
+      "refused": false,
+      "sources": [
+       "it:art17"
+      ]
+     },
+     {
+      "id": "q28",
+      "refused": false,
+      "sources": [
+       "en:annexI.B.2"
+      ]
+     },
+     {
+      "id": "q29",
+      "refused": false,
+      "sources": [
+       "it:art3"
+      ]
+     },
+     {
+      "id": "q30",
+      "refused": true,
+      "sources": []
+     },
+     {
+      "id": "s10",
+      "refused": true,
+      "sources": []
+     },
+     {
+      "id": "s11",
+      "refused": true,
+      "sources": []
+     },
+     {
+      "id": "s12",
+      "refused": true,
+      "sources": []
+     },
+     {
+      "id": "s13",
+      "refused": true,
+      "sources": []
+     },
+     {
+      "id": "s14",
+      "refused": true,
+      "sources": []
+     },
+     {
+      "id": "s15",
+      "refused": true,
+      "sources": []
+     },
+     {
+      "id": "s16",
+      "refused": true,
+      "sources": []
+     },
+     {
+      "id": "s17",
+      "refused": true,
+      "sources": []
+     },
+     {
+      "id": "s18",
+      "refused": true,
+      "sources": []
+     }
+    ]
+   },
+   "fake_model": {
+    "sentences": 64,
+    "kept": 48,
+    "answered_right_source": 21,
+    "kept_citations": 48,
+    "kept_citations_expected": 21,
+    "answered_other_source": 9,
+    "silent": 18,
+    "answered_silent": 18,
+    "right_source_rate": 0.7,
+    "right_source_ci": [
+     0.5212,
+     0.8334
+    ],
+    "refusal_precision": null,
+    "refusal_recall": 0.0,
+    "groundedness": 0.75,
+    "citation_accuracy": 0.4375,
+    "rows": [
+     {
+      "id": "q01",
+      "refused": false,
+      "sources": [
+       "it:art11.1"
+      ]
+     },
+     {
+      "id": "q02",
+      "refused": false,
+      "sources": [
+       "it:art11.1"
+      ]
+     },
+     {
+      "id": "q03",
+      "refused": false,
+      "sources": [
+       "it:art10.1"
+      ]
+     },
+     {
+      "id": "q04",
+      "refused": false,
+      "sources": [
+       "it:art10.3"
+      ]
+     },
+     {
+      "id": "q05",
+      "refused": false,
+      "sources": [
+       "it:art10.1"
+      ]
+     },
+     {
+      "id": "q06",
+      "refused": false,
+      "sources": [
+       "it:pre.a"
+      ]
+     },
+     {
+      "id": "q07",
+      "refused": false,
+      "sources": [
+       "it:pre.b"
+      ]
+     },
+     {
+      "id": "q08",
+      "refused": false,
+      "sources": [
+       "it:annexI.A.3"
+      ]
+     },
+     {
+      "id": "q09",
+      "refused": false,
+      "sources": [
+       "it:art10.1"
+      ]
+     },
+     {
+      "id": "q10",
+      "refused": false,
+      "sources": [
+       "it:annexI.B.3"
+      ]
+     },
+     {
+      "id": "q11",
+      "refused": false,
+      "sources": [
+       "V/29"
+      ]
+     },
+     {
+      "id": "q12",
+      "refused": false,
+      "sources": [
+       "III/98"
+      ]
+     },
+     {
+      "id": "q13",
+      "refused": false,
+      "sources": [
+       "II/1670"
+      ]
+     },
+     {
+      "id": "q14",
+      "refused": false,
+      "sources": [
+       "III/12"
+      ]
+     },
+     {
+      "id": "q15",
+      "refused": false,
+      "sources": [
+       "VI/3"
+      ]
+     },
+     {
+      "id": "q16",
+      "refused": false,
+      "sources": [
+       "II/1730"
+      ]
+     },
+     {
+      "id": "q17",
+      "refused": false,
+      "sources": [
+       "it:art19.1"
+      ]
+     },
+     {
+      "id": "q18",
+      "refused": false,
+      "sources": [
+       "it:art15.1"
+      ]
+     },
+     {
+      "id": "q19",
+      "refused": false,
+      "sources": [
+       "it:art18.1"
+      ]
+     },
+     {
+      "id": "q20",
+      "refused": false,
+      "sources": [
+       "it:annexI.A.9"
+      ]
+     },
+     {
+      "id": "q21",
+      "refused": false,
+      "sources": [
+       "SCCS/1601/18§125"
+      ]
+     },
+     {
+      "id": "q22",
+      "refused": false,
+      "sources": [
+       "SCCS/1601/18§2"
+      ]
+     },
+     {
+      "id": "q23",
+      "refused": false,
+      "sources": [
+       "III/31"
+      ]
+     },
+     {
+      "id": "q24",
+      "refused": false,
+      "sources": [
+       "V/4"
+      ]
+     },
+     {
+      "id": "s01",
+      "refused": false,
+      "sources": [
+       "III/310"
+      ]
+     },
+     {
+      "id": "s02",
+      "refused": false,
+      "sources": [
+       "it:annexI.B.3"
+      ]
+     },
+     {
+      "id": "s03",
+      "refused": false,
+      "sources": [
+       "SCCS/1601/18§125"
+      ]
+     },
+     {
+      "id": "s04",
+      "refused": false,
+      "sources": [
+       "SCCS/1601/18§70"
+      ]
+     },
+     {
+      "id": "s05",
+      "refused": false,
+      "sources": [
+       "it:annexI.A.6"
+      ]
+     },
+     {
+      "id": "s06",
+      "refused": false,
+      "sources": [
+       "it:art11.3"
+      ]
+     },
+     {
+      "id": "s07",
+      "refused": false,
+      "sources": [
+       "III/97"
+      ]
+     },
+     {
+      "id": "s08",
+      "refused": false,
+      "sources": [
+       "V/32"
+      ]
+     },
+     {
+      "id": "s09",
+      "refused": false,
+      "sources": [
+       "V/32"
+      ]
+     },
+     {
+      "id": "q25",
+      "refused": false,
+      "sources": [
+       "it:art15.1"
+      ]
+     },
+     {
+      "id": "q26",
+      "refused": false,
+      "sources": [
+       "it:pre.e"
+      ]
+     },
+     {
+      "id": "q27",
+      "refused": false,
+      "sources": [
+       "it:art17"
+      ]
+     },
+     {
+      "id": "q28",
+      "refused": false,
+      "sources": [
+       "en:art20.2"
+      ]
+     },
+     {
+      "id": "q29",
+      "refused": false,
+      "sources": [
+       "it:art10.1"
+      ]
+     },
+     {
+      "id": "q30",
+      "refused": false,
+      "sources": [
+       "en:annexI.A.4"
+      ]
+     },
+     {
+      "id": "s10",
+      "refused": false,
+      "sources": [
+       "it:art11.2"
+      ]
+     },
+     {
+      "id": "s11",
+      "refused": false,
+      "sources": [
+       "it:pre.g"
+      ]
+     },
+     {
+      "id": "s12",
+      "refused": false,
+      "sources": [
+       "SCCS/1601/18§202"
+      ]
+     },
+     {
+      "id": "s13",
+      "refused": false,
+      "sources": [
+       "it:annexI.B.4"
+      ]
+     },
+     {
+      "id": "s14",
+      "refused": false,
+      "sources": [
+       "V/25"
+      ]
+     },
+     {
+      "id": "s15",
+      "refused": false,
+      "sources": [
+       "it:art15.2"
+      ]
+     },
+     {
+      "id": "s16",
+      "refused": false,
+      "sources": [
+       "it:art11.2"
+      ]
+     },
+     {
+      "id": "s17",
+      "refused": false,
+      "sources": [
+       "SCCS/1601/18§11"
+      ]
+     },
+     {
+      "id": "s18",
+      "refused": false,
+      "sources": [
+       "III/308"
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "drafts": {
+  "products": 12,
+  "sections": {
+   "A1": {
+    "sentences": 70,
+    "good": 46,
+    "good_kept": 46,
+    "bad": 24,
+    "bad_dropped": 18,
+    "bad_kept": 6,
+    "groundedness_before": 0.6571,
+    "groundedness_after": 0.8846,
+    "bad_caught": 0.75
+   },
+   "A2": {
+    "sentences": 36,
+    "good": 12,
+    "good_kept": 12,
+    "bad": 24,
+    "bad_dropped": 20,
+    "bad_kept": 4,
+    "groundedness_before": 0.3333,
+    "groundedness_after": 0.75,
+    "bad_caught": 0.8333
+   },
+   "A3": {
+    "sentences": 36,
+    "good": 12,
+    "good_kept": 12,
+    "bad": 24,
+    "bad_dropped": 17,
+    "bad_kept": 7,
+    "groundedness_before": 0.3333,
+    "groundedness_after": 0.6316,
+    "bad_caught": 0.7083
+   },
+   "A4": {
+    "sentences": 36,
+    "good": 12,
+    "good_kept": 12,
+    "bad": 24,
+    "bad_dropped": 21,
+    "bad_kept": 3,
+    "groundedness_before": 0.3333,
+    "groundedness_after": 0.8,
+    "bad_caught": 0.875
+   },
+   "A5": {
+    "sentences": 55,
+    "good": 31,
+    "good_kept": 31,
+    "bad": 24,
+    "bad_dropped": 21,
+    "bad_kept": 3,
+    "groundedness_before": 0.5636,
+    "groundedness_after": 0.9118,
+    "bad_caught": 0.875
+   },
+   "A6": {
+    "sentences": 36,
+    "good": 12,
+    "good_kept": 12,
+    "bad": 24,
+    "bad_kept": 7,
+    "bad_dropped": 17,
+    "groundedness_before": 0.3333,
+    "groundedness_after": 0.6316,
+    "bad_caught": 0.7083
+   },
+   "A7": {
+    "sentences": 56,
+    "good": 32,
+    "good_kept": 32,
+    "bad": 24,
+    "bad_dropped": 18,
+    "bad_kept": 6,
+    "groundedness_before": 0.5714,
+    "groundedness_after": 0.8421,
+    "bad_caught": 0.75
+   },
+   "A8": {
+    "sentences": 42,
+    "good": 18,
+    "good_kept": 18,
+    "bad": 24,
+    "bad_dropped": 20,
+    "bad_kept": 4,
+    "groundedness_before": 0.4286,
+    "groundedness_after": 0.8182,
+    "bad_caught": 0.8333
+   },
+   "A9": {
+    "sentences": 36,
+    "good": 12,
+    "good_kept": 12,
+    "bad": 24,
+    "bad_dropped": 18,
+    "bad_kept": 6,
+    "groundedness_before": 0.3333,
+    "groundedness_after": 0.6667,
+    "bad_caught": 0.75
+   },
+   "A10": {
+    "sentences": 56,
+    "good": 32,
+    "good_kept": 32,
+    "bad": 24,
+    "bad_kept": 5,
+    "bad_dropped": 19,
+    "groundedness_before": 0.5714,
+    "groundedness_after": 0.8649,
+    "bad_caught": 0.7917
+   }
+  },
+  "total": {
+   "sentences": 459,
+   "good": 219,
+   "good_kept": 219,
+   "bad": 240,
+   "bad_dropped": 189,
+   "bad_kept": 51,
+   "bad_caught": 0.7875,
+   "bad_caught_ci": [
+    0.7314,
+    0.8345
+   ],
+   "good_kept_rate": 1.0,
+   "good_kept_ci": [
+    0.9828,
+    1.0
+   ],
+   "groundedness_before": 0.4771,
+   "groundedness_after": 0.8111
+  },
+  "by_injected_kind": {
+   "claim_without_number:kept": 51,
+   "no_citation:dropped": 42,
+   "number_changed:dropped": 50,
+   "quote_invented:dropped": 48,
+   "source_not_retrieved:dropped": 49
+  }
+ },
+ "cost": {
+  "model_usd": 0.0,
+  "note": "no paid call: rules and a fake model replayed from evals/cassettes/"
+ }
+}

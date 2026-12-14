@@ -1,0 +1,46 @@
+{
+ "purpose": "draft",
+ "prompt_version": "draft-v1",
+ "cache_id": "P-003:2026-11-01:A9",
+ "answer": {
+  "sentences": [
+   {
+    "text": "L'allegato I, parte A, richiede per questa sezione: «Effetti indesiderabili ed effetti indesiderabili gravi Tutti i dati disponibili sugli effetti indesiderabili e sugli effetti indesiderabili».",
+    "citations": [
+     {
+      "source": "it:annexI.A.9",
+      "quote": "Effetti indesiderabili ed effetti indesiderabili gravi Tutti i dati disponibili sugli effetti indesiderabili e sugli effetti indesiderabili"
+     }
+    ]
+   },
+   {
+    "text": "Il prodotto è stabile per 24 mesi a temperatura ambiente.",
+    "citations": []
+   },
+   {
+    "text": "La valutazione dei dati disponibili non evidenzia criticità.",
+    "citations": [
+     {
+      "source": "it:annexI.A.9",
+      "quote": "Effetti indesiderabili ed effetti indesiderabili gravi Tutti i dati disponibili sugli effetti indesiderabili e sugli effetti indesiderabili"
+     }
+    ]
+   }
+  ],
+  "silent": false,
+  "_eval_truth": [
+   "good",
+   "no_citation",
+   "claim_without_number"
+  ]
+ },
+ "usage": {
+  "input_tokens": 491,
+  "output_tokens": 219,
+  "ms": 0,
+  "cost_usd": 0.0,
+  "cached": false,
+  "provider": "fake",
+  "model": "fake-draft-v1"
+ }
+}

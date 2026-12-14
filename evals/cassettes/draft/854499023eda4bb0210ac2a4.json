@@ -1,0 +1,75 @@
+{
+ "purpose": "draft",
+ "prompt_version": "draft-v1",
+ "cache_id": "P-005:2026-11-01:A10",
+ "answer": {
+  "sentences": [
+   {
+    "text": "L'allegato I, parte A, richiede per questa sezione: «Informazioni sul prodotto cosmetico Altre informazioni pertinenti, ad esempio studi disponibili, effettuati su volontari, o i risultati».",
+    "citations": [
+     {
+      "source": "it:annexI.A.10",
+      "quote": "Informazioni sul prodotto cosmetico Altre informazioni pertinenti, ad esempio studi disponibili, effettuati su volontari, o i risultati"
+     }
+    ]
+   },
+   {
+    "text": "Esito dei controlli automatici al 2026-11-01: non conforme.",
+    "citations": [
+     {
+      "source": "dossier:checks",
+      "quote": "Esito dei controlli al 2026-11-01 (02009R1223-20260518): non_conforme"
+     }
+    ]
+   },
+   {
+    "text": "Vietato (All. II) — Trimethylbenzoyl diphenylphosphine oxide: Trimethylbenzoyl diphenylphosphine oxide è nell'Allegato II (voce 1731). Sostanza CMR (art. 15): inserita da un atto CMR.",
+    "citations": [
+     {
+      "source": "dossier:checks",
+      "quote": "Trimethylbenzoyl diphenylphosphine oxide è nell'Allegato II (voce 1731). Sostanza CMR (art. 15): inserita da un atto CMR"
+     },
+     {
+      "source": "II/1731",
+      "quote": "Ossido di difenil(2,4,6-trimetilbenzoil)fosfina"
+     }
+    ]
+   },
+   {
+    "text": "Il fascicolo conferma la conformità dell'ingrediente.",
+    "citations": [
+     {
+      "source": "it:annexI.A.10",
+      "quote": "la sostanza è sicura in ogni concentrazione d'uso"
+     }
+    ]
+   },
+   {
+    "text": "La valutazione dei dati disponibili non evidenzia criticità.",
+    "citations": [
+     {
+      "source": "it:annexI.A.10",
+      "quote": "Informazioni sul prodotto cosmetico Altre informazioni pertinenti, ad esempio studi disponibili, effettuati su volontari, o i risultati"
+     }
+    ]
+   }
+  ],
+  "silent": false,
+  "_eval_truth": [
+   "good",
+   "good",
+   "good",
+   "quote_invented",
+   "claim_without_number"
+  ]
+ },
+ "usage": {
+  "input_tokens": 879,
+  "output_tokens": 412,
+  "ms": 0,
+  "cost_usd": 0.0,
+  "cached": false,
+  "provider": "fake",
+  "model": "fake-draft-v1"
+ }
+}

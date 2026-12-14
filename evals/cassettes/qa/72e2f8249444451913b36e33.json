@@ -1,0 +1,28 @@
+{
+ "purpose": "qa",
+ "prompt_version": "qa-v1",
+ "cache_id": "da chi e eseguita la valutazione della sicurezza del prodotto cosmetico?",
+ "answer": {
+  "refused": false,
+  "sentences": [
+   {
+    "text": "Secondo la fonte: «Valutazione della sicurezza.».",
+    "citations": [
+     {
+      "source": "it:art10.3",
+      "quote": "Valutazione della sicurezza."
+     }
+    ]
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 1174,
+  "output_tokens": 47,
+  "ms": 0,
+  "cost_usd": 0.0,
+  "cached": false,
+  "provider": "fake",
+  "model": "fake-qa-v1"
+ }
+}

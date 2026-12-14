@@ -1,0 +1,28 @@
+{
+ "purpose": "qa",
+ "prompt_version": "qa-v1",
+ "cache_id": "cosa deve dire la conclusione della valutazione nella parte b?",
+ "answer": {
+  "refused": false,
+  "sentences": [
+   {
+    "text": "Secondo la fonte: «Motivazione Spiegazione della motivazione scientifica alla base delle conclusioni della valutazione di cui alla sezione 1 e della».",
+    "citations": [
+     {
+      "source": "it:annexI.B.3",
+      "quote": "Motivazione Spiegazione della motivazione scientifica alla base delle conclusioni della valutazione di cui alla sezione 1 e della"
+     }
+    ]
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 1226,
+  "output_tokens": 98,
+  "ms": 0,
+  "cost_usd": 0.0,
+  "cached": false,
+  "provider": "fake",
+  "model": "fake-qa-v1"
+ }
+}

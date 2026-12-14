@@ -1,0 +1,46 @@
+{
+ "purpose": "draft",
+ "prompt_version": "draft-v1",
+ "cache_id": "P-010:2026-11-01:A3",
+ "answer": {
+  "sentences": [
+   {
+    "text": "L'allegato I, parte A, richiede per questa sezione: «Qualità microbiologica Le specifiche microbiologiche della sostanza o miscela e del prodotto cosmetico.».",
+    "citations": [
+     {
+      "source": "it:annexI.A.3",
+      "quote": "Qualità microbiologica Le specifiche microbiologiche della sostanza o miscela e del prodotto cosmetico."
+     }
+    ]
+   },
+   {
+    "text": "Il fascicolo conferma la conformità dell'ingrediente.",
+    "citations": [
+     {
+      "source": "it:annexI.A.3",
+      "quote": "la sostanza è sicura in ogni concentrazione d'uso"
+     }
+    ]
+   },
+   {
+    "text": "Il prodotto è stabile per 24 mesi a temperatura ambiente.",
+    "citations": []
+   }
+  ],
+  "silent": false,
+  "_eval_truth": [
+   "good",
+   "quote_invented",
+   "no_citation"
+  ]
+ },
+ "usage": {
+  "input_tokens": 451,
+  "output_tokens": 179,
+  "ms": 0,
+  "cost_usd": 0.0,
+  "cached": false,
+  "provider": "fake",
+  "model": "fake-draft-v1"
+ }
+}

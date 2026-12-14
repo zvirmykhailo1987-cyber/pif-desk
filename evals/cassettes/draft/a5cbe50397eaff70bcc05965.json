@@ -1,0 +1,75 @@
+{
+ "purpose": "draft",
+ "prompt_version": "draft-v1",
+ "cache_id": "P-011:2026-11-01:A1",
+ "answer": {
+  "sentences": [
+   {
+    "text": "L'allegato I, parte A, richiede per questa sezione: «Composizione quantitativa e qualitativa dei prodotti cosmetici La composizione qualitativa e quantitativa del prodotto cosmetico, inclusa».",
+    "citations": [
+     {
+      "source": "it:annexI.A.1",
+      "quote": "Composizione quantitativa e qualitativa dei prodotti cosmetici La composizione qualitativa e quantitativa del prodotto cosmetico, inclusa"
+     }
+    ]
+   },
+   {
+    "text": "La formula comprende 1 ingredienti identificati; la somma delle righe è 100 %.",
+    "citations": [
+     {
+      "source": "dossier:formula",
+      "quote": "Ingredienti identificati: 1. Somma delle righe della formula: 100 %"
+     }
+    ]
+   },
+   {
+    "text": "Phenoxyethanol è presente al 0,63 % ed è disciplinato dall'allegato V, voce 29.",
+    "citations": [
+     {
+      "source": "dossier:formula",
+      "quote": "Phenoxyethanol 0,63 %"
+     },
+     {
+      "source": "V/29",
+      "quote": "Concentrazione massima: 1,0 %"
+     }
+    ]
+   },
+   {
+    "text": "La voce dell'allegato non pone limiti.",
+    "citations": [
+     {
+      "source": "IV/999",
+      "quote": "nessun limite di concentrazione previsto"
+     }
+    ]
+   },
+   {
+    "text": "La valutazione dei dati disponibili non evidenzia criticità.",
+    "citations": [
+     {
+      "source": "it:annexI.A.1",
+      "quote": "Composizione quantitativa e qualitativa dei prodotti cosmetici La composizione qualitativa e quantitativa del prodotto cosmetico, inclusa"
+     }
+    ]
+   }
+  ],
+  "silent": false,
+  "_eval_truth": [
+   "good",
+   "good",
+   "good",
+   "source_not_retrieved",
+   "claim_without_number"
+  ]
+ },
+ "usage": {
+  "input_tokens": 514,
+  "output_tokens": 353,
+  "ms": 0,
+  "cost_usd": 0.0,
+  "cached": false,
+  "provider": "fake",
+  "model": "fake-draft-v1"
+ }
+}

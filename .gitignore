@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+*.egg-info/
+.coverage
+htmlcov/
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+.hypothesis/
+data/raw/
+var/
+build/
+.env*
+.claude/
+deploy/aws/.terraform/
+*.tfstate*

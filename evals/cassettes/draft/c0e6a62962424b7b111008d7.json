@@ -1,0 +1,84 @@
+{
+ "purpose": "draft",
+ "prompt_version": "draft-v1",
+ "cache_id": "P-008:2026-11-01:A10",
+ "answer": {
+  "sentences": [
+   {
+    "text": "L'allegato I, parte A, richiede per questa sezione: «Informazioni sul prodotto cosmetico Altre informazioni pertinenti, ad esempio studi disponibili, effettuati su volontari, o i risultati».",
+    "citations": [
+     {
+      "source": "it:annexI.A.10",
+      "quote": "Informazioni sul prodotto cosmetico Altre informazioni pertinenti, ad esempio studi disponibili, effettuati su volontari, o i risultati"
+     }
+    ]
+   },
+   {
+    "text": "Esito dei controlli automatici al 2026-11-01: non conforme.",
+    "citations": [
+     {
+      "source": "dossier:checks",
+      "quote": "Esito dei controlli al 2026-11-01 (02009R1223-20260518): non_conforme"
+     }
+    ]
+   },
+   {
+    "text": "Oltre il limite — Phenoxyethanol: 1,22 % oltre il massimo di 1 %.",
+    "citations": [
+     {
+      "source": "dossier:checks",
+      "quote": "1,22 % oltre il massimo di 1 %."
+     },
+     {
+      "source": "V/29",
+      "quote": "Sostanza: Phenoxyethanol"
+     }
+    ]
+   },
+   {
+    "text": "Vietato (All. II) — 4-Methylbenzylidene Camphor: 4-Methylbenzylidene Camphor è nell'Allegato II (voce 1730).",
+    "citations": [
+     {
+      "source": "dossier:checks",
+      "quote": "4-Methylbenzylidene Camphor è nell'Allegato II (voce 1730)."
+     },
+     {
+      "source": "II/1730",
+      "quote": "3-(4’-metilbenziliden)-canfora ;"
+     }
+    ]
+   },
+   {
+    "text": "Il fascicolo conferma la conformità dell'ingrediente.",
+    "citations": [
+     {
+      "source": "it:annexI.A.10",
+      "quote": "la sostanza è sicura in ogni concentrazione d'uso"
+     }
+    ]
+   },
+   {
+    "text": "Il prodotto è stabile per 24 mesi a temperatura ambiente.",
+    "citations": []
+   }
+  ],
+  "silent": false,
+  "_eval_truth": [
+   "good",
+   "good",
+   "good",
+   "good",
+   "quote_invented",
+   "no_citation"
+  ]
+ },
+ "usage": {
+  "input_tokens": 864,
+  "output_tokens": 388,
+  "ms": 0,
+  "cost_usd": 0.0,
+  "cached": false,
+  "provider": "fake",
+  "model": "fake-draft-v1"
+ }
+}

@@ -1,0 +1,46 @@
+{
+ "purpose": "draft",
+ "prompt_version": "draft-v1",
+ "cache_id": "P-001:2026-11-01:A6",
+ "answer": {
+  "sentences": [
+   {
+    "text": "L'allegato I, parte A, richiede per questa sezione: «Esposizione al prodotto cosmetico Dati sull'esposizione al prodotto cosmetico, che tengano conto dei risultati di cui alla sezione 5».",
+    "citations": [
+     {
+      "source": "it:annexI.A.6",
+      "quote": "Esposizione al prodotto cosmetico Dati sull'esposizione al prodotto cosmetico, che tengano conto dei risultati di cui alla sezione 5"
+     }
+    ]
+   },
+   {
+    "text": "La valutazione dei dati disponibili non evidenzia criticità.",
+    "citations": [
+     {
+      "source": "it:annexI.A.6",
+      "quote": "Esposizione al prodotto cosmetico Dati sull'esposizione al prodotto cosmetico, che tengano conto dei risultati di cui alla sezione 5"
+     }
+    ]
+   },
+   {
+    "text": "Il prodotto è stabile per 24 mesi a temperatura ambiente.",
+    "citations": []
+   }
+  ],
+  "silent": false,
+  "_eval_truth": [
+   "good",
+   "claim_without_number",
+   "no_citation"
+  ]
+ },
+ "usage": {
+  "input_tokens": 642,
+  "output_tokens": 214,
+  "ms": 0,
+  "cost_usd": 0.0,
+  "cached": false,
+  "provider": "fake",
+  "model": "fake-draft-v1"
+ }
+}

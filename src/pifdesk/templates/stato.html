@@ -1,0 +1,46 @@
+{% extends "base.html" %}
+{% block title %}Stato{% endblock %}
+{% block content %}
+<div class="head"><div><p class="eyebrow">Fonti, caricamenti, configurazione</p><h1>Stato</h1>
+  <p class="lead">Cosa è caricato, da dove, con quale licenza, e cosa non lo è.</p></div></div>
+<div class="grid g4">
+  {% for k, l in [('versions', 'testi consolidati'), ('entries', 'voci degli allegati'), ('entry_versions', 'versioni di voce'), ('acts', 'atti modificativi'), ('ingredients', 'ingredienti'), ('paragraphs', 'paragrafi del regolamento'), ('sccs_paragraphs', 'paragrafi SCCS'), ('opinions', 'pareri SCCS')] %}
+  <div class="card kpi"><div class="v">{{ ref[k] }}</div><div class="l">{{ l }}</div></div>{% endfor %}
+</div>
+<section>
+  <h2>Caricamenti</h2>
+  <p class="sub">Ogni versione consolidata è caricata in ordine di data; un secondo caricamento della stessa non cambia nulla.</p>
+  <div class="table-wrap"><table><thead><tr><th class="n">#</th><th>Versione</th><th class="n">Nuove</th><th class="n">Cambiate</th><th class="n">Chiuse</th><th class="n">Invariate</th></tr></thead><tbody>
+  {% for l in loads %}<tr><td class="n">{{ l.load_id }}</td><td class="mono">{{ l.version }}</td><td class="n">{{ l.inserted }}</td><td class="n">{{ l.changed }}</td><td class="n">{{ l.closed }}</td><td class="n">{{ l.unchanged }}</td></tr>{% endfor %}
+  </tbody></table></div>
+</section>
+<section>
+  <h2>Copertura degli allegati e controllo strutturale</h2>
+  <p class="sub">Voci caricate rispetto a tutte le voci del testo consolidato. Il controllo strutturale gira su <em>tutte</em> le voci lette dal testo, non solo su quelle caricate: un riferimento ripetuto, condizioni a), b) fuori ordine o un limite non leggibile segnalano un errore di lettura.</p>
+  <div class="table-wrap"><table><thead><tr><th>Versione</th><th>Allegati (caricate / totali)</th><th class="n">Riferimenti doppi</th><th class="n">Condizioni fuori ordine</th><th class="n">Limiti non letti</th><th class="n">Voci soppresse o spostate</th><th class="n">Testo italiano non allineato</th></tr></thead><tbody>
+  {% for celex, cov, au in audits %}<tr><td class="mono small">{{ celex }}</td>
+    <td class="small">{% for a, c in cov.items() %}{{ a }} {{ c[0] }}/{{ c[1] or '?' }}{% if not loop.last %} · {% endif %}{% endfor %}</td>
+    <td class="n">{{ (au.duplicate_refs or []) | length }}</td><td class="n">{{ (au.condition_order_breaks or []) | length }}</td>
+    <td class="n" title="{{ (au.limits_not_readable or []) | join('; ') }}">{{ (au.limits_not_readable or []) | length }}</td><td class="n">{{ (au.deleted_or_moved or []) | length }}</td>
+    <td class="n" title="{{ (au.italian_not_aligned or []) | join('; ') }}">{% if au.italian_not_aligned is defined %}{{ au.italian_not_aligned | length }}{% else %}—{% endif %}</td></tr>{% endfor %}
+  </tbody></table></div>
+  <p class="small muted">Passa il puntatore sul numero dei limiti non letti per vedere quali voci sono. Un ingrediente assente dai dati caricati non è controllato: la scheda del prodotto lo dice.</p>
+</section>
+<section>
+  <h2>Fonti scaricate</h2>
+  <p class="sub">Elenco completo con licenza in <code>data/SOURCES.md</code>. Riutilizzo dei documenti della Commissione: decisione 2011/833/UE. CosIng non è usato: nessun download pubblico o API documentata trovata il 02.12.2026.</p>
+  {% if fetched and fetched.files %}<div class="table-wrap"><table><thead><tr><th>File</th><th>Origine</th><th class="n">Byte</th><th>Esito</th></tr></thead><tbody>
+  {% for name, f in fetched.files.items() %}<tr><td class="mono small">{{ name }}</td><td class="small t">{{ f.source }}</td><td class="n">{{ f.bytes or '—' }}</td><td class="small">{% if f.error %}<span class="status warn">non scaricato</span> {{ f.error[:90] }}{% else %}scaricato{% endif %}</td></tr>{% endfor %}
+  </tbody></table></div>{% else %}<p class="muted">Nessun registro di download in questa installazione.</p>{% endif %}
+  <h3 class="section-gap">Pareri SCCS caricati</h3>
+  <ul class="list small">{% for o in opinions %}<li class="mono">{{ o.ref }}</li><li>{{ o.title }}</li>{% else %}<li class="muted">nessuno</li>{% endfor %}</ul>
+</section>
+<section>
+  <h2>Configurazione</h2>
+  <dl class="facts">
+    <dt>Modello linguistico</dt><dd>{{ model }} — senza chiave e con le chiamate spente, le bozze sono scritte dalle regole</dd>
+    <dt>Modalità</dt><dd>{% if demo %}dimostrativa, {{ demo_n }} sessioni isolate aperte{% else %}squadra, uno spazio condiviso{% endif %}</dd>
+    <dt>Versione</dt><dd>{{ version }}</dd>
+  </dl>
+</section>
+{% endblock %}

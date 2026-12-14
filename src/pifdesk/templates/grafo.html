@@ -1,0 +1,19 @@
+{% extends "base.html" %}
+{% block title %}Grafo{% endblock %}
+{% block content %}
+<div class="head"><div><p class="eyebrow">Ingrediente ↔ CAS/CE ↔ voce dell'allegato ↔ atto modificativo ↔ parere SCCS ↔ prodotto</p><h1>Grafo</h1>
+  <p class="lead">Tabelle SQLite percorse dal codice, non un database a grafo. Con JavaScript si cammina nel grafo cliccando i nodi; senza, ogni nodo è un link.</p></div></div>
+<form class="bar" method="get" action="/grafo">
+  <label class="field">Nodo <input type="text" class="grow" name="nodo" value="{{ nodo }}" maxlength="80"></label>
+  <button class="btn" type="submit">Apri</button>
+  <span class="small muted">es. <code>ing:114</code>, <code>entry:II/1731</code>, <code>act:32025R0877</code>, <code>cas:69-72-7</code>, <code>op:SCCS/1601/18</code></span>
+</form>
+<div class="split">
+  <div id="graph-live" class="graph-box" data-node="{{ nodo }}" data-state="ready">
+    {{ m.graph_svg(layout, "Vicini di " ~ nodo) }}
+  </div>
+  <aside class="card"><h3>Nodo <span id="graph-node" class="mono">{{ nodo }}</span></h3>
+    <ul class="list small">{% for n in g.nodes %}<li><span class="tag">{{ n.kind }}</span><a href="/grafo?nodo={{ n.id | urlencode }}">{{ n.label }}</a></li>{% endfor %}</ul>
+    <p class="small faint section-gap">JSON: <a href="/api/graph?node={{ nodo | urlencode }}">/api/graph</a> · anche come strumento MCP <code>graph_neighbors</code>.</p></aside>
+</div>
+{% endblock %}

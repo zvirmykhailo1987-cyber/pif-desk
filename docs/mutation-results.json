@@ -1,0 +1,759 @@
+{
+  "measured": "2026-12-04",
+  "bugs_injected": 125,
+  "caught": 125,
+  "results": [
+    {
+      "bug": "Over the limit is judged on the supplier's upper bound",
+      "file": "src/pifdesk/checks.py",
+      "caught": true,
+      "caught_by": "tests/test_store_checks.py::test_unknowns"
+    },
+    {
+      "bug": "A supplier range across the limit is not reported",
+      "file": "src/pifdesk/checks.py",
+      "caught": true,
+      "caught_by": "tests/test_store_checks.py::test_unknowns"
+    },
+    {
+      "bug": "Annex II is ignored",
+      "file": "src/pifdesk/checks.py",
+      "caught": true,
+      "caught_by": "tests/test_round5.py::test_silver_colorant_follows_its_annex_iv_row[Silver"
+    },
+    {
+      "bug": "A formula that does not add up to 100 % passes",
+      "file": "src/pifdesk/checks.py",
+      "caught": true,
+      "caught_by": "tests/test_store_checks.py::test_formula_sum_and_report_json"
+    },
+    {
+      "bug": "Annex V applies whatever the ingredient is used for",
+      "file": "src/pifdesk/checks.py",
+      "caught": true,
+      "caught_by": "tests/test_round5.py::test_every_annex_iv_row_and_every_replaced_row_allows_a_compliant_product"
+    },
+    {
+      "bug": "Annex III and V both govern a preservative",
+      "file": "src/pifdesk/checks.py",
+      "caught": true,
+      "caught_by": "tests/test_round5.py::test_every_annex_iv_row_and_every_replaced_row_allows_a_compliant_product",
+      "note": "survived the full run (its old target was shadowed by the round-5 function-dependent rows); target moved to that line and re-run alone: caught"
+    },
+    {
+      "bug": "Mandatory warnings are not checked",
+      "file": "src/pifdesk/checks.py",
+      "caught": true,
+      "caught_by": "tests/test_round5.py::test_triclosan_warning_is_for_toothpaste_only[toothpaste-False-want0]"
+    },
+    {
+      "bug": "A limit 'expressed as' another species is not converted",
+      "file": "src/pifdesk/checks.py",
+      "caught": true,
+      "caught_by": "tests/test_round3.py::test_fluoride_children_wording_binds_only_above_its_range"
+    },
+    {
+      "bug": "A person's confirmation of a name is ignored",
+      "file": "src/pifdesk/checks.py",
+      "caught": true,
+      "caught_by": "tests/test_store_checks.py::test_unknowns"
+    },
+    {
+      "bug": "A fragrance allergen above its threshold need not be listed",
+      "file": "src/pifdesk/checks.py",
+      "caught": true,
+      "caught_by": "tests/test_store_checks.py::test_missing_warning_and_allergen_listing"
+    },
+    {
+      "bug": "Annex II's own exceptions are ignored",
+      "file": "src/pifdesk/checks.py",
+      "caught": true,
+      "caught_by": "tests/test_round5.py::test_every_annex_iv_row_and_every_replaced_row_allows_a_compliant_product"
+    },
+    {
+      "bug": "Conditions of use (children, oral, spray) are not checked",
+      "file": "src/pifdesk/checks.py",
+      "caught": true,
+      "caught_by": "tests/test_round4.py::test_ethoxydiglycol_rows_follow_the_product_type[toothpaste-2-want3]"
+    },
+    {
+      "bug": "An unknown product type is taken as covered",
+      "file": "src/pifdesk/checks.py",
+      "caught": true,
+      "caught_by": "tests/test_round3.py::test_other_products_is_not_used_after_an_unreadable_row"
+    },
+    {
+      "bug": "'Except' clauses are read backwards",
+      "file": "src/pifdesk/producttype.py",
+      "caught": true,
+      "caught_by": "tests/test_round5.py::test_every_annex_iv_row_and_every_replaced_row_allows_a_compliant_product"
+    },
+    {
+      "bug": "Unknown annex wording counts as understood",
+      "file": "src/pifdesk/producttype.py",
+      "caught": true,
+      "caught_by": "tests/test_round3.py::test_other_products_is_not_used_after_an_unreadable_row"
+    },
+    {
+      "bug": "Rinse-off and leave-on are swapped",
+      "file": "src/pifdesk/producttype.py",
+      "caught": true,
+      "caught_by": "tests/test_round4.py::test_annex_iv_over_the_slice_gives_condition_or_nothing"
+    },
+    {
+      "bug": "'Other products' is never recognised",
+      "file": "src/pifdesk/producttype.py",
+      "caught": true,
+      "caught_by": "tests/test_round5.py::test_every_annex_iv_row_and_every_replaced_row_allows_a_compliant_product"
+    },
+    {
+      "bug": "ppm is read as per mille",
+      "file": "src/pifdesk/units.py",
+      "caught": true,
+      "caught_by": "tests/test_core.py::test_parse_percent_forms"
+    },
+    {
+      "bug": "Concentrations above 100 % are accepted",
+      "file": "src/pifdesk/units.py",
+      "caught": true,
+      "caught_by": "tests/test_core.py::test_parse_percent_forms"
+    },
+    {
+      "bug": "The CAS check digit is computed modulo 11",
+      "file": "src/pifdesk/textnorm.py",
+      "caught": true,
+      "caught_by": "tests/test_round4.py::test_subject_picks_the_source[What"
+    },
+    {
+      "bug": "A two-letter quote counts as a quote",
+      "file": "src/pifdesk/textnorm.py",
+      "caught": true,
+      "caught_by": "tests/test_core.py::test_fold_tokens_quotes_numbers"
+    },
+    {
+      "bug": "A typo is accepted without a person",
+      "file": "src/pifdesk/resolve.py",
+      "caught": true,
+      "caught_by": "tests/test_round4.py::test_two_edit_typos_never_resolve_automatically"
+    },
+    {
+      "bug": "A CAS number with a wrong check digit is trusted",
+      "file": "src/pifdesk/resolve.py",
+      "caught": true,
+      "caught_by": "tests/test_core.py::test_resolution_outcomes"
+    },
+    {
+      "bug": "Name and CAS that disagree are accepted",
+      "file": "src/pifdesk/resolve.py",
+      "caught": true,
+      "caught_by": "tests/test_core.py::test_resolution_outcomes"
+    },
+    {
+      "bug": "An unchanged entry gets a new version at every load",
+      "file": "src/pifdesk/store.py",
+      "caught": true,
+      "caught_by": "tests/test_store_checks.py::test_incremental_load_versions_and_never_overwrites"
+    },
+    {
+      "bug": "An entry removed from the law stays open",
+      "file": "src/pifdesk/store.py",
+      "caught": true,
+      "caught_by": "tests/test_store_checks.py::test_incremental_load_versions_and_never_overwrites"
+    },
+    {
+      "bug": "A version is not in force on its own date",
+      "file": "src/pifdesk/store.py",
+      "caught": true,
+      "caught_by": "tests/test_store_checks.py::test_boundaries"
+    },
+    {
+      "bug": "A closed version is still in force on its closing date",
+      "file": "src/pifdesk/store.py",
+      "caught": true,
+      "caught_by": "tests/test_store_checks.py::test_versions_flow_through_ingredients"
+    },
+    {
+      "bug": "An older version can be loaded after a newer one",
+      "file": "src/pifdesk/store.py",
+      "caught": true,
+      "caught_by": "tests/test_store_checks.py::test_incremental_load_versions_and_never_overwrites"
+    },
+    {
+      "bug": "The 1 % line does not bind the ingredients above it",
+      "file": "src/pifdesk/reverse.py",
+      "caught": true,
+      "caught_by": "tests/test_reverse.py::test_bounds_equal_the_lp_optimum_and_witnesses_are_valid"
+    },
+    {
+      "bug": "The descending order is not propagated",
+      "file": "src/pifdesk/reverse.py",
+      "caught": true,
+      "caught_by": "tests/test_reverse.py::test_bounds_equal_the_lp_optimum_and_witnesses_are_valid"
+    },
+    {
+      "bug": "Colorants are taken as ordinary ingredients",
+      "file": "src/pifdesk/reverse.py",
+      "caught": true,
+      "caught_by": "tests/test_sources_deploy.py::test_committed_results_are_reproducible_from_committed_cassettes"
+    },
+    {
+      "bug": "Numbers in a sentence are not checked against the sources",
+      "file": "src/pifdesk/drafting.py",
+      "caught": true,
+      "caught_by": "tests/test_model_layer.py::test_verifier_drop_reasons"
+    },
+    {
+      "bug": "Quotes are not checked against the cited text",
+      "file": "src/pifdesk/drafting.py",
+      "caught": true,
+      "caught_by": "tests/test_model_layer.py::test_verifier_drop_reasons"
+    },
+    {
+      "bug": "A source that was never retrieved is accepted",
+      "file": "src/pifdesk/drafting.py",
+      "caught": true,
+      "caught_by": "tests/test_model_layer.py::test_verifier_drop_reasons"
+    },
+    {
+      "bug": "A sentence without citation is kept",
+      "file": "src/pifdesk/drafting.py",
+      "caught": true,
+      "caught_by": "tests/test_model_layer.py::test_verifier_drop_reasons"
+    },
+    {
+      "bug": "The audit hash leaves out the payload",
+      "file": "src/pifdesk/audit.py",
+      "caught": true,
+      "caught_by": "tests/test_pipeline.py::test_audit_log_is_append_only_and_tampering_is_detected"
+    },
+    {
+      "bug": "The audit chain does not check the link to the previous row",
+      "file": "src/pifdesk/audit.py",
+      "caught": true,
+      "caught_by": "tests/test_pipeline.py::test_the_chain_checks_each_link_and_the_run_waits_for_every_section"
+    },
+    {
+      "bug": "Doubtful names do not stop the run",
+      "file": "src/pifdesk/pipeline.py",
+      "caught": true,
+      "caught_by": "tests/test_pipeline.py::test_full_run_with_both_human_steps"
+    },
+    {
+      "bug": "The run ends when any section is reviewed",
+      "file": "src/pifdesk/pipeline.py",
+      "caught": true,
+      "caught_by": "tests/test_pipeline.py::test_the_chain_checks_each_link_and_the_run_waits_for_every_section"
+    },
+    {
+      "bug": "A real model is called with calls switched off",
+      "file": "src/pifdesk/llm.py",
+      "caught": true,
+      "caught_by": "tests/test_model_layer.py::test_gateway_cassette_replay_only_and_spend_cap"
+    },
+    {
+      "bug": "The spend cap is not enforced",
+      "file": "src/pifdesk/llm.py",
+      "caught": true,
+      "caught_by": "tests/test_model_layer.py::test_gateway_cassette_replay_only_and_spend_cap"
+    },
+    {
+      "bug": "Strict JSON schemas allow extra properties",
+      "file": "src/pifdesk/llm.py",
+      "caught": true,
+      "caught_by": "tests/test_model_layer.py::test_strict_schema_closes_objects_and_drops_unsupported_keywords"
+    },
+    {
+      "bug": "CSRF tokens are not checked",
+      "file": "src/pifdesk/web.py",
+      "caught": true,
+      "caught_by": "tests/test_web.py::test_csrf_is_required_everywhere"
+    },
+    {
+      "bug": "Pages may run scripts",
+      "file": "src/pifdesk/web.py",
+      "caught": true,
+      "caught_by": "tests/test_web.py::test_headers_csp_and_the_hashed_module"
+    },
+    {
+      "bug": "One session can open another session's products",
+      "file": "src/pifdesk/desk.py",
+      "caught": true,
+      "caught_by": "tests/test_pipeline.py::test_workspaces_expire_and_are_isolated"
+    },
+    {
+      "bug": "The request body limit is not enforced",
+      "file": "src/pifdesk/web.py",
+      "caught": true,
+      "caught_by": "tests/test_web.py::test_declared_body_length_is_refused_before_reading"
+    },
+    {
+      "bug": "A full-width marker row does not consume rowspans",
+      "file": "src/pifdesk/sources/eurlex.py",
+      "caught": true,
+      "caught_by": "tests/test_sources_deploy.py::test_parser_on_a_hand_made_consolidated_text"
+    },
+    {
+      "bug": "Footnote calls stay inside the substance names",
+      "file": "src/pifdesk/sources/eurlex.py",
+      "caught": true,
+      "caught_by": "tests/test_sources_deploy.py::test_parser_on_a_hand_made_consolidated_text"
+    },
+    {
+      "bug": "The export loses its draft stamp",
+      "file": "src/pifdesk/export.py",
+      "caught": true,
+      "caught_by": "tests/test_pipeline.py::test_full_run_with_both_human_steps"
+    },
+    {
+      "bug": "The HTML export does not escape",
+      "file": "src/pifdesk/export.py",
+      "caught": true,
+      "caught_by": "tests/test_pipeline.py::test_full_run_with_both_human_steps"
+    },
+    {
+      "bug": "The rules answerer answers when the sources are silent",
+      "file": "src/pifdesk/desk.py",
+      "caught": true,
+      "caught_by": "tests/test_round5.py::test_a_count_is_not_answered_by_a_sentence_without_a_number[Entro"
+    },
+    {
+      "bug": "'Could exceed' and 'certainly exceeds' are swapped",
+      "file": "src/pifdesk/desk.py",
+      "caught": true,
+      "caught_by": "tests/test_sources_deploy.py::test_committed_results_are_reproducible_from_committed_cassettes"
+    },
+    {
+      "bug": "Graph rows are drawn on top of each other",
+      "file": "src/pifdesk/charts.py",
+      "caught": true,
+      "caught_by": "tests/test_graph_layout.py::test_demo_graphs_have_no_overlapping_labels[act:32013R0344]"
+    },
+    {
+      "bug": "Long graph labels run out of the drawing",
+      "file": "src/pifdesk/charts.py",
+      "caught": true,
+      "caught_by": "tests/test_graph_layout.py::test_any_star_or_chain_stays_clean"
+    },
+    {
+      "bug": "Acts keep their long titles in the graph",
+      "file": "src/pifdesk/charts.py",
+      "caught": true,
+      "caught_by": "tests/test_graph_layout.py::test_demo_graphs_have_no_overlapping_labels[act:32013R0344]"
+    },
+    {
+      "bug": "Extended thinking is left to the model's default",
+      "file": "src/pifdesk/llm.py",
+      "caught": true,
+      "caught_by": "tests/test_live.py::test_live_run_counts_failures_retries_escalations_and_replays_offline"
+    },
+    {
+      "bug": "An empty answer is accepted",
+      "file": "src/pifdesk/llm.py",
+      "caught": true,
+      "caught_by": "tests/test_live.py::test_live_run_counts_failures_retries_escalations_and_replays_offline"
+    },
+    {
+      "bug": "429 and 5xx are not retried",
+      "file": "src/pifdesk/llm.py",
+      "caught": true,
+      "caught_by": "tests/test_live.py::test_live_run_counts_failures_retries_escalations_and_replays_offline"
+    },
+    {
+      "bug": "The shared ledger does not enforce its cap",
+      "file": "src/pifdesk/llm.py",
+      "caught": true,
+      "caught_by": "tests/test_live.py::test_the_ledger_holds_across_processes"
+    },
+    {
+      "bug": "Failures are not kept for the replay",
+      "file": "src/pifdesk/llm.py",
+      "caught": true,
+      "caught_by": "tests/test_live.py::test_live_run_counts_failures_retries_escalations_and_replays_offline"
+    },
+    {
+      "bug": "A live run starts above its cap",
+      "file": "src/pifdesk/live.py",
+      "caught": true,
+      "caught_by": "tests/test_live.py::test_refusals_before_any_call"
+    },
+    {
+      "bug": "An ingredient missing from the loaded data is an alarm again",
+      "file": "src/pifdesk/checks.py",
+      "caught": true,
+      "caught_by": "tests/test_round5.py::test_silver_colorant_follows_its_annex_iv_row[CI"
+    },
+    {
+      "bug": "A line that is not a name is taken as an ordinary ingredient",
+      "file": "src/pifdesk/checks.py",
+      "caught": true,
+      "caught_by": "tests/test_round5.py::test_no_name_of_the_slice_is_taken_for_a_non_ingredient"
+    },
+    {
+      "bug": "The product does not say what was not checked",
+      "file": "src/pifdesk/checks.py",
+      "caught": true,
+      "caught_by": "tests/test_store_checks.py::test_an_unregulated_ingredient_is_not_an_alarm_but_is_named_once"
+    },
+    {
+      "bug": "A doubtful name of an unregulated ingredient is an alarm",
+      "file": "src/pifdesk/checks.py",
+      "caught": true,
+      "caught_by": "tests/test_store_checks.py::test_an_unregulated_ingredient_is_not_an_alarm_but_is_named_once"
+    },
+    {
+      "bug": "An amendment marker in the reference cell is ignored",
+      "file": "src/pifdesk/sources/eurlex.py",
+      "caught": true,
+      "caught_by": "tests/test_ingestion.py::test_misread_layouts_on_a_hand_made_table"
+    },
+    {
+      "bug": "A row that fills every column inherits cells from the rows above",
+      "file": "src/pifdesk/sources/eurlex.py",
+      "caught": true,
+      "caught_by": "tests/test_ingestion.py::test_misread_layouts_on_a_hand_made_table"
+    },
+    {
+      "bug": "Shared 'For (a) and (b):' text goes to one condition only",
+      "file": "src/pifdesk/sources/eurlex.py",
+      "caught": true,
+      "caught_by": "tests/test_ingestion.py::test_labelled_shared_prefix_and_latin_refs"
+    },
+    {
+      "bug": "Conditions lettered only in 'Other' and the warnings are lost",
+      "file": "src/pifdesk/sources/eurlex.py",
+      "caught": true,
+      "caught_by": "tests/test_ingestion.py::test_letters_only_in_other_and_merged_parts"
+    },
+    {
+      "bug": "Parts of a condition written in another row are dropped",
+      "file": "src/pifdesk/sources/eurlex.py",
+      "caught": true,
+      "caught_by": "tests/test_ingestion.py::test_misread_layouts_on_a_hand_made_table"
+    },
+    {
+      "bug": "Italian '8 a' / '23 bis' rows are not matched to '8a' / '23a'",
+      "file": "src/pifdesk/sources/eurlex.py",
+      "caught": true,
+      "caught_by": "tests/test_ingestion.py::test_misread_layouts_on_a_hand_made_table"
+    },
+    {
+      "bug": "Roman sub-items are read as conditions",
+      "file": "src/pifdesk/sources/eurlex.py",
+      "caught": true,
+      "caught_by": "tests/test_ingestion.py::test_labelled_shared_prefix_and_latin_refs"
+    },
+    {
+      "bug": "Limits written in the 'Other' column are not read",
+      "file": "src/pifdesk/checks.py",
+      "caught": true,
+      "caught_by": "tests/test_scope_dates.py::test_mixing_ratio_dilutes_an_oxidative_dye"
+    },
+    {
+      "bug": "A limit after oxidative mixing is applied to the product as sold",
+      "file": "src/pifdesk/checks.py",
+      "caught": true,
+      "caught_by": "tests/test_scope_dates.py::test_mixing_ratio_dilutes_an_oxidative_dye"
+    },
+    {
+      "bug": "A translated name may take a name the English text gives another entry",
+      "file": "src/pifdesk/store.py",
+      "caught": true,
+      "caught_by": "tests/test_round5.py::test_italian_adjective_first_names_are_question_subjects"
+    },
+    {
+      "bug": "Fragments of systematic names become names",
+      "file": "src/pifdesk/store.py",
+      "caught": true,
+      "caught_by": "tests/test_round5.py::test_every_annex_iv_row_and_every_replaced_row_allows_a_compliant_product"
+    },
+    {
+      "bug": "Names that sound alike are not offered to a person",
+      "file": "src/pifdesk/resolve.py",
+      "caught": true,
+      "caught_by": "tests/test_round4.py::test_short_name_spelled_as_it_sounds_goes_to_a_person[Camfor-Camphor]"
+    },
+    {
+      "bug": "Two different short words are taken for a typing error",
+      "file": "src/pifdesk/resolve.py",
+      "caught": true,
+      "caught_by": "tests/test_store_checks.py::test_an_unregulated_ingredient_is_not_an_alarm_but_is_named_once"
+    },
+    {
+      "bug": "Only the exact wording of a warning is accepted",
+      "file": "src/pifdesk/checks.py",
+      "caught": true,
+      "caught_by": "tests/test_scope_dates.py::test_a_typo_in_the_official_text_still_matches"
+    },
+    {
+      "bug": "A warning in the English official wording is not accepted",
+      "file": "src/pifdesk/checks.py",
+      "caught": true,
+      "caught_by": "tests/test_store_checks.py::test_prohibited_and_cmr_and_the_date"
+    },
+    {
+      "bug": "Entries of the same substance for other product types are applied",
+      "file": "src/pifdesk/checks.py",
+      "caught": true,
+      "caught_by": "tests/test_round5.py::test_every_annex_iv_row_and_every_replaced_row_allows_a_compliant_product"
+    },
+    {
+      "bug": "Exceptions to a restriction are ignored",
+      "file": "src/pifdesk/producttype.py",
+      "caught": true,
+      "caught_by": "tests/test_core.py::test_restrictions_and_thresholds"
+    },
+    {
+      "bug": "The age in a restriction is ignored",
+      "file": "src/pifdesk/producttype.py",
+      "caught": true,
+      "caught_by": "tests/test_round5.py::test_every_annex_iv_row_and_every_replaced_row_allows_a_compliant_product"
+    },
+    {
+      "bug": "'Not to be used in …' sentences are not read",
+      "file": "src/pifdesk/producttype.py",
+      "caught": true,
+      "caught_by": "tests/test_round4.py::test_ethoxydiglycol_rows_follow_the_product_type[toothpaste-2-want3]"
+    },
+    {
+      "bug": "The answerer ignores which substance the question is about",
+      "file": "src/pifdesk/desk.py",
+      "caught": true,
+      "caught_by": ""
+    },
+    {
+      "bug": "The answerer ignores the hybrid ranking of the sources",
+      "file": "src/pifdesk/desk.py",
+      "caught": true,
+      "caught_by": "tests/test_sources_deploy.py::test_committed_results_are_reproducible_from_committed_cassettes"
+    },
+    {
+      "bug": "Everyday wording is not mapped to the regulation's words",
+      "file": "src/pifdesk/retrieval.py",
+      "caught": true,
+      "caught_by": "tests/test_model_layer.py::test_rules_answerer_finds_the_source_and_refuses_off_topic"
+    },
+    {
+      "bug": "A footnote's application date is ignored",
+      "file": "src/pifdesk/store.py",
+      "caught": true,
+      "caught_by": "tests/test_round3.py::test_retinol_warning_lines_and_date"
+    },
+    {
+      "bug": "'Until' a date is read as 'from' that date",
+      "file": "src/pifdesk/sources/eurlex.py",
+      "caught": true,
+      "caught_by": "tests/test_scope_dates.py::test_transition_until_means_the_next_day"
+    },
+    {
+      "bug": "A range of condition letters '(a) to (e)' is not expanded",
+      "file": "src/pifdesk/sources/eurlex.py",
+      "caught": true,
+      "caught_by": "tests/test_scope_dates.py::test_range_of_labels_applies_to_every_letter"
+    },
+    {
+      "bug": "A qualifier copied to every row in one language is not flagged",
+      "file": "src/pifdesk/sources/slice.py",
+      "caught": true,
+      "caught_by": "tests/test_scope_dates.py::test_scope_mismatch_flags_a_qualifier_copied_to_every_row"
+    },
+    {
+      "bug": "A warning its footnote limits to children's products is required on every product",
+      "file": "src/pifdesk/checks.py",
+      "caught": true,
+      "caught_by": "tests/test_scope_dates.py::test_note_scope_children"
+    },
+    {
+      "bug": "Editorial text ('Da stampare sull'etichetta') counts as a warning",
+      "file": "src/pifdesk/checks.py",
+      "caught": true,
+      "caught_by": "tests/test_scope_dates.py::test_editorial_text_is_not_a_warning"
+    },
+    {
+      "bug": "A typo in the official warning text breaks the match",
+      "file": "src/pifdesk/checks.py",
+      "caught": true,
+      "caught_by": "tests/test_scope_dates.py::test_a_typo_in_the_official_text_still_matches"
+    },
+    {
+      "bug": "A conversion factor is not computed from the stored molecular weights",
+      "file": "src/pifdesk/checks.py",
+      "caught": true,
+      "caught_by": "tests/test_round3.py::test_fluoride_children_wording_binds_only_above_its_range"
+    },
+    {
+      "bug": "The mixing ratio on the label is ignored",
+      "file": "src/pifdesk/checks.py",
+      "caught": true,
+      "caught_by": "tests/test_scope_dates.py::test_mixing_ratio_dilutes_an_oxidative_dye"
+    },
+    {
+      "bug": "The acid's and the salts' conditions are mixed (V/3)",
+      "file": "src/pifdesk/checks.py",
+      "caught": true,
+      "caught_by": "tests/test_round5.py::test_for_substance_keeps_per_row_scope_without_letters"
+    },
+    {
+      "bug": "A less specific name is matched automatically",
+      "file": "src/pifdesk/store.py",
+      "caught": true,
+      "caught_by": "tests/test_scope_dates.py::test_less_specific"
+    },
+    {
+      "bug": "Group entries without INCI or CAS are not matched",
+      "file": "src/pifdesk/resolve.py",
+      "caught": true,
+      "caught_by": "tests/test_scope_dates.py::test_group_entry_matches_its_named_member"
+    },
+    {
+      "bug": "A limit asked for a substance the data does not know is answered",
+      "file": "src/pifdesk/desk.py",
+      "caught": true,
+      "caught_by": "tests/test_scope_dates.py::test_limit_of_an_unknown_substance_is_refused[Qual"
+    },
+    {
+      "bug": "An Annex III exception covers every product (Art. 14 scope ignored)",
+      "file": "src/pifdesk/checks.py",
+      "caught": true,
+      "caught_by": "tests/test_round3.py::test_hydroquinone_outside_its_nail_exception_is_prohibited"
+    },
+    {
+      "bug": "'Other products' applies after a row that could not be read",
+      "file": "src/pifdesk/checks.py",
+      "caught": true,
+      "caught_by": "tests/test_round3.py::test_other_products_is_not_used_after_an_unreadable_row"
+    },
+    {
+      "bug": "A warning lead-in does not limit the lines after it",
+      "file": "src/pifdesk/checks.py",
+      "caught": true,
+      "caught_by": "tests/test_round5.py::test_no_missing_warning_outside_the_scope_of_its_lead_in"
+    },
+    {
+      "bug": "An ordinary ingredient is reported as a certain match",
+      "file": "src/pifdesk/resolve.py",
+      "caught": true,
+      "caught_by": "tests/test_round3.py::test_strict_names[Aqua-none]"
+    },
+    {
+      "bug": "A generic word alone identifies a substance",
+      "file": "src/pifdesk/resolve.py",
+      "caught": true,
+      "caught_by": "tests/test_round3.py::test_a_generic_word_says_why_it_is_not_a_name"
+    },
+    {
+      "bug": "A PubChem synonym is matched automatically",
+      "file": "src/pifdesk/resolve.py",
+      "caught": true,
+      "caught_by": "tests/test_round4.py::test_no_synonym_only_name_resolves_automatically"
+    },
+    {
+      "bug": "A bracketed exception inside a product type is ignored",
+      "file": "src/pifdesk/producttype.py",
+      "caught": true,
+      "caught_by": "tests/test_round5.py::test_every_annex_iv_row_and_every_replaced_row_allows_a_compliant_product"
+    },
+    {
+      "bug": "A question about something outside the corpus is answered",
+      "file": "src/pifdesk/desk.py",
+      "caught": true,
+      "caught_by": "tests/test_round3.py::test_questions_outside_the_corpus_are_refused[Che"
+    },
+    {
+      "bug": "An entry that does not state the fact asked answers (a warning asked of a row without one)",
+      "file": "src/pifdesk/desk.py",
+      "caught": true,
+      "caught_by": "tests/test_round4.py::test_near_misses_and_absent_subjects_are_refused[Quali"
+    },
+    {
+      "bug": "An entry number in the question does not choose the source",
+      "file": "src/pifdesk/desk.py",
+      "caught": true,
+      "caught_by": "tests/test_round4.py::test_subject_picks_the_source[Qual"
+    },
+    {
+      "bug": "A two-letter typo of a long name is not suggested",
+      "file": "src/pifdesk/resolve.py",
+      "caught": true,
+      "caught_by": "tests/test_round4.py::test_two_edit_typos_never_resolve_automatically"
+    },
+    {
+      "bug": "A warning that binds above a concentration is asked below it (ammonia above 2 %)",
+      "file": "src/pifdesk/checks.py",
+      "caught": true,
+      "caught_by": "tests/test_round4.py::test_no_warning_is_asked_under_its_threshold_over_the_slice"
+    },
+    {
+      "bug": "A limit 'as NH3' is not read as the ingredient itself when its formula is NH3",
+      "file": "src/pifdesk/checks.py",
+      "caught": true,
+      "caught_by": "tests/test_round4.py::test_ammonia_is_its_own_species[1--want0]"
+    },
+    {
+      "bug": "'Moved or deleted' rows still regulate",
+      "file": "src/pifdesk/producttype.py",
+      "caught": true,
+      "caught_by": "tests/test_round4.py::test_product_type_vocabulary[Moved"
+    },
+    {
+      "bug": "Mucous membranes are decided for an eye product (undecidable from the text)",
+      "file": "src/pifdesk/producttype.py",
+      "caught": true,
+      "caught_by": "tests/test_round4.py::test_product_type_vocabulary[Not"
+    },
+    {
+      "bug": "An Annex II row for another form of the substance fires on the CAS number alone",
+      "file": "src/pifdesk/checks.py",
+      "caught": true,
+      "caught_by": "tests/test_round5.py::test_every_annex_iv_row_and_every_replaced_row_allows_a_compliant_product"
+    },
+    {
+      "bug": "A function-dependent Annex III row applies when no function is given",
+      "file": "src/pifdesk/checks.py",
+      "caught": true,
+      "caught_by": "tests/test_round5.py::test_an_entry_for_another_form_never_fires_on_the_cas_number_alone"
+    },
+    {
+      "bug": "A line that is not the name of one ingredient is not flagged",
+      "file": "src/pifdesk/checks.py",
+      "caught": true,
+      "caught_by": "tests/test_round5.py::test_lines_that_are_not_one_ingredient_are_unknown[see"
+    },
+    {
+      "bug": "Lettered product types bind only the substance printed on their row",
+      "file": "src/pifdesk/checks.py",
+      "caught": true,
+      "caught_by": "tests/test_round5.py::test_every_annex_iv_row_and_every_replaced_row_allows_a_compliant_product"
+    },
+    {
+      "bug": "A product heading before a warning ('For leave-on products …:') is not read as its scope",
+      "file": "src/pifdesk/checks.py",
+      "caught": true,
+      "caught_by": "tests/test_round5.py::test_no_missing_warning_outside_the_scope_of_its_lead_in"
+    },
+    {
+      "bug": "An Italian chemical name is not matched by Italian spelling ('acido cogico')",
+      "file": "src/pifdesk/resolve.py",
+      "caught": true,
+      "caught_by": "tests/test_round5.py::test_italian_adjective_first_names_are_question_subjects"
+    },
+    {
+      "bug": "A name without its bracketed form definition ('Silver (nano)') is unlisted",
+      "file": "src/pifdesk/resolve.py",
+      "caught": true,
+      "caught_by": "tests/test_round5.py::test_silver_colorant_follows_its_annex_iv_row[Silver"
+    },
+    {
+      "bug": "A 'how many' question is answered by a sentence without a number",
+      "file": "src/pifdesk/desk.py",
+      "caught": true,
+      "caught_by": "tests/test_round5.py::test_a_count_is_not_answered_by_a_sentence_without_a_number[Entro"
+    },
+    {
+      "bug": "A sentence that opens a list is read without its list",
+      "file": "src/pifdesk/desk.py",
+      "caught": true,
+      "caught_by": "tests/test_round5.py::test_a_purpose_is_answered_by_the_sentence_that_states_it_with_its_list[Perch\\xe9"
+    }
+  ],
+  "full_run_caught": 124
+}

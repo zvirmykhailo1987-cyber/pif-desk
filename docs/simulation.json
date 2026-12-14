@@ -1,0 +1,158 @@
+{
+ "what": "SYNTHETIC month: generated formulas, a scripted assessor (first suggestion, fixed shares of accept/edit/reject). Counts of work done and decisions left to people; no time saved is claimed.",
+ "days": 22,
+ "counts": {
+  "formulas_checked": 86,
+  "sentences_kept": 1345,
+  "sentences_dropped": 0,
+  "dossiers_drafted": 55,
+  "sent_back_to_formulator": 31,
+  "questions": 34,
+  "questions_refused": 9,
+  "labels_analysed": 14
+ },
+ "statuses": {
+  "nessun_problema_rilevato": 28,
+  "non_conforme": 55,
+  "da_verificare": 3
+ },
+ "findings_by_class": {
+  "condition": 22,
+  "formula_sum": 10,
+  "missing_warning": 2,
+  "over_limit": 13,
+  "prohibited": 10,
+  "unknown": 8
+ },
+ "human_decisions": {
+  "ingredient_confirmed": 3,
+  "section_accepted": 410,
+  "section_edited": 103,
+  "section_rejected": 37
+ },
+ "audit": {
+  "ok": true,
+  "rows": 750
+ },
+ "rows": {
+  "product": 86,
+  "run": 55,
+  "audit": 750
+ },
+ "per_day": [
+  {
+   "day": 1,
+   "formulas": 5,
+   "dossiers": 4
+  },
+  {
+   "day": 2,
+   "formulas": 5,
+   "dossiers": 3
+  },
+  {
+   "day": 3,
+   "formulas": 3,
+   "dossiers": 2
+  },
+  {
+   "day": 4,
+   "formulas": 4,
+   "dossiers": 2
+  },
+  {
+   "day": 5,
+   "formulas": 3,
+   "dossiers": 2
+  },
+  {
+   "day": 6,
+   "formulas": 5,
+   "dossiers": 2
+  },
+  {
+   "day": 7,
+   "formulas": 3,
+   "dossiers": 2
+  },
+  {
+   "day": 8,
+   "formulas": 4,
+   "dossiers": 4
+  },
+  {
+   "day": 9,
+   "formulas": 6,
+   "dossiers": 2
+  },
+  {
+   "day": 10,
+   "formulas": 6,
+   "dossiers": 4
+  },
+  {
+   "day": 11,
+   "formulas": 4,
+   "dossiers": 2
+  },
+  {
+   "day": 12,
+   "formulas": 3,
+   "dossiers": 1
+  },
+  {
+   "day": 13,
+   "formulas": 3,
+   "dossiers": 3
+  },
+  {
+   "day": 14,
+   "formulas": 5,
+   "dossiers": 4
+  },
+  {
+   "day": 15,
+   "formulas": 4,
+   "dossiers": 3
+  },
+  {
+   "day": 16,
+   "formulas": 3,
+   "dossiers": 3
+  },
+  {
+   "day": 17,
+   "formulas": 3,
+   "dossiers": 1
+  },
+  {
+   "day": 18,
+   "formulas": 5,
+   "dossiers": 4
+  },
+  {
+   "day": 19,
+   "formulas": 3,
+   "dossiers": 1
+  },
+  {
+   "day": 20,
+   "formulas": 3,
+   "dossiers": 2
+  },
+  {
+   "day": 21,
+   "formulas": 3,
+   "dossiers": 2
+  },
+  {
+   "day": 22,
+   "formulas": 3,
+   "dossiers": 2
+  }
+ ],
+ "latency": {
+  "check_median_ms": 5.64,
+  "run_median_ms": 167.7
+ }
+}

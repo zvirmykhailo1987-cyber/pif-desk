@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="color-scheme" content="light dark">
+<title>{% block title %}Scrivania PIF{% endblock %} · pif-desk</title>
+<meta name="description" content="Bozze del fascicolo informativo sul prodotto cosmetico su dati aperti UE: controlli sugli allegati nel codice, citazioni verificate, decide il valutatore.">
+<link rel="preload" href="/static/fonts/ibm-plex-sans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/static/app.css?v={{ css_v }}">
+<link rel="icon" href="/static/favicon.svg" type="image/svg+xml">
+{% if script %}<script type="module" src="/static/pif.js?v={{ version }}" nonce="{{ nonce }}" integrity="{{ js_sri }}" crossorigin="anonymous"></script>{% endif %}
+</head>
+<body>
+{% import "_macros.html" as m %}
+<a class="sr" href="#content">Vai al contenuto</a>
+<div class="draft-band"><div class="wrap">{{ m.icon('alert') }}<span>Strumento di bozza: propone, non valuta. Decide e firma il valutatore della sicurezza (art. 10). Non è consulenza legale.</span></div></div>
+<header class="top">
+  <div class="wrap top-in">
+    <a class="brand" href="/"><img src="/static/favicon.svg" alt="" width="24" height="24"> pif-desk <small>· Reg. (CE) 1223/2009</small></a>
+    <nav class="main" aria-label="Principale">
+      {% set here = path %}
+      <a href="/" {% if here == '/' %}aria-current="page"{% endif %}>Panoramica</a>
+      <a href="/prodotti" {% if here.startswith('/prodotti') or here.startswith('/bozze') %}aria-current="page"{% endif %}>Prodotti</a>
+      <a href="/etichetta" {% if here == '/etichetta' %}aria-current="page"{% endif %}>Etichetta</a>
+      <a href="/ingredienti" {% if here.startswith('/ingredienti') or here.startswith('/allegati') %}aria-current="page"{% endif %}>Ingredienti</a>
+      <a href="/cerca" {% if here == '/cerca' %}aria-current="page"{% endif %}>Normativa</a>
+      <a href="/grafo" {% if here == '/grafo' %}aria-current="page"{% endif %}>Grafo</a>
+      <a href="/legge" {% if here == '/legge' %}aria-current="page"{% endif %}>Versioni</a>
+      <a href="/registro" {% if here == '/registro' %}aria-current="page"{% endif %}>Registro</a>
+      <a href="/qualita" {% if here == '/qualita' %}aria-current="page"{% endif %}>Qualità</a>
+      <a href="/stato" {% if here == '/stato' %}aria-current="page"{% endif %}>Stato</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap" id="content" data-state="{{ state | default('ready') }}">
+{% block content %}{% endblock %}
+</main>
+<footer class="wrap foot">
+  <p>Dati: Regolamento (CE) n. 1223/2009, versioni consolidate dall'Ufficio delle pubblicazioni (Cellar), allegati II–VI in parte; pareri SCCS pubblici. © Unione europea, 1998-2026, riutilizzo ai sensi della decisione 2011/833/UE. Formule, materie prime e schede di sicurezza sono <strong>sintetiche</strong>.</p>
+  <p>{% if demo %}Sessione dimostrativa isolata: i tuoi prodotti e le tue decisioni sono visibili solo a te e vengono cancellati dopo un periodo di inattività. {% endif %}Nulla viene inviato all'esterno: le esportazioni sono download.</p>
+  <p>© 2026 Mykhailo Zvir · MIT · v{{ version }} · nessun modello linguistico chiamato in questa versione pubblica: le bozze sono scritte da regole</p>
+</footer>
+</body>
+</html>

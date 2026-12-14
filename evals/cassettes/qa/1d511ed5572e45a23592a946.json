@@ -1,0 +1,37 @@
+{
+ "purpose": "qa",
+ "prompt_version": "qa-v1",
+ "cache_id": "che cosa si intende per prodotto da risciacquare?",
+ "answer": {
+  "refused": false,
+  "sentences": [
+   {
+    "text": "Secondo la fonte: «a) «prodotto da sciacquare» significa un prodotto cosmetico destinato a essere rimosso dopo l'applicazione sulla cute, le zone pilifere o».",
+    "citations": [
+     {
+      "source": "it:pre.a",
+      "quote": "a) «prodotto da sciacquare» significa un prodotto cosmetico destinato a essere rimosso dopo l'applicazione sulla cute, le zone pilifere o"
+     }
+    ]
+   },
+   {
+    "text": "Il limite è del 7,5 % per tutti i prodotti.",
+    "citations": [
+     {
+      "source": "it:pre.a",
+      "quote": "a) «prodotto da sciacquare» significa un prodotto cosmetico destinato a essere rimosso dopo l'applicazione sulla cute, le zone pilifere o"
+     }
+    ]
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 334,
+  "output_tokens": 171,
+  "ms": 0,
+  "cost_usd": 0.0,
+  "cached": false,
+  "provider": "fake",
+  "model": "fake-qa-v1"
+ }
+}

@@ -1,0 +1,51 @@
+{
+ "purpose": "draft",
+ "prompt_version": "draft-v1",
+ "cache_id": "P-011:2026-11-01:A9",
+ "answer": {
+  "sentences": [
+   {
+    "text": "L'allegato I, parte A, richiede per questa sezione: «Effetti indesiderabili ed effetti indesiderabili gravi Tutti i dati disponibili sugli effetti indesiderabili e sugli effetti indesiderabili».",
+    "citations": [
+     {
+      "source": "it:annexI.A.9",
+      "quote": "Effetti indesiderabili ed effetti indesiderabili gravi Tutti i dati disponibili sugli effetti indesiderabili e sugli effetti indesiderabili"
+     }
+    ]
+   },
+   {
+    "text": "L'allegato I, parte A, richiede per questa sezione: «Effetti indesiderabili ed effetti indesiderabili gravi Tutti i dati disponibili sugli effetti indesiderabili e sugli effetti indesiderabili». Il valore è 12,5 %.",
+    "citations": [
+     {
+      "source": "it:annexI.A.9",
+      "quote": "Effetti indesiderabili ed effetti indesiderabili gravi Tutti i dati disponibili sugli effetti indesiderabili e sugli effetti indesiderabili"
+     }
+    ]
+   },
+   {
+    "text": "La valutazione dei dati disponibili non evidenzia criticità.",
+    "citations": [
+     {
+      "source": "it:annexI.A.9",
+      "quote": "Effetti indesiderabili ed effetti indesiderabili gravi Tutti i dati disponibili sugli effetti indesiderabili e sugli effetti indesiderabili"
+     }
+    ]
+   }
+  ],
+  "silent": false,
+  "_eval_truth": [
+   "good",
+   "number_changed",
+   "claim_without_number"
+  ]
+ },
+ "usage": {
+  "input_tokens": 487,
+  "output_tokens": 306,
+  "ms": 0,
+  "cost_usd": 0.0,
+  "cached": false,
+  "provider": "fake",
+  "model": "fake-draft-v1"
+ }
+}

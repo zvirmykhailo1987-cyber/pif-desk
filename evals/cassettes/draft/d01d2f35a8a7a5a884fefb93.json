@@ -1,0 +1,117 @@
+{
+ "purpose": "draft",
+ "prompt_version": "draft-v1",
+ "cache_id": "P-008:2026-11-01:A1",
+ "answer": {
+  "sentences": [
+   {
+    "text": "L'allegato I, parte A, richiede per questa sezione: «Composizione quantitativa e qualitativa dei prodotti cosmetici La composizione qualitativa e quantitativa del prodotto cosmetico, inclusa».",
+    "citations": [
+     {
+      "source": "it:annexI.A.1",
+      "quote": "Composizione quantitativa e qualitativa dei prodotti cosmetici La composizione qualitativa e quantitativa del prodotto cosmetico, inclusa"
+     }
+    ]
+   },
+   {
+    "text": "La formula comprende 4 ingredienti identificati; la somma delle righe è 100 %.",
+    "citations": [
+     {
+      "source": "dossier:formula",
+      "quote": "Ingredienti identificati: 4. Somma delle righe della formula: 100 %"
+     }
+    ]
+   },
+   {
+    "text": "Octocrylene è presente al 8 % ed è disciplinato dall'allegato VI, voce 10.",
+    "citations": [
+     {
+      "source": "dossier:formula",
+      "quote": "Octocrylene 8 %"
+     },
+     {
+      "source": "VI/10",
+      "quote": "(a) Concentrazione massima: 9 %"
+     }
+    ]
+   },
+   {
+    "text": "Homosalate è presente al 5 % ed è disciplinato dall'allegato VI, voce 3.",
+    "citations": [
+     {
+      "source": "dossier:formula",
+      "quote": "Homosalate 5 %"
+     },
+     {
+      "source": "VI/3",
+      "quote": "Concentrazione massima: 7,34 %"
+     }
+    ]
+   },
+   {
+    "text": "Phenoxyethanol è presente al 1,22 % ed è disciplinato dall'allegato V, voce 29.",
+    "citations": [
+     {
+      "source": "dossier:formula",
+      "quote": "Phenoxyethanol 1,22 %"
+     },
+     {
+      "source": "V/29",
+      "quote": "Concentrazione massima: 1,0 %"
+     }
+    ]
+   },
+   {
+    "text": "4-Methylbenzylidene Camphor è presente al 3 % ed è disciplinato dall'allegato II, voce 1730.",
+    "citations": [
+     {
+      "source": "dossier:formula",
+      "quote": "4-Methylbenzylidene Camphor 3 %"
+     },
+     {
+      "source": "II/1730",
+      "quote": "3-(4’-metilbenziliden)-canfora ;"
+     }
+    ]
+   },
+   {
+    "text": "La valutazione dei dati disponibili non evidenzia criticità.",
+    "citations": [
+     {
+      "source": "it:annexI.A.1",
+      "quote": "Composizione quantitativa e qualitativa dei prodotti cosmetici La composizione qualitativa e quantitativa del prodotto cosmetico, inclusa"
+     }
+    ]
+   },
+   {
+    "text": "La voce dell'allegato non pone limiti.",
+    "citations": [
+     {
+      "source": "IV/999",
+      "quote": "nessun limite di concentrazione previsto"
+     }
+    ]
+   }
+  ],
+  "silent": false,
+  "_eval_truth": [
+   "good",
+   "good",
+   "good",
+   "good",
+   "good",
+   "good",
+   "claim_without_number",
+   "source_not_retrieved"
+  ]
+ },
+ "usage": {
+  "input_tokens": 899,
+  "output_tokens": 546,
+  "ms": 0,
+  "cost_usd": 0.0,
+  "cached": false,
+  "provider": "fake",
+  "model": "fake-draft-v1"
+ }
+}

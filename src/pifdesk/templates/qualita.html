@@ -1,0 +1,48 @@
+{% extends "base.html" %}
+{% block title %}Qualità{% endblock %}
+{% block content %}
+<div class="head"><div><p class="eyebrow">evals/results/latest.json · ricalcolato e confrontato in CI</p><h1>Quanto è affidabile</h1>
+  <p class="lead">Solo regole e un modello <strong>finto</strong> riprodotto da cassetta: nessun modello reale è stato chiamato. Prodotti e nomi sintetici, domande scritte a mano, dallo stesso autore del codice: questi numeri proteggono dalle regressioni, non misurano l'accuratezza nel mondo reale.</p></div></div>
+{% if not qr %}{{ m.empty("Nessun risultato di valutazione in questa installazione.", 'gauge') }}{% else %}
+{% set ck = qr.checks %}
+<div class="grid g4">
+  <div class="card kpi"><div class="v accent">{{ ck.micro.rules.tp }}<small>di {{ ck.truth_findings }}</small></div><div class="l">rilievi iniettati trovati dalle regole</div><div class="vs">confronto ingenuo (nome esatto): {{ ck.micro.naive.tp }}, con {{ ck.micro.naive.fp }} falsi allarmi</div></div>
+  <div class="card kpi"><div class="v">{{ qr.resolution.rules.auto_right }}<small>di {{ qr.resolution.rules.with_truth }}</small></div><div class="l">nomi identificati da soli, {{ qr.resolution.rules.auto_wrong }} sbagliati</div><div class="vs">{{ qr.resolution.rules.to_person }} passati a una persona (proposta giusta: {{ qr.resolution.rules.to_person_top_right }})</div></div>
+  <div class="card kpi"><div class="v">{{ qr.label.contained }}<small>di {{ qr.label.contained + qr.label.get('outside', 0) }}</small></div><div class="l">concentrazioni vere dentro l'intervallo dell'etichetta</div><div class="vs">larghezza media {{ qr.label.mean_width_pp }} punti percentuali</div></div>
+  <div class="card kpi"><div class="v">{{ qr.drafts.total.bad_dropped }}<small>di {{ qr.drafts.total.bad }}</small></div><div class="l">frasi difettose iniettate scartate dal verificatore</div><div class="vs">frasi corrette tenute: {{ qr.drafts.total.good_kept }} di {{ qr.drafts.total.good }}</div></div>
+</div>
+
+<section>
+  <h2>Controlli sugli allegati, per classe</h2>
+  <p class="sub">{{ ck.products }} prodotti sintetici, {{ ck.truth_findings }} rilievi iniettati con la verità. Precisione e richiamo con intervalli di Wilson al 95 %. Mediana per prodotto: {{ ck.latency.median_ms }} ms.</p>
+  <div class="table-wrap"><table><thead><tr><th>Classe</th><th class="n">Regole: TP / FP / FN</th><th class="n">Precisione</th><th class="n">Richiamo</th><th class="n">Ingenuo: TP / FP / FN</th><th class="n">Richiamo ingenuo</th></tr></thead><tbody>
+  {% for cls, v in ck.per_class.items() %}
+    <tr><td>{{ m.cls(cls) }}</td><td class="n">{{ v.rules.tp }} / {{ v.rules.fp }} / {{ v.rules.fn }}</td>
+      <td class="n">{{ '%.2f' % v.rules.precision if v.rules.precision is not none else '—' }}{% if v.rules.precision_ci %} <span class="faint small">[{{ v.rules.precision_ci[0] }}–{{ v.rules.precision_ci[1] }}]</span>{% endif %}</td>
+      <td class="n">{{ '%.2f' % v.rules.recall if v.rules.recall is not none else '—' }}{% if v.rules.recall_ci %} <span class="faint small">[{{ v.rules.recall_ci[0] }}–{{ v.rules.recall_ci[1] }}]</span>{% endif %}</td>
+      <td class="n">{{ v.naive.tp }} / {{ v.naive.fp }} / {{ v.naive.fn }}</td><td class="n">{{ '%.2f' % v.naive.recall if v.naive.recall is not none else '—' }}</td></tr>
+  {% endfor %}</tbody></table></div>
+  {% if bars %}<div class="card section-gap"><h3>Richiamo delle regole per classe (%)</h3>{{ m.hbars(bars, 'Richiamo per classe') }}</div>{% endif %}
+</section>
+
+<section>
+  <h2>Il verificatore contro un modello finto</h2>
+  <p class="sub">Un modello finto scrive le sezioni della parte A: le frasi delle regole più due frasi difettose per sezione, di tipo noto. Misura il verificatore, non un modello. Le affermazioni senza numeri che citano un passo vero ma non pertinente passano: il verificatore controlla citazioni e numeri, non il significato.</p>
+  <div class="table-wrap"><table><thead><tr><th>Tipo di difetto iniettato</th><th class="n">Scartate</th><th class="n">Passate</th></tr></thead><tbody>
+  {% set kinds = {} %}
+  {% for k, n in qr.drafts.by_injected_kind.items() %}{% set parts = k.split(':') %}{% if parts[0] not in kinds %}{% set _ = kinds.update({parts[0]: {'dropped': 0, 'kept': 0}}) %}{% endif %}{% set _ = kinds[parts[0]].update({parts[1]: n}) %}{% endfor %}
+  {% for k, v in kinds.items() %}<tr><td class="mono">{{ k }}</td><td class="n">{{ v.dropped }}</td><td class="n">{{ v.kept }}</td></tr>{% endfor %}
+  </tbody></table></div>
+  <p class="small muted section-gap">Fondatezza (frasi sostenute sul totale): prima {{ qr.drafts.total.groundedness_before }}, dopo il verificatore {{ qr.drafts.total.groundedness_after }}.</p>
+</section>
+
+<section>
+  <h2>Domande sulla normativa</h2>
+  {% set qa = qr.qa %}
+  <p class="sub">{{ qa.questions }} domande scritte a mano, {{ qa.answerable }} con una fonte attesa e {{ qa.questions - qa.answerable }} a cui le fonti non rispondono. Fonte attesa tra i primi 5 risultati: BM25 {{ qa['recall@5_bm25'] }}, n-grammi {{ qa['recall@5_ngram'] }}, ibrido {{ qa['recall@5_hybrid'] }}.</p>
+  <div class="table-wrap"><table><thead><tr><th>Chi risponde</th><th class="n">Fonte giusta</th><th class="n">Rifiuti giusti</th><th class="n">Risposte a domande senza fonte</th><th class="n">Fondatezza</th></tr></thead><tbody>
+  {% for name, s in qa.systems.items() %}<tr><td>{{ {'rules': 'regole', 'fake_model': 'modello finto (cassetta)'}[name] }}</td><td class="n">{{ s.get('answered_right_source', 0) }} / {{ qa.answerable }}</td><td class="n">{{ s.get('refused_right', 0) }} / {{ s.silent }}</td><td class="n">{{ s.get('answered_silent', 0) }}</td><td class="n">{{ s.groundedness }}</td></tr>{% endfor %}
+  </tbody></table></div>
+</section>
+{% endif %}
+{% endblock %}

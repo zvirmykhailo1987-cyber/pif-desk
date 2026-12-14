@@ -1,0 +1,25 @@
+{% extends "base.html" %}
+{% block title %}Prodotti{% endblock %}
+{% block content %}
+<div class="head">
+  <div><p class="eyebrow">Prodotti della sessione</p><h1>Prodotti</h1>
+    <p class="lead">Formule sintetiche già caricate e quelle che inserisci tu. L'esito cambia con la data: la normativa applicata è la versione consolidata in vigore a quella data.</p></div>
+  <div class="head-actions"><a class="btn primary" href="/prodotti/nuovo">{{ m.icon('pen') }}Nuova formula</a></div>
+</div>
+<form class="bar" method="get" action="/prodotti">
+  <label class="field">Data di riferimento <input type="date" name="data" value="{{ when }}"></label>
+  <button class="btn" type="submit">{{ m.icon('calendar') }}Ricalcola</button>
+  <span class="small muted">Prova 2025-01-15: il TPO negli smalti gel era ancora nell'allegato III.</span>
+</form>
+{% if rows %}
+<div class="table-wrap"><table>
+  <thead><tr><th>Codice</th><th>Prodotto</th><th>Tipo</th><th>Esito al {{ when }}</th><th>Rilievi</th></tr></thead>
+  <tbody>
+  {% for r in rows %}
+  <tr><td class="mono">{{ r.p.code or '—' }}</td><td class="wide"><a href="/prodotti/{{ r.p.id }}?data={{ when }}">{{ r.p.name }}</a></td><td>{{ KINDS[r.p.kind].it }}</td>
+    <td>{{ m.status(r.report.status) }}</td>
+    <td>{% for c, n in r.report.counts().items() if n and c != 'info' %}{{ m.cls(c) }} <span class="small">×{{ n }}</span> {% else %}<span class="faint small">nessuno</span>{% endfor %}</td></tr>
+  {% endfor %}
+  </tbody></table></div>
+{% else %}{{ m.empty("Nessun prodotto in questa sessione.", 'flask', '/prodotti/nuovo', 'Inserisci una formula') }}{% endif %}
+{% endblock %}

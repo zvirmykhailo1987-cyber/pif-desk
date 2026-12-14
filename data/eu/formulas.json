@@ -1,0 +1,20 @@
+{
+ "_about": "Factors for limits expressed as another species ('as F', '(acid)'), computed in code as species_mw * units / ingredient_mw from the molecular weights below. A limit expressed as a species not listed here (as Al, as Hg, retinol equivalent for an ester, as Zn …) has no factor: the checker answers unknown.",
+ "source": "PubChem PUG REST, /rest/pug/compound/name/<name>/property/MolecularFormula,MolecularWeight/JSON, retrieved 2026-12-02",
+ "conversions": [
+  {"ingredient": "Sodium Fluoride", "species": "F", "units": 1,
+   "ingredient_cid": 5235, "ingredient_formula": "FNa", "ingredient_mw": "41.9881724",
+   "species_cid": 28179, "species_formula": "F-", "species_mw": "18.99840316"},
+  {"ingredient": "Sodium Benzoate", "species": "acid", "units": 1,
+   "ingredient_cid": 517055, "ingredient_formula": "C7H5NaO2", "ingredient_mw": "144.10",
+   "species_cid": 243, "species_formula": "C7H6O2", "species_mw": "122.12"},
+  {"ingredient": "Potassium Sorbate", "species": "acid", "units": 1,
+   "ingredient_cid": 23676745, "ingredient_formula": "C6H7KO2", "ingredient_mw": "150.22",
+   "species_cid": 643460, "species_formula": "C6H8O2", "species_mw": "112.13"}
+ ],
+ "identities_about": "Molecular formulas of ingredients whose limit is written 'as <formula>' of the substance itself ('6 % (as NH3)' for ammonia): the formula names the ingredient, the factor is 1. Same source and date as above.",
+ "identities": [
+  {"ingredient": "Ammonia", "cas": "7664-41-7", "cid": 222, "formula": "H3N", "mw": "17.031"},
+  {"ingredient": "Silver chloride", "cas": "7783-90-6", "cid": 24561, "formula": "AgCl", "mw": "143.32"}
+ ]
+}

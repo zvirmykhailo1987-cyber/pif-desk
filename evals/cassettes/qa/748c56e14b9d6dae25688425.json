@@ -1,0 +1,28 @@
+{
+ "purpose": "qa",
+ "prompt_version": "qa-v1",
+ "cache_id": "what does the fda require for cosmetic labels in the united states?",
+ "answer": {
+  "refused": false,
+  "sentences": [
+   {
+    "text": "Secondo la fonte: «15 (1) of the Cosmetics Regulation states that ‘a substance classified in category 2 may be used in cosmetic products where the substance».",
+    "citations": [
+     {
+      "source": "SCCS/1601/18§11",
+      "quote": "15 (1) of the Cosmetics Regulation states that ‘a substance classified in category 2 may be used in cosmetic products where the substance"
+     }
+    ]
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 1747,
+  "output_tokens": 106,
+  "ms": 0,
+  "cost_usd": 0.0,
+  "cached": false,
+  "provider": "fake",
+  "model": "fake-qa-v1"
+ }
+}

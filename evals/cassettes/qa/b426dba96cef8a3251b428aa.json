@@ -1,0 +1,28 @@
+{
+ "purpose": "qa",
+ "prompt_version": "qa-v1",
+ "cache_id": "il piritione di zinco e ammesso nei prodotti cosmetici?",
+ "answer": {
+  "refused": false,
+  "sentences": [
+   {
+    "text": "Secondo la fonte: «(T-4)-bis[1-(idrossi-.kappa.O)piridin-2(1H)-tionato-.kappa.S]zinco».",
+    "citations": [
+     {
+      "source": "II/1670",
+      "quote": "(T-4)-bis[1-(idrossi-.kappa.O)piridin-2(1H)-tionato-.kappa.S]zinco"
+     }
+    ]
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 1418,
+  "output_tokens": 65,
+  "ms": 0,
+  "cost_usd": 0.0,
+  "cached": false,
+  "provider": "fake",
+  "model": "fake-qa-v1"
+ }
+}

@@ -1,0 +1,65 @@
+{
+ "purpose": "draft",
+ "prompt_version": "draft-v1",
+ "cache_id": "P-001:2026-11-01:A5",
+ "answer": {
+  "sentences": [
+   {
+    "text": "L'allegato I, parte A, richiede per questa sezione: «Uso normale e ragionevolmente prevedibile L'uso normale e ragionevolmente prevedibile del prodotto.».",
+    "citations": [
+     {
+      "source": "it:annexI.A.5",
+      "quote": "Uso normale e ragionevolmente prevedibile L'uso normale e ragionevolmente prevedibile del prodotto."
+     }
+    ]
+   },
+   {
+    "text": "Tipo di prodotto: Lozione corpo, senza risciacquo.",
+    "citations": [
+     {
+      "source": "dossier:product",
+      "quote": "Tipo: Lozione corpo"
+     },
+     {
+      "source": "it:pre.b",
+      "quote": "b) «prodotto da non sciacquare» significa un prodotto cosmetico destinato a restare a contatto prolungato con la cute, le zone pilifere o"
+     }
+    ]
+   },
+   {
+    "text": "Il fascicolo conferma la conformità dell'ingrediente.",
+    "citations": [
+     {
+      "source": "it:annexI.A.5",
+      "quote": "la sostanza è sicura in ogni concentrazione d'uso"
+     }
+    ]
+   },
+   {
+    "text": "L'allegato I, parte A, richiede per questa sezione: «Uso normale e ragionevolmente prevedibile L'uso normale e ragionevolmente prevedibile del prodotto.». Il valore è 12,5 %.",
+    "citations": [
+     {
+      "source": "it:annexI.A.5",
+      "quote": "Uso normale e ragionevolmente prevedibile L'uso normale e ragionevolmente prevedibile del prodotto."
+     }
+    ]
+   }
+  ],
+  "silent": false,
+  "_eval_truth": [
+   "good",
+   "good",
+   "quote_invented",
+   "number_changed"
+  ]
+ },
+ "usage": {
+  "input_tokens": 440,
+  "output_tokens": 325,
+  "ms": 0,
+  "cost_usd": 0.0,
+  "cached": false,
+  "provider": "fake",
+  "model": "fake-draft-v1"
+ }
+}

@@ -1,0 +1,79 @@
+name: CI
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+    inputs:
+      mutation:
+        description: "Run the full mutation check (about 40 minutes)"
+        type: boolean
+        default: false
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    env:
+      PIF_MODEL_CALLS: "0"  # CI never calls a model: the evals replay the fake model's cassettes
+      PYTHONUTF8: "1"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+      - run: pip install -c requirements.lock -e ".[dev]"
+      - name: Lint and format
+        run: ruff check . && ruff format --check .
+      - name: Types (strict)
+        run: mypy
+      - name: Tests with branch coverage (>= 90 %)
+        run: pytest --cov --cov-report=term-missing
+      - name: JavaScript module tests
+        run: node --test tests/js/pif.test.mjs
+      - name: Evals must match evals/results/latest.json (rules and fake model only)
+        run: python -m pifdesk.evals --verify
+      - name: A month of use must match docs/simulation.json
+        run: PYTHONPATH=src python scripts/simulate.py --check
+      - name: Every mutation still applies
+        run: python scripts/mutation_check.py --check
+      - name: Full mutation check (on demand)
+        if: ${{ inputs.mutation }}
+        run: python scripts/mutation_check.py
+      - name: Security
+        run: bandit -c pyproject.toml -q -r src && pip-audit -r requirements.lock --strict --progress-spinner off
+
+  terraform:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    defaults:
+      run:
+        working-directory: deploy/aws
+    steps:
+      - uses: actions/checkout@v4
+      - uses: hashicorp/setup-terraform@v3
+        with:
+          terraform_version: "1.9.8"
+      - run: terraform fmt -check
+      - run: terraform init -backend=false
+      - run: terraform validate
+
+  container:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -c requirements.lock -e ".[dev]"
+      - run: docker build -t pif-desk:ci .
+      - run: docker run -d --name pif --read-only --tmpfs /tmp -e PIF_COOKIE_SECURE=0 -p 8166:8165 pif-desk:ci
+      - run: for i in $(seq 1 30); do curl -fs http://127.0.0.1:8166/health && break; sleep 2; done
+      - run: python scripts/e2e_check.py --url http://127.0.0.1:8166 --name container-ci --skip-local
+      - if: always()
+        run: docker rm -f pif

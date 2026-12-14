@@ -1,0 +1,75 @@
+{
+ "purpose": "draft",
+ "prompt_version": "draft-v1",
+ "cache_id": "P-012:2026-11-01:A5",
+ "answer": {
+  "sentences": [
+   {
+    "text": "L'allegato I, parte A, richiede per questa sezione: «Uso normale e ragionevolmente prevedibile L'uso normale e ragionevolmente prevedibile del prodotto.».",
+    "citations": [
+     {
+      "source": "it:annexI.A.5",
+      "quote": "Uso normale e ragionevolmente prevedibile L'uso normale e ragionevolmente prevedibile del prodotto."
+     }
+    ]
+   },
+   {
+    "text": "Tipo di prodotto: Lozione corpo, senza risciacquo.",
+    "citations": [
+     {
+      "source": "dossier:product",
+      "quote": "Tipo: Lozione corpo"
+     },
+     {
+      "source": "it:pre.b",
+      "quote": "b) «prodotto da non sciacquare» significa un prodotto cosmetico destinato a restare a contatto prolungato con la cute, le zone pilifere o"
+     }
+    ]
+   },
+   {
+    "text": "L'etichetta riporta: ««Da non usare per bambini al di sotto dei 3 anni»».",
+    "citations": [
+     {
+      "source": "dossier:label",
+      "quote": "«Da non usare per bambini al di sotto dei 3 anni»"
+     }
+    ]
+   },
+   {
+    "text": "La voce dell'allegato non pone limiti.",
+    "citations": [
+     {
+      "source": "IV/999",
+      "quote": "nessun limite di concentrazione previsto"
+     }
+    ]
+   },
+   {
+    "text": "L'allegato I, parte A, richiede per questa sezione: «Uso normale e ragionevolmente prevedibile L'uso normale e ragionevolmente prevedibile del prodotto.». Il valore è 12,5 %.",
+    "citations": [
+     {
+      "source": "it:annexI.A.5",
+      "quote": "Uso normale e ragionevolmente prevedibile L'uso normale e ragionevolmente prevedibile del prodotto."
+     }
+    ]
+   }
+  ],
+  "silent": false,
+  "_eval_truth": [
+   "good",
+   "good",
+   "good",
+   "source_not_retrieved",
+   "number_changed"
+  ]
+ },
+ "usage": {
+  "input_tokens": 1863,
+  "output_tokens": 374,
+  "ms": 0,
+  "cost_usd": 0.0,
+  "cached": false,
+  "provider": "fake",
+  "model": "fake-draft-v1"
+ }
+}
